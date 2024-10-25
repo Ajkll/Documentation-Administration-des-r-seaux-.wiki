@@ -10,6 +10,7 @@
 
 ---
 
+![Outils Windows](https://raw.githubusercontent.com/user-attachments/assets/b7ebda7d-68c7-4daa-a8ff-c61c1813a30f)
 ## Page de documentation connexe
 - [Notre Infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure)
 - [Prise en Main de Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox)

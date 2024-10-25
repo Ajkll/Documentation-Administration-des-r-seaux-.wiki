@@ -89,4 +89,19 @@
 
   Pour activer le routage sur la VM 3, il suffit de dé-commenter cette ligne dans le fichier `/etc/sysctl.d/99-sysctl.conf` :
 
-  ![62
+  ![62](https://github.com/user-attachments/assets/675c7735-8392-46f6-9049-8d35d6040d84)
+</details>
+
+## Vérification de la connectivité
+
+<details>
+  <summary>Vérifier le ping de la VM 1 vers la VM 3 :</summary>
+
+  ![41](https://github.com/user-attachments/assets/bb64041a-aae8-4137-9cef-f90573a0404c)
+</details>
+
+<details>
+  <summary>Vérifier le ping de la VM 3 vers la VM 1 :</summary>
+
+  ![43](https://github.com/user-attachments/assets/7e27d59d-58e9-4820-b6dd-51e7b0187947)
+</details>

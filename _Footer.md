@@ -17,3 +17,4 @@ Notre projet vise à mettre en pratique les concepts et compétences acquises au
 - [Notre infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure)
 - [Installation et connexion des machines](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Installation-et-connexion-des-machines-(TP1))
 - [Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox)
+- [Installation de Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Installation-proxmox/_edit)

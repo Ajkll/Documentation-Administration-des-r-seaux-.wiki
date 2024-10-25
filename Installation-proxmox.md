@@ -22,6 +22,15 @@ L'adresse [https://hyp-01.lssystem.be](https://hyp-01.lssystem.be) nous a été 
 - **FQDN** : hyp-stu-221.ephec.lab
 - **Interface** : Connectée au bridge LAN pour que Proxmox ait accès à Internet (voir [Notre infrastructure réseau](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure))
 
+<details>
+  <summary>Notre Proxmox</summary>
+
+  ![efefezfef](https://github.com/user-attachments/assets/b91e162c-5ba9-413b-bdcb-65504400d30f)
+
+</details>
+
+
+
 ---
 
 ## Liens utiles

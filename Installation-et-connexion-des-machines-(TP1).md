@@ -112,6 +112,17 @@ La configuration des VM et de leurs OS est simple et linéaire. Cependant, faite
   ![61](https://github.com/user-attachments/assets/a3f62d71-0165-4f40-a19b-07822bb0d66d)
 </details>
 
+Résolution possible de problème lier a notre infrastructure: 
+
+<details>
+  <summary>Si vous ne parvenez pas à éditer vos fichiers : Configurer SPICE pour les VMs</summary>
+
+  Pour chaque VM, allez dans Matériel > Affichage et sélectionnez SPICE. Il faut utiliser le terminal SPICE pour que le clavier fonctionne correctement avec les VMs. Consultez également RDP et ses spécificités, ainsi que notre infrastructure, qui explique les difficultés de contrôle de notre clavier entre plusieurs couches de VM.
+
+  ![24](https://github.com/user-attachments/assets/c6a8374b-d7b6-4ce4-aaa1-3f81b0496776)
+</details>
+
+
 ---
 
 ## Activer le routage

@@ -48,3 +48,11 @@
 
   Combinaison de RAID 6 et RAID 0 pour haute disponibilité avec une tolérance de panne plus élevée.
 
+
+Liens utiles : 
+
+
+
+  [Architecture RAID : différences des configurations 0, 1, 5, 10, 01](https://www.compufirst.com/compufirst-lab/serveur/architecture-raid-differences-des-configurations-0-1-5-10-01/main.do?appTreeId=45696)
+  [Stockage : on grimpe d’un cran avec les RAID 6, 10, 50, 60…](https://next.ink/1739/stockage-on-grimpe-dun-cran-avec-raid-6-10-50-60/)
+

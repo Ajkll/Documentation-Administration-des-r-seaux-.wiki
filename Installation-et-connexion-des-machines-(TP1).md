@@ -118,7 +118,7 @@ Résolution possible de problème lier a notre infrastructure:
   <summary>Si vous ne parvenez pas à éditer vos fichiers : Configurer SPICE pour les VMs</summary>
 
 
-  Pour chaque VM, allez dans Matériel > Affichage et sélectionnez SPICE. Il faut utiliser le terminal SPICE pour que le clavier fonctionne correctement avec les VMs. Consultez également RDP et ses spécificités, ainsi que notre infrastructure, qui explique les difficultés de contrôle de notre clavier entre plusieurs couches de VM.
+  Pour chaque VM, allez dans Matériel > Affichage et sélectionnez SPICE. Il faut utiliser le terminal SPICE pour que le clavier fonctionne correctement avec les VMs. Consultez également RDP et ses spécificités, ainsi que notre infrastructure, ce qui explique les difficultés de contrôle de notre clavier entre plusieurs couches de VM.
 
   ![24](https://github.com/user-attachments/assets/c6a8374b-d7b6-4ce4-aaa1-3f81b0496776)
 </details>

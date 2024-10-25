@@ -1,0 +1,19 @@
+# Groupe de travaux pratiques : stu22
+**Membres** : Alexis Jacobs et Louis Abraham  
+**Github respectifs** : [ajkll](https://github.com/ajkll) (A. Jacobs) et [louis-ab](https://github.com/louis-ab) (L. Abraham)
+
+---
+
+Bienvenue sur notre wiki GitHub consacré au cours *Administration des réseaux*.
+
+Ce wiki contient les ressources relatives à la compréhension des points abordés lors du TP1.  
+Notre projet vise à mettre en pratique les concepts et compétences acquises au cours de ces travaux pratiques.
+
+---
+
+## Liens vers les ressources principales :
+
+- [Guide des techniques RAID](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Guide-RAID)
+- [Notre infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure)
+- [Installation et connexion des machines](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Installation-et-connexion-des-machines-(TP1))
+- [Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox)

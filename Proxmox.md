@@ -33,8 +33,7 @@ Un bridge nommé VmbrX (virtuale machine bridge) par proxmox est un bridge linux
 - **Hyperviseur** :
   - L'hyperviseur de Proxmox, qui utilise **KVM**, permet une gestion performante des machines virtuelles avec un support matériel natif pour la virtualisation, l'hyperviseur proxmox reste accessible en ligne de commandes via la console.
 
-- **Clustering et haute disponibilité** :
-  - Proxmox VE offre également la possibilité de configurer des **clusters**, permettant ainsi une gestion centralisée des différents nœuds physiques. Cela permet de créer une infrastructure à haute disponibilité, où les machines virtuelles peuvent être migrées d’un hôte à un autre sans interruption de service.
+- **Clustering et haute disponibilité** 
 
 ---
 

@@ -16,10 +16,10 @@
 - [Prise en Main de Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox)
 
 ---
-
 # Proxmox : Accès au superviseur 
 
-Pour accéder à votre espace de travail Proxmox :  
+
+Pour accéder à votre espace de travail Proxmox une fois celui ci mis en place :  
 Connectez-vous avec un outil permettant les communications à distance (Remote Desktop Protocol, RDP).  
 Comme son nom l'indique, RDP vous permettra, via un canal TCP/IP sur un port réseau dédié et chiffré (port 3389 par **défaut** ), de vous connecter à distance sur un ordinateur et de le contrôler aisément avec un léger délai, en utilisant son clavier et sa souris à distance.
 Nous utiliserons l'adresse ip 193.190.65.82 et le port 33892 (modifier) ; veuillez vous referez a votre cas spécifique.

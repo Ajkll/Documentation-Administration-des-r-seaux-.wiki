@@ -2,7 +2,7 @@
 
 
 - [PROXMOX Introduction](#Proxmox_intro_test)
-- [Fonctionnalités principales](#Fonctionnalités_principales)
+- [Fonctionnalités principales](#Fonctionnalites_principales)
 - [Liens utiles](#Liens_utiles)
 
 ---
@@ -11,7 +11,9 @@
 
 **Proxmox** est un outil open source qui fournit un environnement de virtualisation complet, appelé **Proxmox Virtual Environment**. Cet environnement permet de gérer facilement l'infrastructure virtuelle via une interface graphique . Il est particulièrement utile pour l'administration des réseaux en permettant de créer et de gérer des machines virtuelles et des conteneurs dans un environnement contrôlé par l'hyperviseur proxmox utilisant un kernel baser sur l'architechture debian 12 pour kvm et une architechture linux optimiser pour Lxc.
 
-## <a name="Fonctionnalités_principales"> Fonctionnalités principales 
+---
+
+## <a name="Fonctionnalites_principales"> Fonctionnalités principales 
 
 - **Machines virtuelles** :
   - Proxmox supporte la création de machines virtuelles avec **KVM (Kernel-based Virtual Machine)** et **LXC (Linux Containers)**, permettant ainsi la gestion de serveurs virtuels avec isolation complète ou partielle permetant un acces plus au moin important sur le matériel de l'os hote.
@@ -33,6 +35,7 @@
 - **Clustering et haute disponibilité** :
   - Proxmox VE offre également la possibilité de configurer des **clusters**, permettant ainsi une gestion centralisée des différents nœuds physiques. Cela permet de créer une infrastructure à haute disponibilité, où les machines virtuelles peuvent être migrées d’un hôte à un autre sans interruption de service.
 
+---
 
 ## <a name="Liens_utiles"> Liens utiles
 

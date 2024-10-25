@@ -85,7 +85,7 @@ La configuration des VM et de leurs OS est simple et linéaire. Cependant, faite
   ![33](https://github.com/user-attachments/assets/142cbb36-a765-45fa-bd17-7561f4a677eb)
 </details>
 
-Note: Proxmox offre la possibilité par un simple double-click sur votre Vm de la dupliquez penser bien a cette effet a vous assurer que votre hyperviseur proxmox dispose d’sasser d'espaces de stockage pour toutes les vm sans quoi vous devrez supprimer les vm Trop volumineuse et recommencer l'installation debian 12.
+Note: Proxmox offre la possibilité par un simple double-click sur votre Vm de la dupliquez penser bien a cette effet a vous assurer que votre hyperviseur proxmox dispose de suffisamment d'espaces de stockage pour toutes les vm sans quoi vous devrez supprimer les vm Trop volumineuse et recommencer l'installation debian 12.
 
 ---
 

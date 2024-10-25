@@ -15,7 +15,7 @@
   - Proxmox supporte la création de machines virtuelles avec **KVM (Kernel-based Virtual Machine)** et **LXC (Linux Containers)**, permettant ainsi la gestion de serveurs virtuels avec isolation complète ou partielle permetant un acces plus au moin important sur le matériel de l'os hote.
 
 - **Stockage et gestion des disques** :
-  - Proxmox propose une gestion avancée du stockage, incluant le support des volumes **ZFS**, permettant ainsie de definire une résilience des données adapter au besoin de l'utilisateur; grâce aux fonctionnalités comme le **RAID** logiciel ces données peuvent etre notament reconstituer ou avoir avoir des performance plus au moins accrue. [guide-raide](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Guide-raide)
+  - Proxmox propose une gestion avancée du stockage, incluant le support des volumes **ZFS**, permettant ainsie de definire une résilience des données adapter au besoin de l'utilisateur; grâce aux fonctionnalités comme le **RAID** logiciel ces données peuvent etre notament reconstituer ou avoir avoir des performance plus au moins accrue. [lien-guide-raide](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Guide-raide)
 
 
 
@@ -26,7 +26,7 @@
   - Une des forces de Proxmox est sa capacité à définir de manière détaillée les accès utilisateurs, permettant une gestion granulée des droits pour chaque utilisateur ou groupe, notamment à travers l’hyperviseur.
 
 - **Hyperviseur** :
-  - L'hyperviseur de Proxmox, qui utilise **KVM**, permet une gestion performante des machines virtuelles avec un support matériel natif pour la virtualisation.
+  - L'hyperviseur de Proxmox, qui utilise **KVM**, permet une gestion performante des machines virtuelles avec un support matériel natif pour la virtualisation, l'hyperviseur proxmox reste accessible en ligne de commandes via la console.
 
 - **Clustering et haute disponibilité** :
   - Proxmox VE offre également la possibilité de configurer des **clusters**, permettant ainsi une gestion centralisée des différents nœuds physiques. Cela permet de créer une infrastructure à haute disponibilité, où les machines virtuelles peuvent être migrées d’un hôte à un autre sans interruption de service.

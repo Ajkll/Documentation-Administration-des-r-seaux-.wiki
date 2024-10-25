@@ -40,6 +40,7 @@ La prochaine étape pour réaliser [l'infrastructure visée](https://github.com/
 Vous pouvez configurer les parties relatives à la section hardware de votre hyperviseur. Nous configurerons les points suivants :
 
 Deux Linux bridges permettront de compléter notre infrastructure et de connecter entre elles nos trois machines virtuelles, créant ainsi un réseau au sein de notre hyperviseur.
+Nous choisirons la vm 103 comme routeur.
 
 <details>
   <summary>Créer deux Linux bridges</summary>

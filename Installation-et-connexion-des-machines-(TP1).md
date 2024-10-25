@@ -25,7 +25,8 @@ Nous utiliserons l'adresse IP 193.190.65.82 et le port 33892 (à modifier) ; veu
 
 <details>
   <summary>Outils Windows pour RDP</summary>
-  ![Outils Windows](https://github.com/user-attachments/assets/b7ebda7d-68c7-4daa-a8ff-c61c1813a30f)
+  ![380267061-b7ebda7d-68c7-4daa-a8ff-c61c1813a30f](https://github.com/user-attachments/assets/bee0ce0f-2e13-49d3-9f28-b534affa361e)
+
 </details>
 
 ---

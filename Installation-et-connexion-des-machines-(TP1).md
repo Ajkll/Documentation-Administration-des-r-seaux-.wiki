@@ -7,6 +7,7 @@
 - [Configurer les IPs et Default Gateway](#configurer-les-ips-et-default-gateway)
 - [Activer le routage](#activer-le-routage)
 - [Vérification de la connectivité](#vérification-de-la-connectivité)
+- [Liens utile](#liens-utiles)
 
 ---
 
@@ -163,3 +164,14 @@ Une simple vérification de la connectivité de bout en bout via des pings entre
 
   ![46](https://github.com/user-attachments/assets/f9194f6e-d7e7-4ec6-b7b6-de0251930243)
 </details>
+
+---
+## Liens Utiles
+
+- [Documentation Proxmox](https://pve.proxmox.com/wiki/Main_Page)
+
+- [Documentation RDP](https://docs.microsoft.com/en-us/windows/win32/winrdc/about-rdp)
+
+- [Télécharger l'outil Bureau à distance pour Windows](https://www.microsoft.com/en-us/p/remote-desktop/9nblggh0q9g7)
+
+- [Documentation Debian](https://www.debian.org/doc/)

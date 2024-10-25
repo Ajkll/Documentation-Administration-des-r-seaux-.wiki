@@ -25,6 +25,7 @@
 
 - **Réseaux virtuels** :
   - Proxmox permet de créer des réseaux virtuels complexes, avec la possibilité de configurer des **bridges** pour connecter les machines virtuelles entre elles ou avec le réseau physique. Il prend également en charge la gestion des **VLANs (Virtual Local Area Networks)**, permettant ainsi de segmenter le trafic réseau de manière fine et sécurisée.
+Un bridge nommé VmbrX (virtuale machine bridge) par proxmox est un bridge linux virtuelle permettant aux machine virtuelle qui y sont connecter de parler entre elle grace au vmbridge qui resolvera les addresse mac et agira comme un switch dans un lan les VM pourront des lors s'envoyer des paquets.
 
 - **Gestion des accès** :
   - Une des forces de Proxmox est sa capacité à définir de manière détaillée les accès utilisateurs, permettant une gestion granulée des droits pour chaque utilisateur ou groupe, notamment à travers l’hyperviseur.

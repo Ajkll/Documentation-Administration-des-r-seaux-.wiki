@@ -24,9 +24,7 @@
 - **Clustering et haute disponibilité** :
   - Proxmox VE offre également la possibilité de configurer des **clusters**, permettant ainsi une gestion centralisée des différents nœuds physiques. Cela permet de créer une infrastructure à haute disponibilité, où les machines virtuelles peuvent être migrées d’un hôte à un autre sans interruption de service.
 
-### Pourquoi utiliser Proxmox VE ?
-
-Proxmox VE se distingue par la richesse de ses fonctionnalités et la simplicité de son interface graphique, ce qui en fait un outil essentiel pour l'administration des réseaux virtuels et physiques. 
+### Notre context d'utilisation de proxmox VE ?
 
 Dans le cadre de ce cours, **nous utiliserons Proxmox pour déployer et gérer des infrastructures virtuelles**, en simulant des réseaux et des serveurs dans un environnement virtualisé. (lien a ajouter)
 

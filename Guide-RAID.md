@@ -4,6 +4,7 @@
 - [Tolérance de panne avec performance en lecture](#tolerance-de-panne-lecture)
 - [Tolérance de panne avec espace optimisé](#tolerance-de-panne-espace)
 - [Haute disponibilité et performance](#haute-disponibilite-performance)
+- [liens utiles](#Liens_utiles)
 
 ---
 
@@ -49,7 +50,7 @@
   Combinaison de RAID 6 et RAID 0 pour haute disponibilité avec une tolérance de panne plus élevée.
 
 
-Liens utiles : 
+### <a name="Liens_utiles"></a> Liens utiles : 
 
 
 

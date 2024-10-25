@@ -1,8 +1,8 @@
 # Table des matières
 
-1. [Installation Proxmox](#installation-proxmox)
-2. [Configuration de Proxmox](#configuration-de-proxmox)
-3. [Liens utiles](#liens-utiles)
+- [Installation Proxmox](#installation-proxmox)
+- [Configuration de Proxmox](#configuration-de-proxmox)
+- [Liens utiles](#liens-utiles)
 
 
 ## Document connexe :

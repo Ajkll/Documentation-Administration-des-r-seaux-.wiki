@@ -19,7 +19,7 @@
   - Proxmox supporte la création de machines virtuelles avec **KVM (Kernel-based Virtual Machine)** et **LXC (Linux Containers)**, permettant ainsi la gestion de serveurs virtuels avec isolation complète ou partielle permetant un acces plus au moin important sur le matériel de l'os hote.
 
 - **Stockage et gestion des disques** :
-  - Proxmox propose une gestion avancée du stockage, incluant le support des volumes **ZFS**, permettant ainsie de definire une résilience des données adapter au besoin de l'utilisateur; grâce aux fonctionnalités comme le **RAID** logiciel ces données peuvent etre notament reconstituer ou avoir avoir des performance plus au moins accrue. [lien-guide-raide](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Guide-raide)
+  - Proxmox propose une gestion avancée du stockage, incluant le support des volumes **ZFS**, permettant ainsie de definire une résilience des données adapter au besoin de l'utilisateur; grâce aux fonctionnalités comme le **RAID** logiciel ces données peuvent etre notament reconstituer ou avoir avoir des performance plus au moins accrue. [lien-guide-raide](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Guide-RAID)
 
 
 

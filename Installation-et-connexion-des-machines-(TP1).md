@@ -170,8 +170,8 @@ Une simple vérification de la connectivité de bout en bout via des pings entre
 
 - [Documentation Proxmox](https://pve.proxmox.com/wiki/Main_Page)
 
-- [Documentation RDP](https://docs.microsoft.com/en-us/windows/win32/winrdc/about-rdp)
+- [Documentation RDP](https://en.wikipedia.org/wiki/Remote_Desktop_Protocol)
 
-- [Télécharger l'outil Bureau à distance pour Windows](https://www.microsoft.com/en-us/p/remote-desktop/9nblggh0q9g7)
+- [Télécharger l'outil Bureau à distance pour Windows](https://support.microsoft.com/fr-fr/windows/utilisation-du-bureau-%C3%A0-distance-5fe128d5-8fb1-7a23-3b8a-41e636865e8c)
 
 - [Documentation Debian](https://www.debian.org/doc/)

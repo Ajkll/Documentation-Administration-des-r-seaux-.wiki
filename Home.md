@@ -1,16 +1,24 @@
-# Administration des Réseaux : Outils
+# Administration des Réseaux : Outils Table des matiéres
 
-## Proxmox Virtual Environment (Proxmox VE)
 
-**Proxmox** est un outil open source qui fournit un environnement de virtualisation complet, appelé **Proxmox Virtual Environment**. Cet environnement permet de gérer facilement l'infrastructure virtuelle via une interface graphique conviviale. Il est particulièrement utile pour l'administration des réseaux en permettant de créer et de gérer des machines virtuelles et des conteneurs dans un environnement contrôlé.
+- [PROXMOX Introduction](#Proxmox_intro_test)
+
+---
+
+## <a name="Proxmox_intro_test"> Virtual Environment (Proxmox VE)
+
+**Proxmox** est un outil open source qui fournit un environnement de virtualisation complet, appelé **Proxmox Virtual Environment**. Cet environnement permet de gérer facilement l'infrastructure virtuelle via une interface graphique . Il est particulièrement utile pour l'administration des réseaux en permettant de créer et de gérer des machines virtuelles et des conteneurs dans un environnement contrôlé par l'hyperviseur proxmox utilisant un kernel baser sur l'architechture debian 12 pour kvm et une architechture linux optimiser pour Lxc.
 
 ### Fonctionnalités principales :
 
 - **Machines virtuelles** :
-  - Proxmox supporte la création de machines virtuelles avec **KVM (Kernel-based Virtual Machine)** et **LXC (Linux Containers)**, permettant ainsi la gestion de serveurs virtuels avec isolation complète ou partielle.
+  - Proxmox supporte la création de machines virtuelles avec **KVM (Kernel-based Virtual Machine)** et **LXC (Linux Containers)**, permettant ainsi la gestion de serveurs virtuels avec isolation complète ou partielle permetant un acces plus au moin important sur le matériel de l'os hote.
 
 - **Stockage et gestion des disques** :
-  - Proxmox propose une gestion avancée du stockage, incluant le support des volumes **ZFS**, qui permet d'optimiser la résilience des données grâce aux fonctionnalités comme le **RAID** logiciel. Il supporte également d'autres systèmes de fichiers.
+  - Proxmox propose une gestion avancée du stockage, incluant le support des volumes **ZFS**, permettant ainsie de definire une résilience des données adapter au besoin de l'utilisateur; grâce aux fonctionnalités comme le **RAID** logiciel ces données peuvent etre notament reconstituer ou avoir avoir des performance plus au moins accrue.
+# Guide sur le RAID
+
+
 
 - **Réseaux virtuels** :
   - Proxmox permet de créer des réseaux virtuels complexes, avec la possibilité de configurer des **bridges** pour connecter les machines virtuelles entre elles ou avec le réseau physique. Il prend également en charge la gestion des **VLANs (Virtual Local Area Networks)**, permettant ainsi de segmenter le trafic réseau de manière fine et sécurisée.
@@ -24,9 +32,6 @@
 - **Clustering et haute disponibilité** :
   - Proxmox VE offre également la possibilité de configurer des **clusters**, permettant ainsi une gestion centralisée des différents nœuds physiques. Cela permet de créer une infrastructure à haute disponibilité, où les machines virtuelles peuvent être migrées d’un hôte à un autre sans interruption de service.
 
-### Notre context d'utilisation de proxmox VE ?
-
-Dans le cadre de ce cours, **nous utiliserons Proxmox pour déployer et gérer des infrastructures virtuelles**, en simulant des réseaux et des serveurs dans un environnement virtualisé. (lien a ajouter)
 
 ## Liens utiles
 

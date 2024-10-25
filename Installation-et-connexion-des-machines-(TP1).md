@@ -5,14 +5,17 @@ Créer une VM
 installer Debian
 pour la config réseau :
 ![3](https://github.com/user-attachments/assets/707f94d9-df6a-44e4-9763-edfa55ed04c3)
+On sélectionne l'option manuelle :
 ![4](https://github.com/user-attachments/assets/72a08d6d-02f0-4955-985a-7874c2b0f575)
+On met directement la bonne IP :
 ![5](https://github.com/user-attachments/assets/140467d1-9bbb-4845-9f58-cb855f7d15c1)
+Et la default gateway qui sera l'IP de la troisième machine sur ce sous-réseau
 ![22](https://github.com/user-attachments/assets/de5fe79d-97c2-4819-ab84-b8c7b6a1a2b5)
 
 Pour chaque VM, on va dans hardware > display, et on sélectionne SPICE. Il faut utiliser le terminal SPICE pour que le clavier fonctionne bien avec les VMs.
 ![24](https://github.com/user-attachments/assets/c6a8374b-d7b6-4ce4-aaa1-3f81b0496776)
 
-Voici à quoi ressemble le hardware virtuel l
+Voici à quoi ressemble le hardware virtuel à cet étape :
 De la VM 1 :
 ![31](https://github.com/user-attachments/assets/1e3c9fd2-3bdc-4cc2-b3d0-49afaaf44f9f)
 De la VM 2 :

@@ -22,6 +22,7 @@
 Pour accéder à votre espace de travail Proxmox :  
 Connectez-vous avec un outil permettant les communications à distance (Remote Desktop Protocol, RDP).  
 Comme son nom l'indique, RDP vous permettra, via un canal TCP/IP sur un port réseau dédié et chiffré (port 3389 par **défaut** ), de vous connecter à distance sur un ordinateur et de le contrôler aisément avec un léger délai, en utilisant son clavier et sa souris à distance.
+Utiliser l'adresse ip 193.190.65.82 et le port 33892 (modifier)
 
 [Notre infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure) ne permettra une telle opération que depuis le LAN de l'EPHEC, en fonction du PC ciblé. Une fois la connexion établie, ouvrez l'interface graphique de Proxmox sur votre navigateur.
 

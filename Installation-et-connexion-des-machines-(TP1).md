@@ -155,8 +155,7 @@ Une simple vérification de la connectivité de bout en bout via des pings entre
 </details>
 
 <details>
-  <summary>Vérifier le ping de la VM 3 vers la VM 1 :</summary>
-    ![46](https://github.com/user-attachments/assets/f9194f6e-d7e7-4ec6-b7b6-de0251930243)
+  <summary>Vérifier le ping de la VM 1 vers la VM 2 :</summary>
 
- 
+  ![46](https://github.com/user-attachments/assets/f9194f6e-d7e7-4ec6-b7b6-de0251930243)
 </details>

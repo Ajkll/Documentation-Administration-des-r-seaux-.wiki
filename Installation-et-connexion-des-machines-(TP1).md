@@ -119,7 +119,7 @@ Note: Proxmox offre la possibilité par un simple double-click sur votre Vm de l
   ![61](https://github.com/user-attachments/assets/a3f62d71-0165-4f40-a19b-07822bb0d66d)
 </details>
 
-Résolution possible de problème lier a notre infrastructure: 
+Note: Résolution possible de problème lier a notre infrastructure: 
 
 <details>
   <summary>Si vous ne parvenez pas à éditer vos fichiers : Configurer SPICE pour les VMs</summary>

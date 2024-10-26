@@ -2,7 +2,7 @@
 
 - [Page de documentation connexe](#page-de-documentation-connexe)
 - [Proxmox : Accès au superviseur](#proxmox--accès-au-superviseur)
-- [Créer deux Linux Bridge et une VM](#créer-deux-linux-bridge-et-une-vm)
+- [Créer deux Linux Bridge et vos deux disque virtuelle](#Créer-deux-Linux-Bridge-et-vos-deux-disque-virtuelle)
 - [Installer Debian](#installer-debian)
 - [Configurer les IPs et Default Gateway](#configurer-les-ips-et-default-gateway)
 - [Activer le routage](#activer-le-routage)
@@ -34,9 +34,11 @@ Nous utiliserons l'adresse ip 193.190.65.82 et le port 33892 (modifier) ; veuill
 
 </details>
 
+Note: vous trouverez en fin de page dans la section lien utile un lien pour vous expliquez [comment utilisez RDP](#liens-utiles)
+
 ---
 
-## Créer deux Linux Bridge et une VM
+## Créer deux Linux Bridge et vos deux disque virtuelle
 
 La prochaine étape pour réaliser [l'infrastructure visée](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure) consiste à configurer votre hyperviseur Proxmox afin de gérer tous les éléments nécessaires à son bon fonctionnement, vis-à-vis de l'hôte sur lequel l'hyperviseur Proxmox est installé.  
 Vous pouvez configurer les parties relatives à la section hardware de votre hyperviseur. Nous configurerons les points suivants :
@@ -46,9 +48,8 @@ Nous choisirons la vm 103 comme routeur.
 
 <details>
   <summary>Créer deux Linux bridges</summary>
+  ![efddddddd](https://github.com/user-attachments/assets/973e6d49-a808-4ea4-bd83-1f4b362ed5ca)
 
-  ![45](https://github.com/user-attachments/assets/0c38f915-4373-4dc3-ab4e-b20860f10115)  
-  ![46](https://github.com/user-attachments/assets/fb6c2912-39b5-48c1-8206-6d44b292a4a5)
 
 </details>
 

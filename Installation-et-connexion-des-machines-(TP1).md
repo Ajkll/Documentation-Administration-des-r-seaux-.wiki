@@ -47,8 +47,8 @@ Deux Linux bridges permettront de compléter notre infrastructure et de connecte
 Nous choisirons la vm 103 comme routeur.
 
 <details>
-  <summary>Linux-bridges</summary>
-  ![Linux-bridges](https://github.com/user-attachments/assets/973e6d49-a808-4ea4-bd83-1f4b362ed5ca)
+  <summary>vmbr</summary>
+  ![vmbr](https://github.com/user-attachments/assets/973e6d49-a808-4ea4-bd83-1f4b362ed5ca)
 
 
 </details>

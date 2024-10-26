@@ -147,7 +147,7 @@ Note: Résolution possible de problème lier a notre infrastructure:
 
 ## Vérification de la connectivité
 
-Une simple vérification de la connectivité de bout en bout via des pings entre les différentes VMs devrait cela confirmer la bonne mise en place de cette procédure. En cas d'erreur, veuillez vous référer à la [documentation officielle de Proxmox](https://pve.proxmox.com/pve-docs/) ou relire les points précédents.
+Une simple vérification de la connectivité de bout en bout via des pings entre les différentes VMs devrait alors confirmer la bonne mise en place de cette procédure. En cas d'erreur, veuillez vous référer à la [documentation officielle de Proxmox](https://pve.proxmox.com/pve-docs/) ou relire les points précédents.
 
 <details>
   <summary>Vérifier le ping de la VM 1 vers la VM 3 :</summary>

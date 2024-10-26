@@ -69,7 +69,7 @@ Note : Pour la sécurité de vos disques virtuels, nous mettrons en place une so
 
 Proxmox vous permet d'installer l'OS de votre choix. Pour ce faire, procurez-vous une image ISO : dans notre cas, Debian 12 (parfaitement adaptée pour Proxmox) sera utilisée. Vous pouvez télécharger l'ISO ici : [Debian 12.7.0 ISO](https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-12.7.0-amd64-netinst.iso).
 
-La configuration des VM et de leurs OS est simple et linéaire. Cependant, faites attention à bien installer vos préférences ainsi que les informations réseau relatives à notre infrastructure, notamment le GRUB, sans quoi votre VM ne parviendra pas à démarrer Debian.
+La configuration des VM et de leurs OS est simple et linéaire. Cependant, faites attention à bien installer vos préférences ainsi que les informations réseau relatives à notre [infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure), notamment le GRUB, sans quoi votre VM ne parviendra pas à démarrer Debian.
 
 <details>
   <summary>Hardware virtuel de la VM 1 :</summary>

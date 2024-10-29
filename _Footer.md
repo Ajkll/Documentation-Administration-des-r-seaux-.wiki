@@ -9,7 +9,6 @@ Bienvenue sur notre wiki GitHub consacré au cours *Administration des réseaux*
 Ce wiki contient les ressources relatives à la compréhension des points abordés lors du TP1.  
 Notre projet vise à mettre en pratique les concepts et compétences acquises au cours de ces travaux pratiques.
 
----
 
 ## Liens vers les ressources principales :
 

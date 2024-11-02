@@ -2,7 +2,7 @@
 
 - [Page de documentation connexe](#page-de-documentation-connexe)
 - [Proxmox : Accès au superviseur](#proxmox--accès-au-superviseur)
-- [Créer deux Linux Bridge et vos deux disque virtuelle](#Créer-deux-Linux-Bridge-et-vos-deux-disque-virtuelle)
+- [Créer deux Linux Bridge et vos deux disque virtuels](#Créer-deux-Linux-Bridge-et-vos-deux-disque-virtuels)
 - [Installer Debian](#installer-debian)
 - [Configurer les IPs et Default Gateway](#configurer-les-ips-et-default-gateway)
 - [Activer le routage](#activer-le-routage)
@@ -38,7 +38,7 @@ Note: vous trouverez en fin de page dans la section lien utile un lien pour vous
 
 ---
 
-## Créer deux Linux Bridge et vos deux disque virtuelle
+## Créer deux Linux Bridge et vos deux disque virtuels
 
 La prochaine étape pour réaliser [l'infrastructure visée](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure) consiste à configurer votre hyperviseur Proxmox afin de gérer tous les éléments nécessaires à son bon fonctionnement, vis-à-vis de l'hôte sur lequel l'hyperviseur Proxmox est installé.  
 Vous pouvez configurer les parties relatives à la section hardware de votre hyperviseur. Nous configurerons les points suivants :

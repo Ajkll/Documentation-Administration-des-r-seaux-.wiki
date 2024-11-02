@@ -2,7 +2,7 @@
 
 - [Installation Proxmox](#installation-proxmox)
 - [Configuration de Proxmox](#configuration-de-proxmox)
-- [Proxmox Enterprise Repository (payant)](#Proxmox-Enterprise-Repository-(payant))
+- [Proxmox Enterprise Repository](#Proxmox-Enterprise-Repository)
 - [Liens utiles](#liens-utiles)
 
 

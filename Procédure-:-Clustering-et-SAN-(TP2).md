@@ -23,8 +23,11 @@ Il vous faut également une seconde instance de [proxmox](https://github.com/Ajk
 Pour recevoir des mises à jour sur les installation Debian, il faut indiquer aux systèmes les liens des dépôts à utiliser. Par défaut ceux de proxmox sont configurés, remplacer le contenu du fichier /etc/apt/sources.list par ceci :
 
 `deb http://ftp.debian.org/debian bookworm main contrib`
+
 `deb http://ftp.debian.org/debian bookworm-updates main contrib`
+
 `deb http://download.proxmox.com/debian/pve bookworm pve-no-subscription`
+
 `deb http://security.debian.org/debian-security bookworm-security main contrib`
 
 [image]

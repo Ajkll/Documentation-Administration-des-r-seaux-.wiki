@@ -37,9 +37,7 @@ Bien que Proxmox soit un logiciel gratuit et open source, il est important de no
 
 Cependant, pour nos tests dans un contexte éducatif, nous allons désactiver ce service payant et utiliser le repository gratuit proposé par Proxmox. Bien que celui-ci soit moins fiable , il est suffisant pour nos besoins.
 
-### Instructions
-
-1. **Supprimez le contenu payant** se trouvant dans `/etc/apt/sources.list.d/*`.
+**Supprimez le contenu payant** se trouvant dans `/etc/apt/sources.list.d/*`.
 
    <details>
      <summary>Commande pour supprimer le contenu de /etc/apt/sources.list.d/*</summary>
@@ -52,11 +50,12 @@ Cependant, pour nos tests dans un contexte éducatif, nous allons désactiver ce
 
    </details>
 
-2. **Ajoutez ensuite les listes de repositories gratuits** en modifiant le contenu du fichier `/etc/apt/sources.list` :
+**Ajoutez ensuite les listes de repositories gratuits** en modifiant le contenu du fichier `/etc/apt/sources.list` :
 
    <details>
      <summary>Liste des repositories gratuits</summary>
-     ![zefzefeeee](https://github.com/user-attachments/assets/96c59a00-10ae-4420-9d5b-2bad67419304)
+
+      ![zefzefeeee](https://github.com/user-attachments/assets/96c59a00-10ae-4420-9d5b-2bad67419304)
 
      ```plaintext
      deb http://ftp.debian.org/debian bookworm main contrib

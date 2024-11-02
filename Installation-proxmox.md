@@ -35,40 +35,39 @@ Note: Dans le cadre ou vous voudriez mettre en œuvre un cluster constituer de p
 
 Bien que Proxmox soit un logiciel gratuit et open source, il est important de noter qu'il propose également un repository payant. Ce repository contient des mises à jour testées et validées par l'équipe de Proxmox, ce qui garantit une plus grande stabilité pour les environnements de production.
 
-Cependant, pour nos tests dans un contexte éducatif, nous allons désactiver ce service payant et utiliser le repository gratuit proposé par Proxmox. Bien que celui-ci soit moins fiable , il est suffisant pour nos besoins.
+Cependant, pour nos tests dans un contexte éducatif, nous allons désactiver ce service payant et utiliser le repository gratuit proposé par Proxmox. Bien que celui-ci soit moins fiable, il est suffisant pour nos besoins.
 
 **Supprimez le contenu payant** se trouvant dans `/etc/apt/sources.list.d/*`.
 
-   <details>
-     <summary>Commande pour supprimer le contenu de /etc/apt/sources.list.d/*</summary>
+<details>
+  <summary>Commande pour supprimer le contenu de /etc/apt/sources.list.d/*</summary>
 
-     ```bash
-     sudo rm -rf /etc/apt/sources.list.d/*
-     ```
-     
-    ![zerezree](https://github.com/user-attachments/assets/743994b3-0c4f-4122-9540-de732bb9431e)
+  ```bash
+  sudo rm -rf /etc/apt/sources.list.d/*
+  ```
 
-   </details>
+  ![zerezree](https://github.com/user-attachments/assets/743994b3-0c4f-4122-9540-de732bb9431e)
+
+</details>
 
 **Ajoutez ensuite les listes de repositories gratuits** en modifiant le contenu du fichier `/etc/apt/sources.list` :
 
-   <details>
-     <summary>Liste des repositories gratuits</summary>
+<details>
+  <summary>Liste des repositories gratuits</summary>
 
-     
+  ```plaintext
+  deb http://ftp.debian.org/debian bookworm main contrib
+  deb http://ftp.debian.org/debian bookworm-updates main contrib
+  # Proxmox VE pve-no-subscription repository fourni par proxmox.com,
+  # Non recommandé pour un usage en production
+  deb http://download.proxmox.com/debian/pve bookworm pve-no-subscription
+  # Mises à jour de sécurité
+  deb http://security.debian.org/debian-security bookworm-security main contrib
+  ```
 
-     ```plaintext
-     deb http://ftp.debian.org/debian bookworm main contrib
-     deb http://ftp.debian.org/debian bookworm-updates main contrib
-     # Proxmox VE pve-no-subscription repository fourni par proxmox.com,
-     # Non recommandé pour un usage en production
-     deb http://download.proxmox.com/debian/pve bookworm pve-no-subscription
-     # Mises à jour de sécurité
-     deb http://security.debian.org/debian-security bookworm-security main contrib
-     ```
-     ![zefzefeeee](https://github.com/user-attachments/assets/06e28c9a-f441-4888-9db9-29173f49643e)
+  ![zefzefeeee](https://github.com/user-attachments/assets/06e28c9a-f441-4888-9db9-29173f49643e)
 
-   </details>
+</details>
 
 
   

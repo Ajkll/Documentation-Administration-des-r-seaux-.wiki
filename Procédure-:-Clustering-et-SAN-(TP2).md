@@ -54,6 +54,24 @@ Puis répétez ces trois étapes sur l'autre hyperviseur, à la différence qu l
 
 # Création du cluster
 
+On va créer le cluster dans l'hyperviseur 1. Allez dans Datacenter > Cluster > Create Cluster et créez-le avec le nom cluster-22 le bridge _migration_
+
+[image]
+
+Allez dans Datacenter > Cluster > Join Information et copiez le lien :
+
+[image]
+
+Dans l'hyperviseur 2, allez dans Datacenter > Cluster > Join Cluster et collez le lien :
+
+[image]
+
+Enfin allez dans Datacenter > Options > Migration Settings et entrez l'IP du bridge _migration_ :
+
+[image]
+
+# Configuration SAN
+
 
 
 

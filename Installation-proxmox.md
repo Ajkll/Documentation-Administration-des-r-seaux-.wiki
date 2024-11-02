@@ -29,8 +29,10 @@ L'adresse [https://hyp-01.lssystem.be](https://hyp-01.lssystem.be) nous a été 
 
 </details>
 
+Note: Dans le cadre ou vous voudriez mettre en œuvre un cluster constituer de plusieurs proxmox, veuillez choisire une ip differentes et cohérentes avec votre infrastructure.
 
 
+  
 ---
 
 ## Liens utiles

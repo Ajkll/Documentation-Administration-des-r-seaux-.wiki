@@ -54,7 +54,6 @@ Cependant, pour nos tests dans un contexte éducatif, nous allons désactiver ce
 
    <details>
      <summary>Liste des repositories gratuits</summary>
-     ![zefzefeeee](https://github.com/user-attachments/assets/06e28c9a-f441-4888-9db9-29173f49643e)
 
      
 
@@ -67,6 +66,8 @@ Cependant, pour nos tests dans un contexte éducatif, nous allons désactiver ce
      # Mises à jour de sécurité
      deb http://security.debian.org/debian-security bookworm-security main contrib
      ```
+     ![zefzefeeee](https://github.com/user-attachments/assets/06e28c9a-f441-4888-9db9-29173f49643e)
+
    </details>
 
 

@@ -12,6 +12,26 @@
 
 ---
 
+# Avant de commencer
+
+Pour cette procédure il est nécessaire d'avoir au moins 2 VM avec Debian installé. Pour le faie, suivre la [procédure d'installation](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Installation-et-connexion-des-machines-(TP1)#installer-debian).
+
+Il vous faut également une seconde instance de [proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox), que vous pouvez créer en suivant [ce tutoriel](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Installation-et-connexion-des-machines-(TP1)#proxmox--acc%C3%A8s-au-superviseur).
+
+# (optionnel mais recommandé) permettre les mise à jour Debian
+
+Pour recevoir des mises à jour sur les installation Debian, il faut indiquer aux systèmes les liens des dépôts à utiliser. Par défaut ceux de proxmox sont configurés, remplacer le contenu du fichier /etc/apt/sources.list par ceci :
+
+`deb http://ftp.debian.org/debian bookworm main contrib`
+`deb http://ftp.debian.org/debian bookworm-updates main contrib`
+`deb http://download.proxmox.com/debian/pve bookworm pve-no-subscription`
+`deb http://security.debian.org/debian-security bookworm-security main contrib`
+
+[image]
+
+# Création des Linux Bridges
+
+
 
 ---
 ## Liens Utiles

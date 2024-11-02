@@ -51,13 +51,13 @@ Mettez ensuite les liste gratuite en modifiant le contenue du fichier /etc/apt/s
   <summary>Liste gratuites</summary>
 
   ![zefzefeeee](https://github.com/user-attachments/assets/96c59a00-10ae-4420-9d5b-2bad67419304)
-  "deb http://ftp.debian.org/debian bookworm main contrib
+  'deb http://ftp.debian.org/debian bookworm main contrib
 deb http://ftp.debian.org/debian bookworm-updates main contrib
 # Proxmox VE pve-no-subscription repository provided by proxmox.com,
 # NOT recommended for production use
 deb http://download.proxmox.com/debian/pve bookworm pve-no-subscription
 # security updates
-deb http://security.debian.org/debian-security bookworm-security main contrib"
+deb http://security.debian.org/debian-security bookworm-security main contrib'
 
 
 

@@ -31,6 +31,13 @@ L'adresse [https://hyp-01.lssystem.be](https://hyp-01.lssystem.be) nous a été 
 
 Note: Dans le cadre ou vous voudriez mettre en œuvre un cluster constituer de plusieurs proxmox, veuillez choisire une ip differentes et cohérentes avec votre infrastructure.
 
+## Proxmox Enterprise Repository (payant)
+
+Bien que gratuit et open source il est bon de noter que Proxmox propose un repository payant , ce repository contient des mises a jour tester par proxmox et valider par eux meme, bien que cela permet plus de stabilité pour un environment de deployment nous nous contenterons pour nos testes/ context educative de desactiver ce service et d'opter pour le repository moin fiable mais gratuit proposer par proxmox egalement pour ce fair;
+
+
+
+
 
   
 ---

@@ -36,6 +36,7 @@ Note: Dans le cadre ou vous voudriez mettre en œuvre un cluster constituer de p
 Bien que gratuit et open source il est bon de noter que Proxmox propose un repository payant , ce repository contient des mises a jour tester par proxmox et valider par eux meme, bien que cela permet plus de stabilité pour un environment de deployment nous nous contenterons pour nos testes/ context educative de desactiver ce service et d'opter pour le repository moin fiable mais gratuit proposer par proxmox egalement pour ce fair;
 
 
+![zerezree](https://github.com/user-attachments/assets/743994b3-0c4f-4122-9540-de732bb9431e)
 
 
 

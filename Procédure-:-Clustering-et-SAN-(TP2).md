@@ -32,7 +32,30 @@ Pour recevoir des mises à jour sur les installation Debian, il faut indiquer au
 
 [image]
 
-# Création des Linux Bridges
+# Création des Linux Bridge
+
+On va créer six bridges, trois sur chacun des hyperviseurs. Ils se nommerons _san_, _migration_ et _lan_.
+
+Sur le premier hyperviseur, créez le bridge _san_, avec les informations si-dessous :
+
+[image]
+
+Créez ensuite _migration_ avec cette configuration :
+
+[image]
+
+Et enfin _lan_ avec cette configuration :
+
+[image]
+
+Puis répétez ces trois étapes sur l'autre hyperviseur, à la différence qu le bridge _san_ du deuxième hyperviseur doit avoir comme IP 10.250.2.22/24 10.250.2.222/24 :
+
+[image]
+
+# Création du cluster
+
+
+
 
 
 

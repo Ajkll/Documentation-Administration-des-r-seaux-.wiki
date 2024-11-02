@@ -33,38 +33,42 @@ Note: Dans le cadre ou vous voudriez mettre en œuvre un cluster constituer de p
 
 ## Proxmox Enterprise Repository (payant)
 
-Bien que gratuit et open source il est bon de noter que Proxmox propose un repository payant , ce repository contient des mises a jour tester par proxmox et valider par eux meme, bien que cela permet plus de stabilité pour un environment de deployment nous nous contenterons pour nos testes/ context educative de desactiver ce service et d'opter pour le repository moin fiable mais gratuit proposer par proxmox egalement pour ce fair;
+Bien que Proxmox soit un logiciel gratuit et open source, il est important de noter qu'il propose également un repository payant. Ce repository contient des mises à jour testées et validées par l'équipe de Proxmox, ce qui garantit une plus grande stabilité pour les environnements de production.
 
-Supprimer tous le contenue payant se trouvant ici: /etc/apt/sources.list.d/*
+Cependant, pour nos tests dans un contexte éducatif, nous allons désactiver ce service payant et utiliser le repository gratuit proposé par Proxmox. Bien que celui-ci soit moins fiable , il est suffisant pour nos besoins.
 
-<details>
-  <summary>Commande pour supprimer /etc/apt/sources.list.d/*</summary>
+### Instructions
 
-  ![zerezree](https://github.com/user-attachments/assets/743994b3-0c4f-4122-9540-de732bb9431e)
+1. **Supprimez le contenu payant** se trouvant dans `/etc/apt/sources.list.d/*`.
 
-</details>
+   <details>
+     <summary>Commande pour supprimer le contenu de /etc/apt/sources.list.d/*</summary>
 
-Mettez ensuite les liste gratuite en modifiant le contenue du fichier /etc/apt/sources.list : 
+     ```bash
+     sudo rm -rf /etc/apt/sources.list.d/*
+     ```
+     
+    ![zerezree](https://github.com/user-attachments/assets/743994b3-0c4f-4122-9540-de732bb9431e)
 
+   </details>
 
-<details>
-  <summary>Liste gratuites</summary>
+2. **Ajoutez ensuite les listes de repositories gratuits** en modifiant le contenu du fichier `/etc/apt/sources.list` :
 
-  ![zefzefeeee](https://github.com/user-attachments/assets/96c59a00-10ae-4420-9d5b-2bad67419304)
+   <details>
+     <summary>Liste des repositories gratuits</summary>
+     ![zefzefeeee](https://github.com/user-attachments/assets/96c59a00-10ae-4420-9d5b-2bad67419304)
 
-```plaintext
-deb http://ftp.debian.org/debian bookworm main contrib
-deb http://ftp.debian.org/debian bookworm-updates main contrib
-# Proxmox VE pve-no-subscription repository provided by proxmox.com,
-# NOT recommended for production use
-deb http://download.proxmox.com/debian/pve bookworm pve-no-subscription
-# security updates
-deb http://security.debian.org/debian-security bookworm-security main contrib
-```
+     ```plaintext
+     deb http://ftp.debian.org/debian bookworm main contrib
+     deb http://ftp.debian.org/debian bookworm-updates main contrib
+     # Proxmox VE pve-no-subscription repository fourni par proxmox.com,
+     # Non recommandé pour un usage en production
+     deb http://download.proxmox.com/debian/pve bookworm pve-no-subscription
+     # Mises à jour de sécurité
+     deb http://security.debian.org/debian-security bookworm-security main contrib
+     ```
+   </details>
 
-
-
-</details>
 
   
 ---

@@ -157,8 +157,13 @@ Une simple vérification de la connectivité de bout en bout via des pings entre
 
  
 </details>
-_Note : continuer la vérification pour vous assurer de la connectivité de bout en bout._
+Note : continuer la vérification pour vous assurer de la connectivité de bout en bout.
 ---
+## Bonus Connectivité internet
+
+Si vous souhaité aller plus loin et connecter vos Vm a internet par le biais de Vmbr0:
+veuillez suivre ce [tutorielle](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Connectez-vos-Machine-Virtuelle-%C3%A0-Internet)
+
 ## Liens Utiles
 
 - [Documentation Proxmox](https://pve.proxmox.com/wiki/Main_Page)

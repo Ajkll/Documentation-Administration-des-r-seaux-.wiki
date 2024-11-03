@@ -8,6 +8,13 @@
 
 ## Page de documentation connexe
 
+Consultation conseiller:
+
+-[Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox)
+
+-[Notre Infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure)
+
+-[Connectez vos Machine Virtuelle à Internet](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Connectez-vos-Machine-Virtuelle-%C3%A0-Internet)
 
 ---
 
@@ -245,9 +252,21 @@ Vos 2 vm pourrons communiquer comme avant maintenant grâce à notre réseau lan
 
 
 </details>
-Note: vérifier la communication de bout en bout par vous même! 
-  
+Note: vérifier la communication de bout en bout par vous même!
+
+# Conclusion
+
+Notre Procédure touche a sa fin , vous posséder maintenant un cluster complet et fonctionnel , nous ne somme pas plus attarder sur les raison pour lesquelles nous réalisons un cluster dans cette procédure et pas moins sur notre infrastructure ,
+
+Pour obtenir ces informations veuillez consulter respectivement ces 2 lien vers nos page dédies :
+
+-[Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox)
+-[Notre Infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure)
+
+
 ---
 ## Liens Utiles
 
-- 
+- [documentation officielle Proxmox](https://www.proxmox.com/en/downloads/proxmox-virtual-environment/documentation)
+
+-[forum officielle Proxmox](https://forum.proxmox.com/)

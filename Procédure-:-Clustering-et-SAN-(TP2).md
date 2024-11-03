@@ -141,8 +141,28 @@ Mais avant cela veuillez redémarrer vos proxmox et vérifier:
 
 Nous allons maintenant configurer le "san" notre réseau(lan pour les fichiers) dédié au partage et au stockage de données. 
 
-Nous voudrions donc que ce réseau soit accesible
+Nous voudrions donc que ce réseau soit accessible par nos deux hyperviseur , nous ajoutons donc  
 
+<details>
+  <summary>Que vos cluster sont correctement mit à jour dans proxmox VE</summary>
+  
+
+  ![202020](https://github.com/user-attachments/assets/2f62311a-211e-45de-aac3-8781da9bf175)
+
+
+
+
+</details>
+
+<details>
+  <summary>Que vos cluster sont correctement mit à jour dans proxmox VE</summary>
+  
+  ![30303](https://github.com/user-attachments/assets/32477af3-2705-4f3b-83f9-a4288234b361)
+
+
+
+
+</details>
 
 ---
 ## Liens Utiles

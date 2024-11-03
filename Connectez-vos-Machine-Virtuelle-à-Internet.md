@@ -129,3 +129,5 @@ Vous devriez maintenant pouvoir Ping Internet depuis n’importe quelle Vm conne
 </details>
 
 ## Liens utile 
+
+-[Nat: rfc3022](https://www.rfc-editor.org/rfc/rfc3022)

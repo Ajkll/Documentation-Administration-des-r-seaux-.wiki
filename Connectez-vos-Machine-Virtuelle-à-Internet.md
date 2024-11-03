@@ -24,7 +24,9 @@ Heureusement nous avons accès grâce à notre administrateur réseau en charge 
   <summary>Ping depuis le shell de votre proxmox 1 et 2</summary>
 
 
-  ![Uploading edeeeeeeeeeeeeeeeeeeeeeeee.png…]()
+ 
+  ![edeeeeeeeeeeeeeeeeeeeeeeee](https://github.com/user-attachments/assets/aa4f1a0a-272b-455c-b85d-07ba85e901e2)
+
 
 
 </details>
@@ -108,6 +110,20 @@ table ip filter {
 
 ## Verification
 
-Vous devriez maintenant pouvoir Ping Internet depuis n’importe quelle Vm , n'oublier pas d’applique les modification sauvegarder , avec cette commande: `sudo nft -f /etc/nftables.conf`.
+Vous devriez maintenant pouvoir Ping Internet depuis n’importe quelle Vm connecter a notre VM103 , n'oublier pas d’applique les modification sauvegarder , avec cette commande: `sudo nft -f /etc/nftables.conf`.
+
+<details>
+  <summary>Ping de internet depuis VM101 et VM102</summary>
+
+   
+  ![erfrrrrr](https://github.com/user-attachments/assets/074c27ff-8402-4af5-952f-67ae082e559d)
+
+
+
+  ![erzereeeeee](https://github.com/user-attachments/assets/e9f4e294-52a7-4e7d-aea6-6f10284d2645)
+
+
+
+</details>
 
 ## Liens utile 

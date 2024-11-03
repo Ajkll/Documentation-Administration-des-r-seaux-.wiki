@@ -25,6 +25,8 @@ Nous notons que nos VM accèdent à Internet via le Linux bridge vmbr0, que nos 
 
 #### En Résumer
 
+-Les bridges Vmbr1 et Vmbr2 sont juste des connections a nos interfaces physique de nos vm et agissent donc simplement comme des Switch en résolvant les adresse mac (couche 2 pas de routage ici) .
+
 -Le bridge migration est donc le bridge réseau qui sera utilisé spécifiquement pour la communication entre les nœuds du cluster, en particulier pour les opérations de migration.
 
 -Le bridge lan est un réseau(lan) privée pour nos 2 vm. 

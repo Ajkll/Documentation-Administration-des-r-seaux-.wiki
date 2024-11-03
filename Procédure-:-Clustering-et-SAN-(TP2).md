@@ -260,8 +260,9 @@ Notre Procédure touche a sa fin , vous posséder maintenant un cluster complet 
 
 Pour obtenir ces informations veuillez consulter respectivement ces 2 lien vers nos page dédies :
 
--[Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox)
--[Notre Infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure)
+- [Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox)
+
+- [Notre Infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure)
 
 
 ---

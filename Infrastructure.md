@@ -26,16 +26,23 @@ Nous notons que nos VM accèdent à Internet via le Linux bridge vmbr0, que nos 
 #### Les ports indiquées:
 
 -RDP ( protocole de contrôle a distance pour acceder au jump) :33892 (modifier)
+
 -ISCSI (protocole d'acces au san utiliser par nos hyp) :3260 (default)
+
 -Accès au superviseurs , :8006 (ex: https://172.16.0.222:8006)
 
 #### Les ip indiquées:
 
 -193.190.65.82 (Ip de la Jump 22 accessible depuis le lan de l'ephec)
+
 -172.16.0.22 (hyp-stu-221)
+
 -172.16.0.222 (hyp-stu-222)
+
 -172.16.2.1 (Interface reseau de VM3 ,default-gateway de VM102)
--172.16.1.1 (Interface reseau de VM3 ,default-gateway coter LAN)   
+
+-172.16.1.1 (Interface reseau de VM3 ,default-gateway coter LAN)  
+ 
 
 
 _Note :les ip des differents Linux bridges sont repris plus bas dans la section [Tableau d'adressage reseaux](#tableau-dadressage-reseaux) pour alléger le schéma (simplifier)_

@@ -43,7 +43,7 @@ Nous notons que nos VM accèdent à Internet via le Linux bridge vmbr0, que nos 
 
 -172.16.1.1 (Interface reseau de VM3 ,default-gateway coter LAN)  
  
-
+---
 
 _Note :les ip des differents Linux bridges sont repris plus bas dans la section [Tableau d'adressage reseaux](#tableau-dadressage-reseaux) pour alléger le schéma (simplifier)_
 

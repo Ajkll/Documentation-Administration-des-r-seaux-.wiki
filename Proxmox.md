@@ -27,11 +27,11 @@
   - Proxmox permet de créer des réseaux virtuels complexes, avec la possibilité de configurer des **bridges** pour connecter les machines virtuelles entre elles ou avec le réseau physique. Il prend également en charge la gestion des **VLANs (Virtual Local Area Networks)**, permettant ainsi de segmenter le trafic réseau de manière fine et sécurisée.
 Un bridge nommé VmbrX (virtuale machine bridge) par proxmox est un bridge linux virtuelle permettant aux machine virtuelle qui y sont connecter de parler entre elle grace au vmbridge qui resolvera les addresse mac et agira comme un switch dans un lan les VM pourront des lors s'envoyer des paquets ou plus généralement de connecter des interfaces réseau entre elle ces bridge sont comme leurs nom l'indique des pont entre les interface virtuelle des vm et les interface physique de leur machine / serveur hôte.
 
-Les bridge utilise donc l'interface réseau physique de l’hôte par exemple `enp6sxx` : 
+   Les bridge utilise donc l'interface réseau physique de l’hôte par exemple `enp6sxx` : 
 
-- "en" signifie que c'est une interface Ethernet.
-- "p6" indique le bus PCI sur lequel la carte réseau est connectée (6 dans notre cas).
-- "sxx" fait référence au slot sur ce bus PCI
+   - "en" signifie que c'est une interface Ethernet.
+   - "p6" indique le bus PCI sur lequel la carte réseau est connectée (6 dans notre cas).
+   - "sxx" fait référence au slot sur ce bus PCI
 
 
 - **Gestion des accès** :

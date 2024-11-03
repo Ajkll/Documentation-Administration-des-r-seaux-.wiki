@@ -133,7 +133,7 @@ Mais avant cela veuillez redémarrer vos proxmox et vérifier :
 
 
   
-  ![Nœds](https://github.com/user-attachments/assets/bd1c2d48-3fc2-4b04-9acb-713512216abc)
+  ![Nœuds](https://github.com/user-attachments/assets/bd1c2d48-3fc2-4b04-9acb-713512216abc)
 
 
 

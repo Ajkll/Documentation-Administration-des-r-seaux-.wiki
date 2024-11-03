@@ -44,27 +44,61 @@ Sur le premier hyperviseur(hyp-stu-221), créez le bridge _san_, _migration_ et 
 
 Note: Faite attention au MTU qui dois être a 9000 pour notre configuration sur l'interface enp6s20 également ! Cela permettra de réduire les fragments de paquets et d’améliorer les performances lors des transferts de données , il n'est donc pas logique et de ce fait pas possible de configurer votre san sur un MTU supérieur à ce que l'interface enp6s20 support (regler donc l'interface physique PCI slote 20 (enp6s20) sur un MTU de 9000).
 
-Répétez les trois étapes sur l'autre superviseur de notre future cluster (hyp-stu-222)
+Répétez les trois étapes sur l'autre superviseur (hyp-stu-222) en gardant en tète qu'il sera un nœud notre future cluster avec (hyp-stu-221), Il vous faudra donc adapter les ip de manière adéquate (cf: [avec les ip que vous avez sélectionner lors des procédures precedentes et en corrélation avec notre [infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure#tableau-d-adressage-reseaux)
 
-[image]
+<details>
+  <summary>Résultat : création des bridge de hyp-stu-222 </summary>
+
+ 
+  ![erreeeeee](https://github.com/user-attachments/assets/c563683e-f948-4a0b-ba53-b04504713b39)
+
+</details>
 
 # Création du cluster
 
-On va créer le cluster dans l'hyperviseur 1. Allez dans Datacenter > Cluster > Create Cluster et créez-le avec le nom cluster-22 le bridge _migration_
+## Définir notre premier Nœud
+ 
+Nous pouvons maintenant créer le cluster dans l'hyperviseur hyp-stu-221; Ce cluster sera composer de nos deux proxmox;
+Affin de créer le cluster rendez vous dans Datacenter > Cluster > Create Cluster et créez-le avec le nom cluster-22 (ou celui de votre choix); Prenez le bridge _migration_
+comme interface physique pour votre cluster network.
+ainsi l'ip associer (10.250.22.22) et ce sera donc l'ip par laquelle (via le bridge migration) l'autre/les autres nœud contacterons votre Vm.
+  
+## Joindre notre second Nœud aux cluster
 
-[image]
+Vous avez donc un cluster avec une seule machine proxmox (1 nœud).
+La procedure pour joindre un autres nœud aux cluster sur proxmox ve : 
 
-Allez dans Datacenter > Cluster > Join Information et copiez le lien :
+Allez dans Datacenter > Cluster > Join Information et copiez le lien (JSON Web Token) celui ci permettra si tout est valide d'ajouter votre seconds hyperviseur (hyp-stu-222) aux cluster :
 
-[image]
+<details>
+  <summary> copiez le lien (JSON Web Token) </summary>
+
+  ![ergergegerg99999999999999](https://github.com/user-attachments/assets/eccbfcc9-3501-4f67-804f-897047cd8640)
+
+
+</details>
 
 Dans l'hyperviseur 2, allez dans Datacenter > Cluster > Join Cluster et collez le lien :
+completer les information demander , ajouter bien votre bridge migration aux cluster network !
 
-[image]
+<details>
+  <summary> coller le lien (JSON Web Token) </summary>
+  
+  ![zfefzeffffffff](https://github.com/user-attachments/assets/51023f8d-2c65-4f53-bd82-867082041d27)
 
-Enfin allez dans Datacenter > Options > Migration Settings et entrez l'IP du bridge _migration_ :
 
-[image]
+
+</details>
+
+Enfin allez dans Datacenter > Options > Migration Settings et entrez l'IP du bridge _migration_ (il sera donc utiliser a cette effet):
+
+<details>
+  <summary> Datacenter > Options > Migration Settings </summary>
+  
+  ![ezreeee](https://github.com/user-attachments/assets/a8baf351-d76c-4fd2-9489-b410dbbf967b)
+
+
+</details>
 
 # Configuration SAN
 

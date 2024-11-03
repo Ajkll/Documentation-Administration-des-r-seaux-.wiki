@@ -23,9 +23,22 @@ _Note : schéma non fini_
 
 Nous notons que nos VM accèdent à Internet via le Linux bridge vmbr0, que nos clusters/VM peuvent communiquer via le Linux bridge "lan", qui est un LAN privé pour notre cluster, et que le Linux bridge Migration assure la migration de nos VM grâce à notre réseau SAN dédié au partage et au stockage de données (MTU de 9000, ce qui permet de réduire les fragments de paquets et d’améliorer les performances lors des transferts de données). Ce réseau SAN est accessible par le protocole iSCSI. LVM est configuré sur notre SAN, ce qui permet d'avoir des espaces de stockage facilement redimensionnables sous la forme de volumes logiques qui peuvent également être déplacés. Tout cela dans notre réseau de stockage dédié (SAN) permet de centraliser les données et de faciliter la migration de VM. Notamment, nous avons une VM101 qui se trouve dans l'autre nœud de notre cluster (hautes performances, haute disponibilité, etc.). Veuillez trouver plus d'informations sur les avantages que le clustering offre via ce [lien](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox).
 
+Les ports indiquées:
+
+-RDP ( protocole de contrôle a distance pour acceder au jump) :33892 (modifier)
+-ISCSI (protocole d'acces au san utiliser par nos hyp) :3260 (default)
+-Accès au superviseurs , :8006 (ex: https://172.16.0.222:8006)
+
+Les ip indiquées:
+
+-193.190.65.82 (Ip de la Jump 22 accessible depuis le lan de l'ephec)
+-172.16.0.22 (hyp-stu-221)
+-172.16.0.222 (hyp-stu-222)
+-172.16.2.1 (Interface reseau de VM3 ,default-gateway de VM102)
+-172.16.1.1 (Interface reseau de VM3 ,default-gateway coter LAN)   
 
 
-
+_Note :les ip des differents Linux bridges sont repris plus bas pour alléger le schéma (simplifier)_
 
 ## Tableau d'adressage reseaux
 

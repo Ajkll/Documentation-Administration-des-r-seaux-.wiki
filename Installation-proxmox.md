@@ -22,7 +22,7 @@ Veuillez noter les spécificités réseau de notre infrastructure et adapter les
 - **Passerelle par défaut** : 172.16.0.1
 - **DNS** : 1.1.1.1
 - **FQDN** : hyp-stu-221.ephec.lab
-- **Interface** : Connectée au bridge MGMT(bridge de managment qui dans notre cas est gérer par l'administrateur) pour que Proxmox ait accès à Internet (voir [Notre infrastructure réseau](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure))
+- **Interface** : Connectée au bridge MGMT(bridge de managment ) pour que Proxmox ait accès à Internet (voir [Notre infrastructure réseau](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure))
 
 <details>
   <summary>Notre Proxmox</summary>

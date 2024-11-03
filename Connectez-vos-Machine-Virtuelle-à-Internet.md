@@ -1,21 +1,23 @@
 # Table des matières
 
 - [Liens utiles](#liens-utiles)
-- [Page de documentation connexe](#page-de-documentation-connexe)
 - [Prérequis](#prérequis)
-- [Comment accéder à Internet](#comment-accéder-à-internet)
+- [Comment acceder a Internet](#comment-acceder-a-internet)
 - [Connexion de la VM103 au Linux Bridge Vmbr0](#connexion-de-la-vm103-au-linux-bridge-vmbr0)
-- [Connexion des autres VMs à Internet via la VM103](#connexion-des-autres-vms-à-internet-via-la-vm103)
-- [Vérification](#vérification)
+- [Connexion des autres VMs a Internet via la VM103](#connexion-des-autres-vms-a-internet-via-la-vm103)
+- [Verification](#verification)
 - [Liens utiles](#liens-utiles)
 
 ---
 
-## Page de documentation connexe
-
 ## Prerequis
 
-## Comment accéder a Internet 
+vous devriez avoir terminer cette procédure avant d’accéder aux présent document : 
+
+-[Installation-et-connexion-des-machines-(TP1)](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Installation-et-connexion-des-machines-(TP1))
+
+
+## Comment acceder a Internet 
 
 Premièrement il nous faudrait idéalement pour accéder à internet une ip publique , une passerelle par défaut ainsi que un dns , éventuellement de la nat.
 Heureusement nous avons accès grâce à notre administrateur réseau en charge des tp à un linux bridge au niveau de nos proxmox ce linux bridge Vmbr0(Mgmt) seras donc essentielle pour que nos proxmox aient accès a internet , tester que vos proxmox arrivent à `ping 8.8.8.8` : 
@@ -31,7 +33,7 @@ Heureusement nous avons accès grâce à notre administrateur réseau en charge 
 
 </details>
 
-## Connecter Votre Vm103 au Linux bridge Vmbr0
+## Connexion de la VM103 au Linux Bridge Vmbr0
 
 Comme nous avons accès a internet depuis notre vmbr0 nous y connecterons simplement une interface de notre vm103 : 
 
@@ -47,7 +49,7 @@ Comme nous avons accès a internet depuis notre vmbr0 nous y connecterons simple
 </details>
 Note: nous supposons que votre VM103 est la vm fessant office de routeur pour vos autres vm
 
-## Connection des autre vm a internet via la VM103
+## Connexion des autres VMs a Internet via la VM103
 
 Vous l'aurez surement remarquer , nous travaillons avec des ip privé défini par la norme RFC 1918 pour les réseaux internes, ces tranches '172.16.1.0/24', '172.16.0.0/24', et '172.16.2.0/24' ne sont donc pas routables (sur internet du moins);
 

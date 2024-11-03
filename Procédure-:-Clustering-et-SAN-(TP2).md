@@ -14,7 +14,7 @@
 
 ---
 
-## Page de documentation connexe
+## Pages de documentation connexe
 
 Consultation conseillée:
 

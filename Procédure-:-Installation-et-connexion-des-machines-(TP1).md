@@ -7,6 +7,7 @@
 - [Configurer les IPs et Default Gateway](#configurer-les-ips-et-default-gateway)
 - [Activer le routage](#activer-le-routage)
 - [Vérification de la connectivité](#vérification-de-la-connectivité)
+- [Bonus Connectivite internet](#Bonus-Connectivite-internet)
 - [Liens utile](#liens-utiles)
 
 ---
@@ -163,9 +164,9 @@ Note : continuer la vérification pour vous assurer de la connectivité de bout 
 
 
 
-## Bonus Connectivité internet
+## Bonus Connectivite internet
 
-Si vous souhaité aller plus loin et connecter vos Vm a internet par le biais de Vmbr0:
+Si vous souhaité aller plus loin et connecter vos Vm à internet par le biais de Vmbr0:
 veuillez suivre ce [tutorielle](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Connectez-vos-Machine-Virtuelle-%C3%A0-Internet)
 
 ## Liens Utiles

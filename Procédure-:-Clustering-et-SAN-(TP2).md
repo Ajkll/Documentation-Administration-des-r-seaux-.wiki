@@ -100,7 +100,9 @@ Enfin allez dans Datacenter > Options > Migration Settings et entrez l'IP du bri
 
 
 </details>
-Note: Il est important que vos proxmox n'entre pas en conflit pour pouvoir rejoindre le même datacenter(cluster) , aussi bien si vos proxmox ont le meme nom, penser a changer le nom du proxmox voulant rejoindre le cluster, en modifiant les fichiez  avec nano: ` nano /etc/hostname ` et ` nano /etc/hosts `
+Note: Il est important que vos proxmox n'entre pas en conflit pour pouvoir rejoindre le même datacenter(cluster) , aussi bien si vos proxmox ont le meme nom, penser a changer le nom du proxmox voulant rejoindre le cluster, en modifiant les fichiez avec : 
+
+` nano /etc/hostname ` et ` nano /etc/hosts `
 
 
 

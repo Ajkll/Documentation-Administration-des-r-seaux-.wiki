@@ -1,4 +1,10 @@
-#Notre infrastructure réseau
+# Table des matières
+
+- [Notre infrastructure réseau](#Notre-infrastructure-réseau)
+- [Tableau d’adressage réseaux](#Tableau-d’adressage-réseaux)
+
+
+## Notre infrastructure réseau
 ---
 ## Schéma réseau simplifier 
 ![Sans titre](https://github.com/user-attachments/assets/a1937447-f684-4dcc-a21a-7933cb7bda06) 

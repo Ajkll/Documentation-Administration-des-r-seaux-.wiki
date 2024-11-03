@@ -12,7 +12,8 @@
 
 # Installation Proxmox
 
-L'adresse [https://hyp-01.lssystem.be](https://hyp-01.lssystem.be) nous a été fournie. Depuis cette adresse, nous accédons au superviseur Proxmox déjà configuré. Nous allons configurer notre propre serveur Proxmox en suivant une installation graphique depuis l'onglet console de l'interface graphique de Proxmox déjà en place (pas la nôtre). Veuillez noter les spécificités réseau de notre infrastructure et adapter les configurations à vos besoins.
+L'adresse [https://hyp-01.lssystem.be](https://hyp-01.lssystem.be) nous a été fournie. Depuis cette adresse, nous accédons au superviseur Proxmox déjà configuré. Nous allons configurer notre propre serveur Proxmox en suivant une installation graphique depuis l'onglet console de l'interface graphique du Proxmox déjà mis en place par notre administrateur. 
+Veuillez noter les spécificités réseau de notre infrastructure et adapter les configurations à vos besoins.
 
 ### Configuration de Proxmox
 
@@ -36,7 +37,7 @@ Note: Dans le cadre ou vous voudriez mettre en œuvre un cluster constituer de p
 
 Bien que Proxmox soit un logiciel gratuit et open source, il est important de noter qu'il propose également un repository payant. Ce repository contient des mises à jour testées et validées par l'équipe de Proxmox, ce qui garantit une plus grande stabilité pour les environnements de production.
 
-Cependant, pour nos tests dans un contexte éducatif, nous allons désactiver ce service payant et utiliser le repository gratuit proposé par Proxmox. Bien que celui-ci soit moins fiable, il est suffisant pour nos besoins.
+Cependant, pour nos tests dans un contexte éducatif, nous allons désactiver ce service payant et utiliser le repository gratuit proposé par Proxmox. Bien que celui-ci soit moins fiable.
 
 **Supprimez le contenu payant** se trouvant dans `/etc/apt/sources.list.d/*`.
 
@@ -78,3 +79,4 @@ Cependant, pour nos tests dans un contexte éducatif, nous allons désactiver ce
 
 - [Documentation Proxmox](https://pve.proxmox.com/wiki/Main_Page)
 - [Prise en Main de Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox)
+- [Notre infrastructure réseau](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure)

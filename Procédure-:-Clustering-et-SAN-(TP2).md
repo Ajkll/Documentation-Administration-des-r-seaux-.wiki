@@ -13,9 +13,11 @@
 
 # Avant de commencer
 
-Pour cette procédure il est nécessaire d'avoir au moins 2 VM avec Debian installé. Pour le faie, suivre la [procédure d'installation](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Installation-et-connexion-des-machines-(TP1)#installer-debian).
+Pour cette procédure il est nécessaire d'avoir au moins 2 VM avec Debian installé. Pour le ce fair, suivrez la [procédure d'installation](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Installation-et-connexion-des-machines-(TP1)#installer-debian).
 
 Il vous faut également une seconde instance de [proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox), que vous pouvez créer en suivant [ce tutoriel](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Installation-proxmox).
+
+Finalement connectez-vous a votre environnement de travaille en suivant ce [tutorielle](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox-:-Acc%C3%A8s-au-superviseur)
 
 
 
@@ -23,17 +25,23 @@ Il vous faut également une seconde instance de [proxmox](https://github.com/Ajk
 
 On va créer six bridges, trois sur chacun des hyperviseurs. Ils se nommerons _san_, _migration_ et _lan_.
 
-Sur le premier hyperviseur, créez le bridge _san_, avec les informations si-dessous :
+Sur le premier hyperviseur(hyp-stu-221), créez le bridge _san_, _migration_ et _lan_ : 
 
-[image]
 
-Créez ensuite _migration_ avec cette configuration :
+<details>
+  <summary>Création des 3 bridges de Hyp-stu-221 </summary>
 
-[image]
+  Notre configuration est détailler dans notre [infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure#tableau-d-adressage-reseaux)
+  Nos bridges ressemble donc a ceci:
 
-Et enfin _lan_ avec cette configuration :
+ 
+  ![effgffffffffffffffffffffffff](https://github.com/user-attachments/assets/1bc192d1-67d4-461f-82b7-6b1cba6ef695)
 
-[image]
+
+
+
+</details>
+
 
 Puis répétez ces trois étapes sur l'autre hyperviseur, à la différence qu le bridge _san_ du deuxième hyperviseur doit avoir comme IP 10.250.2.22/24 10.250.2.222/24 :
 

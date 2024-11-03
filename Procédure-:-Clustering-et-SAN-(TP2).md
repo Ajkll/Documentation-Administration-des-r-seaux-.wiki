@@ -42,7 +42,7 @@ Sur le premier hyperviseur(hyp-stu-221), créez le bridge _san_, _migration_ et 
 
 </details>
 
-Note: Faite attention au MTU qui dois être a 9000 pour notre configuration sur l'interface enp6s20 également ! Cela permettra de réduire les fragments de paquets et d’améliorer les performances lors des transferts de données , il n'est donc pas logique et de ce fait pas possible de configurer votre san sur un MTU supérieur à ce que l'interface enp6s20 support (regler donc enp6s20 sur un MTU de 9000).
+Note: Faite attention au MTU qui dois être a 9000 pour notre configuration sur l'interface enp6s20 également ! Cela permettra de réduire les fragments de paquets et d’améliorer les performances lors des transferts de données , il n'est donc pas logique et de ce fait pas possible de configurer votre san sur un MTU supérieur à ce que l'interface enp6s20 support (regler donc l'interface physique PCI slote 20 (enp6s20) sur un MTU de 9000).
 
 Répétez les trois étapes sur l'autre superviseur de notre future cluster (hyp-stu-222)
 

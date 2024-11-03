@@ -7,7 +7,8 @@
 ## Notre infrastructure réseau
 ---
 ## Schéma réseau simplifier 
-![fzefefeeeeeffe](https://github.com/user-attachments/assets/71516651-ef5b-45ac-bb14-e4203b08cd58)
+![fzefefeeeeeffe](https://github.com/user-attachments/assets/80b9148e-3036-49c9-adef-80430227a5b2)
+
 _Note : schéma non fini_
 
 ---

@@ -22,7 +22,7 @@
 
 Pour accéder à votre espace de travail Proxmox une fois [celui ci mis en place](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Installation-proxmox) :  
 
-Veuillez suivre ce tutorielle : [ici]
+Veuillez ensuite suivre ce tutorielle pour vous connecter a votre espace de travaille : [ici](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox-:-Acc%C3%A8s-au-superviseur)
 
 ---
 

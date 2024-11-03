@@ -107,7 +107,7 @@ Félicitation, votre cluster est maintenant composer de 2 nœud pouvant communiq
 Mais avant cela veuillez redémarrer vos proxmox et vérifier:
 
 <details>
-  <summary> Que vos Nœud savent se ping (communiquer)</summary>
+  <summary>Que vos cluster sont correctement mit à jour dans proxmox VE</summary>
   
   ![erzereeeeee44](https://github.com/user-attachments/assets/bd1c2d48-3fc2-4b04-9acb-713512216abc)
 
@@ -116,7 +116,7 @@ Mais avant cela veuillez redémarrer vos proxmox et vérifier:
 </details>
 
 <details>
-  <summary> Que vos cluster sont correctement mit à jour dans proxmox VE</summary>
+  <summary>Que vos Nœud savent se ping (communiquer) </summary>
   On voient bien nos 2 nœud (ouf):
 
 

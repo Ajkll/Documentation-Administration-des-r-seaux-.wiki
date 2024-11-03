@@ -14,6 +14,7 @@ Nous utiliserons l'adresse ip 193.190.65.82 et le port 33892 (modifier) ; veuill
 
 [Notre infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure) ne permettra une telle opération que depuis le LAN de l'EPHEC, en fonction du PC ciblé. Une fois la connexion établie, ouvrez l'interface graphique de Proxmox sur le navigateur du pc controller a distance.
 
+
 <details>
   <summary>Outils Windows pour RDP</summary>
 

@@ -45,7 +45,7 @@ Nous notons que nos VM accèdent à Internet via le Linux bridge vmbr0, que nos 
  
 ---
 
-_Note :les (ip,Mac adresse,..) des différents Linux bridges sont repris plus bas dans la section [Tableau d'adressage reseaux](#tableau-dadressage-reseaux) pour alléger le schéma (simplifier); Nous n'indiquons pas également les 3 autre hyperviseur de l'ephec (hyp01,hyp03,hyp04) ainsi que les infrastructure externes et l'hyperviseur sur laquelle tourne les 4 hyperviseur de l'ephec(hyp01-hyp04) _
+Veuillez Notez: que les (ip,Mac adresse,..) des différents Linux bridges sont repris plus bas dans la section [Tableau d'adressage reseaux](#tableau-dadressage-reseaux) pour alléger le schéma (simplifier); Nous n'indiquons pas également les 3 autre hyperviseur de l'ephec (hyp01,hyp03,hyp04) ainsi que les infrastructure externes et l'hyperviseur sur laquelle tourne les 4 hyperviseur de l'ephec (hyp01-hyp04). 
 
 ## Tableau d'adressage reseaux
 

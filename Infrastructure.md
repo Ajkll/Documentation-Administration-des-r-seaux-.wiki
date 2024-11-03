@@ -8,9 +8,11 @@
 ---
 ## Schéma réseau simplifier 
 ![fzefefeeeeeffe](https://github.com/user-attachments/assets/71516651-ef5b-45ac-bb14-e4203b08cd58)
-
 _Note : schéma non fini_
+
 ---
+
+## Description:
 
 De par les spécificités techniques requises pour l'infrastructure de notre réseau et les considérations de sécurité, notre infrastructure se divise en plusieurs hyperviseurs tournant sur un nombre défini de ressources machines (ces hyperviseurs allant de hyp01 à hyp04).
 

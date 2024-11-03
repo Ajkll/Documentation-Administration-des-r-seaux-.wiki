@@ -15,7 +15,7 @@ De par les spécificités techniques requises pour l'infrastructure de notre ré
 
 **Ces hyperviseurs** se divisent également en plusieurs groupes. Le schéma ci-dessous donne une vision de ces hyperviseurs avec accès à internet par le serveur jump, propre à notre groupe. Ce serveur nous permet de ne pas passer par les pare-feu mis en place par l'ephec.
 
-## Tableau d’adressage réseaux
+## Tableau d'adressage reseaux
 
 ---
 ### Hyperviseur : **hyp-stu-221**

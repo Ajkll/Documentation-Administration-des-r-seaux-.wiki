@@ -101,6 +101,8 @@ Enfin allez dans Datacenter > Options > Migration Settings et entrez l'IP du bri
 
 </details>
 
+## Vérification
+
 Félicitation, votre cluster est maintenant composer de 2 nœud pouvant communiquer entre eux , ce n'est cependant pas terminer, nous allons configurer notre san !
 Mais avant cela veuillez redémarrer vos proxmox et vérifier:
 

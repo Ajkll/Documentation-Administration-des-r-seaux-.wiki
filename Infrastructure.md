@@ -23,10 +23,8 @@ De par les spécificités techniques requises pour l'infrastructure de notre ré
 | Network Device 3      | BC:24:11:AF:CE:70    | 10.250.2.22/24      | enp6s20      | san                                 | 9000    | Non            |
 | Network Device 5      | BC:24:11:02:75:5C    | -                    | enp6s21      | lan                                 | 1500    | **Oui**        |
 
-
-### Hyperviseur : *** hyp-stu-222 ***
-
-### Hyperviseur : ***hyp-stu-222***
+--
+### Hyperviseur : ** hyp-stu-222 **
 
 | **Interface**         | **Adresse MAC**      | **Adresse IP/CIDR** | **Nom Linux** | **Bridge Linux**                   | **MTU** | **VLAN-Aware** |
 |-----------------------|----------------------|----------------------|---------------|------------------------------------|---------|----------------|

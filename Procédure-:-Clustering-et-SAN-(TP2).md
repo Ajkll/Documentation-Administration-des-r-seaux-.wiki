@@ -269,4 +269,4 @@ Pour obtenir ces informations veuillez consulter respectivement ces 2 lien vers 
 
 - [documentation officielle Proxmox](https://www.proxmox.com/en/downloads/proxmox-virtual-environment/documentation)
 
--[forum officielle Proxmox](https://forum.proxmox.com/)
+- [forum officielle Proxmox](https://forum.proxmox.com/)

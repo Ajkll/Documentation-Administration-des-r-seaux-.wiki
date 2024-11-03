@@ -157,8 +157,12 @@ Une simple vérification de la connectivité de bout en bout via des pings entre
 
  
 </details>
+
 Note : continuer la vérification pour vous assurer de la connectivité de bout en bout.
 ---
+
+
+
 ## Bonus Connectivité internet
 
 Si vous souhaité aller plus loin et connecter vos Vm a internet par le biais de Vmbr0:

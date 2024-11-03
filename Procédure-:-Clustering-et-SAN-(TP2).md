@@ -162,7 +162,7 @@ Nous voudrions donc que ce réseau soit accessible par nos deux hyperviseur , no
 </details>
 
 <details>
-  <summary>Que vos cluster sont correctement mit à jour dans proxmox VE</summary>
+  <summary>Datacenter > Storage > Add > LVM</summary>
   
   ![30303](https://github.com/user-attachments/assets/32477af3-2705-4f3b-83f9-a4288234b361)
 
@@ -170,6 +170,39 @@ Nous voudrions donc que ce réseau soit accessible par nos deux hyperviseur , no
 
 
 </details>
+Note: Veuillez bien compléter votre LVM et ISCSI avec les données propre a votre infrastructure.
+
+# Validation
+
+Maintenant que nous possédons un cluster complétement configurer et que nos vm101 , vm102 et VM103 marche  correctement (VM103 est le routeur des deux autres).
+
+Nous voudrions tirer partie de notre cluster , migrons donc via le bridge migration qui lie les 2 nœud de notre cluster la VM101 (ou la VM102) dans l'autre hyperviseur pour repartir les charges et tester simplement que sa marche, pour ce fair : 
+
+<details>
+  <summary>click droit migrer</summary>
+  
+  ![101010](https://github.com/user-attachments/assets/0fa7b54e-cbcb-42a8-ba44-5d0ddf785759)
+
+
+  ![131313](https://github.com/user-attachments/assets/cbfe2d24-ac46-478b-9e2b-fe46954db9c2)
+
+
+
+</details>
+
+Note: pour migrer vous devrez supprimer les connexion physique avec votre Vmbr1 (Vmbr2 si vous migrer la VM102) , il ne seraplus possible pour proxmox de fair le lien vers c'est interface depuis l'autre nœud aussi bien supprimer les du hardware de votre vm cible qui empêche la migration, Si l'image ISO est montée dans le lecteur CD/DVD virtuel de votre VM et que cette image est stockée localement sur le nœud source (hyp-stu-221) alors il en vas de même cette image dois être accessible depuis l'autre proxmox , vous pouvez la désactiver le temps du transfert ou mieux : Créer un stockage de type NFS (il vous faudra un server(vm pour heberger vos fichier) , notre solution ISCSI + LVM peut mais n'est pas la mieux adapter pour stocker des fichiers t'elle qu'une image iso malheureusement.
+
+<details>
+  <summary>Vérifier que votre vm a bien migrer</summary>
+  
+  ![1](https://github.com/user-attachments/assets/a4379608-86bc-439f-aa11-9d09ea33f64b)
+
+</details>
+ 
+Quand la migration de votre VM est réussite elle ne pourra plus immédiatement communiquer avec nos 2 autres vm et internet (si ce n'est pas encore fait nous avons fait ce [tutorielle](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Connectez-vos-Machine-Virtuelle-%C3%A0-Internet) pour vous permettre de donner l’accès a internet a vos 3 VMs !)
+
+ 
+
 
 ---
 ## Liens Utiles

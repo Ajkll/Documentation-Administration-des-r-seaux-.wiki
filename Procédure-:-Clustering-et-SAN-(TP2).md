@@ -147,7 +147,7 @@ Nous allons maintenant configurer le "san" notre réseau(lan pour les fichiers) 
 
 Nous voudrions donc que ce réseau soit accessible par nos deux hyperviseur , nous ajoutons donc un espace se stockage accessible avec le protocole ISCSI : 
 
-** iSCSI ** (Internet Small Computer Systems Interface) est un protocole qui permet de transférer des données entre nos dispositifs de stockage via un réseau IP. Il encapsule les commandes SCSI dans des paquets TCP/IP,Il nous permet d'accéder à des disques distants comme s'ils étaient locaux, ce qui est particulièrement utile dans notre environnements de virtualisation proxmox VE en combinaison avec lvm pour la flexibilité des disques logique (cf plus d'explication [ici]((https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure#tableau-d-adressage-reseaux) .
+**iSCSI** (Internet Small Computer Systems Interface) est un protocole qui permet de transférer des données entre nos dispositifs de stockage via un réseau IP. Il encapsule les commandes SCSI dans des paquets TCP/IP,Il nous permet d'accéder à des disques distants comme s'ils étaient locaux, ce qui est particulièrement utile dans notre environnements de virtualisation proxmox VE en combinaison avec lvm pour la flexibilité des disques logique (cf plus d'explication [ici](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure#tableau-d-adressage-reseaux) ).
 
 <details>
   <summary>Datacenter > Storage > Add > iSCSI</summary>

@@ -101,11 +101,36 @@ Enfin allez dans Datacenter > Options > Migration Settings et entrez l'IP du bri
 
 </details>
 
+Félicitation, votre cluster est maintenant composer de 2 nœud pouvant communiquer entre eux , ce n'est cependant pas terminer, nous allons configurer notre san !
+Mais avant cela veuillez redémarrer vos proxmox et vérifier:
+
+<details>
+  <summary> Que vos Nœud savent se ping (communiquer)</summary>
+  
+  ![erzereeeeee44](https://github.com/user-attachments/assets/bd1c2d48-3fc2-4b04-9acb-713512216abc)
+
+
+
+</details>
+
+<details>
+  <summary> Que vos cluster sont correctement mit à jour dans proxmox VE</summary>
+  On voient bien nos 2 nœud (ouf): 
+  ![terterrrrrrg66](https://github.com/user-attachments/assets/8eb8007c-edb7-4fc9-bd62-61cdb565759d)
+
+
+
+
+</details>
+
+  
+ 
+
 # Configuration SAN
 
+Nous allons maintenant configurer le "san" notre réseau(lan pour les fichiers) dédié au partage et au stockage de données. 
 
-
-
+Nous voudrions donc que ce réseau soit accesible
 
 
 ---

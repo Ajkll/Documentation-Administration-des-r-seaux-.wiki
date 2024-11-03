@@ -43,7 +43,7 @@ Comme nous avons accès a internet depuis notre vmbr0 nous y connecterons simple
 
 
 </details>
-_Note: nous supposons que votre VM103 est la vm fessant office de routeur pour vos autres vm_
+Note: nous supposons que votre VM103 est la vm fessant office de routeur pour vos autres vm
 
 ## Connection des autre vm a internet via la VM103
 

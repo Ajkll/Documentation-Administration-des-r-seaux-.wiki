@@ -150,6 +150,8 @@ Une simple vérification de la connectivité de bout en bout via des pings entre
 
 <details>
   <summary>Vérifier le ping de la VM 2 vers la VM 1:</summary>
+
+
   ![2vers1](https://github.com/user-attachments/assets/178b00af-d966-4abd-aa18-3d2a0329a2e3)
 
 

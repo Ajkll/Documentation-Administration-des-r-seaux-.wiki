@@ -33,7 +33,7 @@ Sur le premier hyperviseur(hyp-stu-221), créez le bridge _san_, _migration_ et 
 
   Notre configuration est détailler dans notre [infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure#tableau-d-adressage-reseaux)
   Nos bridges ressemblerons donc a ceci pour l'hyperviseur hyp-stu-221 (prenez soin de prendre les ip Idoine):
-  Et rendez-vous sur https://hyp-02.lssystem.be/#v1:0:=qemu%2F4221:4:::::8:: pour pouvoir observer qu'elle interface correspond aux bridge que vous configurer, par exemple l'interface enp6s20 correspond au san dans notre infrastructure pour vérifier aller en cli de vos proxmox :
+  Et rendez-vous sur https://hyp-02.lssystem.be/#v1:0:=qemu%2F4221:4:::::8:: pour pouvoir observer qu'elle interface correspond aux bridge que vous configurer, par exemple l'interface enp6s20 correspond au san dans notre infrastructure pour vérifier aller en cli de vos proxmox et tapper la commande:
  ` nano /etc/network/interfaces `.
 
  

@@ -23,7 +23,15 @@ _Note : schéma non fini_
 
 Nous notons que nos VM accèdent à Internet via le Linux bridge vmbr0, que nos clusters/VM peuvent communiquer via le Linux bridge "lan", qui est un LAN privé pour notre cluster, et que le Linux bridge Migration qui assure la migration de nos VM grâce à notre réseau SAN dédié au partage et au stockage de données (MTU de 9000, ce qui permet de réduire les fragments de paquets et d’améliorer les performances lors des transferts de données). Ce réseau SAN est accessible par le protocole iSCSI. LVM est configuré sur notre SAN, ce qui permet d'avoir des espaces de stockage facilement redimensionnables sous la forme de volumes logiques qui peuvent également être déplacés. Tout cela dans notre réseau de stockage dédié (SAN) permet de centraliser les données et de faciliter la migration de VM. Notamment, nous avons une VM101 qui se trouve dans l'autre nœud de notre cluster (hautes performances, haute disponibilité, etc.). Veuillez trouver plus d'informations sur les avantages que le clustering offre via ce [lien](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox).
 
-Le bridge migration est donc le bridge réseau qui sera utilisé spécifiquement pour la communication entre les nœuds du cluster, en particulier pour les opérations de migration.
+#### En Résumer
+
+-Le bridge migration est donc le bridge réseau qui sera utilisé spécifiquement pour la communication entre les nœuds du cluster, en particulier pour les opérations de migration.
+
+-Le bridge lan est un réseau(lan) privée pour nos 2 vm. 
+
+-Le bridge san est notre réseau(lan pour les fichiers) dédié au partage et au stockage de données.
+
+-Le bridge Mgmt est le bridge dédier aux management et nous donnes aux hyp et aux vm accès a internet, tout en assurant ces fonction de management (surveillance pour l'admin réseau ect, il est une interface non direct aux infrastructure sensible de l'ephec). 
 
 
 #### Les ports indiquées:

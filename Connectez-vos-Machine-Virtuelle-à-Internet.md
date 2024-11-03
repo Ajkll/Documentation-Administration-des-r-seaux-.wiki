@@ -14,7 +14,7 @@
 
 vous devriez avoir terminer cette procédure avant d’accéder aux présent document : 
 
--[Installation-et-connexion-des-machines-(TP1)](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Installation-et-connexion-des-machines-(TP1))
+- [Installation-et-connexion-des-machines-(TP1)](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Installation-et-connexion-des-machines-(TP1))
 
 
 ## Comment acceder a Internet 
@@ -130,4 +130,4 @@ Vous devriez maintenant pouvoir Ping Internet depuis n’importe quelle Vm conne
 
 ## Liens utile 
 
--[Nat: rfc3022](https://www.rfc-editor.org/rfc/rfc3022)
+- [Nat: rfc3022](https://www.rfc-editor.org/rfc/rfc3022)

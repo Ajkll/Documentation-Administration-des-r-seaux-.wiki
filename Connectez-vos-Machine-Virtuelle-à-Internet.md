@@ -1,7 +1,13 @@
 # Table des matières
 
-
-- [Liens utile](#liens-utiles)
+- [Liens utiles](#liens-utiles)
+- [Page de documentation connexe](#page-de-documentation-connexe)
+- [Prérequis](#prérequis)
+- [Comment accéder à Internet](#comment-accéder-à-internet)
+- [Connexion de la VM103 au Linux Bridge Vmbr0](#connexion-de-la-vm103-au-linux-bridge-vmbr0)
+- [Connexion des autres VMs à Internet via la VM103](#connexion-des-autres-vms-à-internet-via-la-vm103)
+- [Vérification](#vérification)
+- [Liens utiles](#liens-utiles)
 
 ---
 
@@ -58,7 +64,26 @@ Nous prendrons donc l'option n°2 évidement :
   
   En utilisant la commande 'nano /etc/nftables.conf' 
 
-  ajouter ceci
+  ajouter ceci : 
+  '''
+  # Table NAT pour masquer l'IP
+table ip nat {
+    chain POSTROUTING {
+        type nat hook postrouting priority 100; policy accept;
+        oifname "ens20" masquerade
+    }
+}
+
+# Filtrage des paquets transférés entre interfaces
+table ip filter {
+    chain forward {
+        type filter hook forward priority 0; policy accept;
+        iif "ens18" oif "ens19" accept
+        iif "ens19" oif "ens18" accept
+    }
+}
+  '''
+  Explication : 
 
   - **Création de la table NAT** : Gère la translation d'adresses réseau (NAT) pour masquer les IP privées.
   - **Chaîne `POSTROUTING`** : S'exécute après le routage des paquets, lorsqu'ils quittent la machine.
@@ -66,10 +91,19 @@ Nous prendrons donc l'option n°2 évidement :
     - `oifname "ens20" masquerade` : Applique un masquage sur l'interface `ens20`, permettant aux VMs d'accéder à Internet en utilisant l'IP de `ens20` de la VM103.
 
 
+- **Création de la table `filter`** : Définit les règles de filtrage pour les paquets IPv4 transitant par la VM.
 
+  - **Chaîne `forward`** : Gère les paquets transférés entre interfaces.
+    - `type filter hook forward priority 0; policy accept;` : Configure la chaîne `forward` pour accepter les paquets avec priorité 0.
+    - `iif "ens18" oif "ens19" accept` : Autorise les paquets de `ens18` vers `ens19`.
+    - `iif "ens19" oif "ens18" accept` : Autorise les paquets de `ens19` vers `ens18`.
 
 
 
 </details>
+
+## Verification
+
+Vous devrier maintenant pouvoir Ping Internet depuis n'import quelle Vm , n'oublier pas d'appliquez les modification sauvegarder , avec cette commande: 'sudo nft -f /etc/nftables.conf'
 
 ## Liens utile 

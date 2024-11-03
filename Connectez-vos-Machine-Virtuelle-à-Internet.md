@@ -51,7 +51,7 @@ Note: nous supposons que votre VM103 est la vm fessant office de routeur pour vo
 
 ## Connexion des autres VMs a Internet via la VM103
 
-Vous l'aurez surement remarquer , nous travaillons avec des ip privé défini par la norme RFC 1918 pour les réseaux internes, ces tranches '172.16.1.0/24', '172.16.0.0/24', et '172.16.2.0/24' ne sont donc pas routables (sur internet du moins);
+Vous l'aurez surement remarquer , nous travaillons avec des ip privé défini par la norme RFC 1918 pour les réseaux internes, ces tranches `172.16.1.0/24`, `172.16.0.0/24`, et `172.16.2.0/24` ne sont donc pas routables (sur internet du moins);
 
 Il nous faut donc mettre en place de la NAT (Network Address Translation);
 Ce mécanisme de transformation d'une ip en une autre lors du passage par un routeru (ici se sera VM103) nous permet dans nos réseau locale de cacher nos ip privé derrier une ip publique (celle accessible par vmbr0) et ainsi nous pourrons avoir plusieurs ip priver qui sont routable (en une ip publique) sur internet, plusieurs possibilités s'offrent a nous pour réaliser cela; `iptables -t nat -A POSTROUTING -o ens20 -j MASQUERADE` ; 

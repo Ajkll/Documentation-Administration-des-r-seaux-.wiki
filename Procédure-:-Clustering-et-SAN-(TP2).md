@@ -117,7 +117,11 @@ Mais avant cela veuillez redémarrer vos proxmox et vérifier:
 
 <details>
   <summary> Que vos cluster sont correctement mit à jour dans proxmox VE</summary>
-  On voient bien nos 2 nœud (ouf): 
+  On voient bien nos 2 nœud (ouf):
+
+
+
+ 
   ![terterrrrrrg66](https://github.com/user-attachments/assets/8eb8007c-edb7-4fc9-bd62-61cdb565759d)
 
 

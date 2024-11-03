@@ -113,6 +113,11 @@ Mais avant cela veuillez redémarrer vos proxmox et vérifier:
 
 <details>
   <summary>Que vos cluster sont correctement mit à jour dans proxmox VE</summary>
+
+
+  On voient bien nos 2 nœud (ouf):
+
+
   
   ![erzereeeeee44](https://github.com/user-attachments/assets/bd1c2d48-3fc2-4b04-9acb-713512216abc)
 
@@ -122,7 +127,6 @@ Mais avant cela veuillez redémarrer vos proxmox et vérifier:
 
 <details>
   <summary>Que vos Nœud savent se ping (communiquer) </summary>
-  On voient bien nos 2 nœud (ouf):
 
 
 
@@ -141,11 +145,14 @@ Mais avant cela veuillez redémarrer vos proxmox et vérifier:
 
 Nous allons maintenant configurer le "san" notre réseau(lan pour les fichiers) dédié au partage et au stockage de données. 
 
-Nous voudrions donc que ce réseau soit accessible par nos deux hyperviseur , nous ajoutons donc  
+Nous voudrions donc que ce réseau soit accessible par nos deux hyperviseur , nous ajoutons donc un espace se stockage accessible avec le protocole ISCSI : 
+
+** iSCSI ** (Internet Small Computer Systems Interface) est un protocole qui permet de transférer des données entre nos dispositifs de stockage via un réseau IP. Il encapsule les commandes SCSI dans des paquets TCP/IP,Il nous permet d'accéder à des disques distants comme s'ils étaient locaux, ce qui est particulièrement utile dans notre environnements de virtualisation proxmox VE en combinaison avec lvm pour la flexibilité des disques logique (cf plus d'explication [ici]((https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure#tableau-d-adressage-reseaux) .
 
 <details>
-  <summary>Que vos cluster sont correctement mit à jour dans proxmox VE</summary>
-  
+  <summary>Datacenter > Storage > Add > iSCSI</summary>
+
+
 
   ![202020](https://github.com/user-attachments/assets/2f62311a-211e-45de-aac3-8781da9bf175)
 

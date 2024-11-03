@@ -16,7 +16,7 @@
 
 ## Page de documentation connexe
 
-Consultation conseiller:
+Consultation conseillée:
 
 - [Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox)
 

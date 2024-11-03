@@ -9,4 +9,67 @@
 
 ## Prerequis
 
+## Comment accéder a Internet 
+
+Premièrement il nous faudrait idéalement pour accéder a internet une ip publique , une passerelle par défaut ainsi que un dns , éventuellement de la nat.
+Heureusement nous avons accès grâce à notre administrateur réseau en charge des tp à un linux bridge au niveau de nos proxmox ce linux bridge Vmbr0(Mgmt) seras donc essentielle pour que nos proxmox aient accès a internet , tester que vos proxmox arrivent à 'ping 8.8.8.8' : 
+
+<details>
+  <summary>Ping depuis le shell de votre proxmox 1 et 2</summary>
+
+
+  ![Uploading edeeeeeeeeeeeeeeeeeeeeeeee.png…]()
+
+
+</details>
+
+## Connecter Votre Vm103 au Linux bridge Vmbr0
+
+Comme nous avons accès a internet depuis notre vmbr0 nous y connecterons simplement une interface de notre vm103 : 
+
+<details>
+  <summary>Ajouter à votre VM103 une interface network connecter à Vmbr0</summary>
+
+  Vous pouvez observer que nous avons bien un network connecter a notre Vmbr0.
+
+
+  ![fzefefef](https://github.com/user-attachments/assets/7fdb5aa0-721a-4322-8486-c04c9faa48da)
+
+
+</details>
+_Note: nous supposons que votre VM103 est la vm fessant office de routeur pour vos autres vm_
+
+## Connection des autre vm a internet via la VM103
+
+Vous l'aurez surement remarquer , nous travaillons avec des ip privé défini par la norme RFC 1918 pour les réseaux internes, ces tranches '172.16.1.0/24', '172.16.0.0/24', et '172.16.2.0/24' ne sont donc pas routables (sur internet du moins);
+
+Il nous faut donc mettre en place de la NAT (Network Address Translation);
+Ce mécanisme de transformation d'une ip en une autre lors du passage par un routeru (ici se sera VM103) nous permet dans nos réseau locale de cacher nos ip privé derrier une ip publique (celle accessible par vmbr0) et ainsi nous pourrons avoir plusieurs ip priver qui sont routable (en une ip publique) sur internet, plusieurs possibilités s'offrent a nous pour réaliser cela; 'iptables -t nat -A POSTROUTING -o ens20 -j MASQUERADE' ; 
+
+Cette configuration active le NAT (via la chaîne POSTROUTING dans la table nat) et effectue un masquage sur l'interface ens20, permettant aux VMs de sortir vers Internet en utilisant l'adresse IP de l'interface de la VM3.
+
+
+ou alors la modification du fichier nftables , ce qui est plus performant mais plus sujet à erreur;
+
+Nous prendrons donc l'option n°2 évidement : 
+
+<details>
+  <summary>Configuration de nftables</summary>
+  
+  En utilisant la commande 'nano /etc/nftables.conf' 
+
+  ajouter ceci
+
+  - **Création de la table NAT** : Gère la translation d'adresses réseau (NAT) pour masquer les IP privées.
+  - **Chaîne `POSTROUTING`** : S'exécute après le routage des paquets, lorsqu'ils quittent la machine.
+    - `type nat hook postrouting priority 100; policy accept;` : Définit cette chaîne pour les opérations NAT en sortie, avec une priorité de 100.
+    - `oifname "ens20" masquerade` : Applique un masquage sur l'interface `ens20`, permettant aux VMs d'accéder à Internet en utilisant l'IP de `ens20` de la VM103.
+
+
+
+
+
+
+</details>
+
 ## Liens utile 

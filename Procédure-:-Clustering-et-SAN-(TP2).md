@@ -22,7 +22,7 @@ Consultation conseiller:
 
 -[Notre Infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure)
 
--[Connectez vos Machine Virtuelle à Internet](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Connectez-vos-Machine-Virtuelle-%C3%A0-Internet)
+-[Connectez vos Machines Virtuelles à Internet](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Connectez-vos-Machine-Virtuelle-%C3%A0-Internet)
 
 ---
 
@@ -215,7 +215,7 @@ Note: pour migrer vous devrez supprimer les connexion physique avec votre Vmbr1 
 
 </details>
  
-Quand la migration de votre VM est réussite elle ne pourra plus immédiatement communiquer avec nos 2 autres vm et internet (si ce n'est pas encore fait nous avons fait ce [tutorielle](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Connectez-vos-Machine-Virtuelle-%C3%A0-Internet) pour vous permettre de donner l’accès a internet a vos 3 VMs !)
+Quand la migration de votre VM est réussite elle ne pourra plus immédiatement communiquer avec nos 2 autres vm et internet (si ce n'est pas encore fait nous avons fait ce [tutorielle](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Connectez-vos-Machines-Virtuelles-%C3%A0-Internet) pour vous permettre de donner l’accès a internet a vos 3 VMs !)
 
 Tester tout de même de ping les infrastructure de votre réseau et internet, 
 Maintenant réparons cela , rendez vous dans la section hardware de votre vm3 , supprimer le bridge vmbr1 (si c'est la vm101 que vous avez migrer) , et ensuite ajouter une interface pour le bridge lan a votre vm103 et a votre VM101:

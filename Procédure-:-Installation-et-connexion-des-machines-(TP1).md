@@ -88,7 +88,8 @@ Note: Proxmox offre la possibilité par un simple double-click sur votre Vm de l
 
   Il n'y a rien à changer dans la première VM puisque la configuration a été faite lors de l'installation :
 
-  ![53](https://github.com/user-attachments/assets/a46d68ac-db98-447e-8a7d-bbc35c0ed97f)
+  ![VM101](https://github.com/user-attachments/assets/d2d2402d-e086-4776-bd5d-dd8d2e70314d)
+
 </details>
 
 <details>
@@ -96,7 +97,8 @@ Note: Proxmox offre la possibilité par un simple double-click sur votre Vm de l
 
   Dans la VM 2, il faut mettre une IP différente, dans un sous-réseau différent (en /24). La default gateway est toujours l'IP de la VM 3 dans ce sous-réseau :
 
-  ![52](https://github.com/user-attachments/assets/062913b8-4e81-437d-8663-f836ff5c7674)
+  ![VM102](https://github.com/user-attachments/assets/8781d900-592f-4d1f-a52f-393bc24b7a09)
+
 </details>
 
 <details>
@@ -104,7 +106,8 @@ Note: Proxmox offre la possibilité par un simple double-click sur votre Vm de l
 
   La VM 3 doit avoir une IP pour chaque interface :
 
-  ![61](https://github.com/user-attachments/assets/a3f62d71-0165-4f40-a19b-07822bb0d66d)
+  ![VM103](https://github.com/user-attachments/assets/ba9648dd-111c-4518-bc13-e44839cb123c)
+
 </details>
 
 Note: Résolution possible de problème lier a notre infrastructure: 

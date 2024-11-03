@@ -17,7 +17,7 @@
 
 ## Comment accéder a Internet 
 
-Premièrement il nous faudrait idéalement pour accéder a internet une ip publique , une passerelle par défaut ainsi que un dns , éventuellement de la nat.
+Premièrement il nous faudrait idéalement pour accéder à internet une ip publique , une passerelle par défaut ainsi que un dns , éventuellement de la nat.
 Heureusement nous avons accès grâce à notre administrateur réseau en charge des tp à un linux bridge au niveau de nos proxmox ce linux bridge Vmbr0(Mgmt) seras donc essentielle pour que nos proxmox aient accès a internet , tester que vos proxmox arrivent à `ping 8.8.8.8` : 
 
 <details>
@@ -108,6 +108,6 @@ table ip filter {
 
 ## Verification
 
-Vous devrier maintenant pouvoir Ping Internet depuis n'import quelle Vm , n'oublier pas d'appliquez les modification sauvegarder , avec cette commande: `sudo nft -f /etc/nftables.conf`.
+Vous devriez maintenant pouvoir Ping Internet depuis n’importe quelle Vm , n'oublier pas d’applique les modification sauvegarder , avec cette commande: `sudo nft -f /etc/nftables.conf`.
 
 ## Liens utile 

@@ -17,9 +17,3 @@ Notre projet vise à mettre en pratique les concepts et compétences acquises au
 - [Installation et connexion des machines](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Installation-et-connexion-des-machines-(TP1))
 - [Clustering et SAN](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Clustering-et-SAN-(TP2))
 
-### Documentation connexes : 
-
-- [Guide des techniques RAID](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Guide-RAID)
-- [Notre infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure)
-- [Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox)
-- [Installation de Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Installation-proxmox/_edit)

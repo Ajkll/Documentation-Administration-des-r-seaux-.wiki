@@ -24,10 +24,15 @@ Veuillez noter les spécificités réseau de notre infrastructure et adapter les
 - **FQDN** : hyp-stu-221.ephec.lab
 - **Interface** : Connectée au bridge MGMT(bridge de managment ) pour que Proxmox ait accès à Internet (voir [Notre infrastructure réseau](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure))
 
+
+
 <details>
-  <summary>Notre Proxmox</summary>
+  <summary>Exemple: Notre Proxmox</summary>
+  Il est important de s'assurer que tout la partie hardware a bien été configurer;
+  vous trouverez des indication sur les different network devices de notre proxmox [ici]()  
 
   ![efefezfef](https://github.com/user-attachments/assets/b91e162c-5ba9-413b-bdcb-65504400d30f)
+  
 
 </details>
 

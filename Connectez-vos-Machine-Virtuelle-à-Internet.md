@@ -79,7 +79,7 @@ Nous prendrons donc l'option n°2 évidement :
   
   En utilisant la commande `nano /etc/nftables.conf`
 
-  ajouter donc ceci: 
+  ajouter donc ceci en plus du contenue déjà existant du fichier: 
   ```plaintext
   # Table NAT pour masquer l'IP
 table ip nat {

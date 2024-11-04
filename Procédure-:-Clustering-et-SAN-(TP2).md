@@ -61,7 +61,7 @@ Sur le premier hyperviseur(hyp-stu-221), créez le bridge _san_, _migration_ et 
 
 Note: Faites attention au MTU qui dois être a 9000 pour notre configuration sur l'interface enp6s20 également ! Cela permettra de réduire les fragments de paquets et d’améliorer les performances lors des transferts de données, il n'est donc pas logique et de ce fait pas possible de configurer votre san sur un MTU supérieur à ce que l'interface enp6s20 support (réglez donc l'interface physique PCI slote 20 (enp6s20) sur un MTU de 9000).
 
-Répétez les trois étapes sur l'autre superviseur (hyp-stu-222) en gardant en tète qu'il sera un nœud de notre future cluster avec (hyp-stu-221). Il vous faudra donc adapter les IPs de manière adéquate (cf: [avec les IPs que vous avez sélectionner lors des procédures précedentes et en corrélation avec notre [infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure#tableau-d-adressage-reseaux)
+Répétez les trois étapes sur l'autre superviseur (hyp-stu-222) en gardant en tète qu'il sera un nœud de notre future cluster avec (hyp-stu-221). Il vous faudra donc adapter les IPs de manière adéquate (cf: [avec les IPs que vous avez sélectionner lors des procédures précédentes et en corrélation avec notre [infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure#tableau-d-adressage-reseaux)
 
 <details>
   <summary>Résultat : création des bridge de hyp-stu-222 </summary>

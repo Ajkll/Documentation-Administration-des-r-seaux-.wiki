@@ -1,7 +1,7 @@
 # Table des matières
 
 - [Page de documentation connexe](#page-de-documentation-connexe)
-- [Prerequis](#prerequis)
+- [Prérequis](#prérequis)
 - [Création des Linux Bridge](#création-des-linux-bridge)
 - [Création du cluster](#création-du-cluster)
   - [Définir notre premier Nœud](#définir-notre-premier-nœud)
@@ -26,7 +26,7 @@ Consultation conseillée:
 
 ---
 
-# Prerequis 
+# Prérequis 
 
 Pour cette procédure il est nécessaire d'avoir au moins 2 VMs avec Debian installé. Pour ce faire, suivez la [procédure d'installation](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Installation-et-connexion-des-machines-(TP1)#installer-debian).
 

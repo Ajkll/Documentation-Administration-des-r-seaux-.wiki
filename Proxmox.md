@@ -16,16 +16,18 @@
 ## <a name="Fonctionnalites_principales"> Fonctionnalités principales 
 
 - **Machines virtuelles** :
-  - Proxmox supporte la création de machines virtuelles avec **KVM (Kernel-based Virtual Machine)** et **LXC (Linux Containers)**, permettant ainsi la gestion de serveurs virtuels avec isolation complète ou partielle permetant un acces plus au moin important sur le matériel de l'os hote.
+  - Proxmox supporte la création de machines virtuelles avec **KVM (Kernel-based Virtual Machine)** et **LXC (Linux Containers)**, permettant ainsi la gestion de serveurs virtuels avec isolation complète ou partielle permettant un accès plus au moins important sur le matériel de l'os hôte.
 
 - **Stockage et gestion des disques** :
-  - Proxmox propose une gestion avancée du stockage, incluant le support des volumes **ZFS**, permettant ainsie de definire une résilience des données adapter au besoin de l'utilisateur; grâce aux fonctionnalités comme le **RAID** logiciel ces données peuvent etre notament reconstituer ou avoir avoir des performance plus au moins accrue. [lien-guide-raide](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Guide-RAID)
+  - Proxmox propose une gestion avancée du stockage, incluant le support des volumes **ZFS**, permettant ainsi de définir une résilience des données adapter au besoin de l'utilisateur; grâce aux fonctionnalités comme le **RAID** logiciel ces données peuvent être notamment reconstituer ou avoir avoir des performance plus au moins accrue. [lien-guide-raide](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Guide-RAID)
+
+  - Lvm est un système pour gérer nos disques logique avec une flexibilité pour redimensionner nos disques ,les déplacer , se sera donc très pratique en combinaison avec ISCSI , nous pourrons donc gérer ces disque depuis le réseau , réseau qui peut être partager entre différent nœud cluster.
 
 
 
 - **Réseaux virtuels** :
   - Proxmox permet de créer des réseaux virtuels complexes, avec la possibilité de configurer des **bridges** pour connecter les machines virtuelles entre elles ou avec le réseau physique. Il prend également en charge la gestion des **VLANs (Virtual Local Area Networks)**, permettant ainsi de segmenter le trafic réseau de manière fine et sécurisée.
-Un bridge nommé VmbrX (virtuale machine bridge) par proxmox est un bridge linux virtuelle permettant aux machine virtuelle qui y sont connecter de parler entre elle grace au vmbridge qui resolvera les addresse mac et agira comme un switch dans un lan les VM pourront des lors s'envoyer des paquets ou plus généralement de connecter des interfaces réseau entre elle ces bridge sont comme leurs nom l'indique des pont entre les interface virtuelle des vm et les interface physique de leur machine / serveur hôte.
+Un bridge nommé VmbrX (virtuale machine bridge) par proxmox est un bridge linux virtuelle permettant aux machine virtuelle qui y sont connecter de parler entre elle grace au vmbridge qui réservera les adresses mac et agira comme un switch dans un lan les VM pourront des lors s'envoyer des paquets ou plus généralement de connecter des interfaces réseau entre elle ces bridge sont comme leurs nom l'indique des pont entre les interface virtuelle des vm et les interface physique de leur machine / serveur hôte.
 
    Les bridge utilise donc l'interface réseau physique de l’hôte par exemple `enp6sxx` : 
 
@@ -41,6 +43,12 @@ Un bridge nommé VmbrX (virtuale machine bridge) par proxmox est un bridge linux
   - L'hyperviseur de Proxmox, qui utilise **KVM**, permet une gestion performante des machines virtuelles avec un support matériel natif pour la virtualisation, l'hyperviseur proxmox reste accessible en ligne de commandes via la console.
 
 - **Clustering et haute disponibilité** 
+ Les avantages sont nombreux : 
+   - Haute disponibilité (si un nœud tombes les autre prenne le relais )
+   - Gestion centralisé (nous pouvons avec un san gérer partager entres les nœud les disques (ex: ISCSI +LVM) / les fichier(NFT) , ...
+   - Performance (nous pouvons équilibrer les charges entre nos nœuds )
+   - Scalabilité (une fois notre infrastructure (san) + cluster en place il est facile d'ajouter des neud et de bien les intégrer dans notre infrastructure.  
+   - ect ...
 
 ---
 

@@ -76,7 +76,7 @@ Répétez les trois étapes sur l'autre superviseur (hyp-stu-222) en gardant en 
 ## Définir notre premier Nœud
  
 Nous pouvons maintenant créer le cluster dans l'hyperviseur hyp-stu-221; ce cluster sera composé de nos deux proxmox;
-Affin de créer le cluster rendez-vous dans Datacenter > Cluster > Create Cluster et créez-le avec le nom cluster-22 (ou celui de votre choix); Prenez le bridge _migration_ comme interface physique pour votre cluster network. Ainsi l'IP associée est 0.250.22.22 et ce sera donc l'IP par laquelle (via le bridge migration) l'autre/les autres nœud contacterons votre Vm.
+Affin de créer le cluster rendez-vous dans Datacenter > Cluster > Create Cluster et créez-le avec le nom cluster-22 (ou celui de votre choix); Prenez le bridge _migration_ comme interface physique pour votre cluster network. Ainsi l'IP associée est 10.250.22.22.
   
 ## Joindre notre second Nœud aux cluster
 

@@ -48,7 +48,7 @@ Sur le premier hyperviseur(hyp-stu-221), créez le bridge _san_, _migration_ et 
 
   Notre configuration est détaillée dans notre [infrastructure](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Infrastructure#tableau-d-adressage-reseaux)
   Nos bridges ressemblerons donc à ceci pour l'hyperviseur hyp-stu-221 (prenez soin de prendre les ip Idoine):
-  Et rendez-vous sur https://hyp-02.lssystem.be/#v1:0:=qemu%2F4221:4:::::8:: pour pouvoir observer quelle interface correspond aux bridges que vous configurez, par exemple l'interface enp6s20 correspond au _san_ dans notre infrastructure. Pour vérifier aller en cli de vos proxmox et tappez la commande:
+  Et rendez-vous sur https://hyp-02.lssystem.be/#v1:0:=qemu%2F4221:4:::::8:: pour pouvoir observer quelle interface correspond aux bridges que vous configurez, par exemple l'interface enp6s20 correspond au _san_ dans notre infrastructure. Pour vérifier aller en cli de vos proxmox et taper la commande:
  ` nano /etc/network/interfaces `.
 
  
@@ -81,7 +81,7 @@ Affin de créer le cluster rendez-vous dans Datacenter > Cluster > Create Cluste
 ## Joindre notre second Nœud aux cluster
 
 Vous avez donc un cluster avec une seule machine proxmox (1 nœud).
-La procedure pour joindre un autres nœud aux cluster sur proxmox VE : 
+La procédure pour joindre un autres nœud aux cluster sur proxmox VE : 
 
 Allez dans Datacenter > Cluster > Join Information et copiez le lien (JSON Web Token). Celui-ci permettra si tout est valide d'ajouter votre second hyperviseur (hyp-stu-222) aux cluster :
 
@@ -94,7 +94,7 @@ Allez dans Datacenter > Cluster > Join Information et copiez le lien (JSON Web T
 </details>
 
 Dans l'hyperviseur 2, allez dans Datacenter > Cluster > Join Cluster et collez le lien :
-completez les information demandées , ajouter bien votre bridge migration aux cluster network !
+complétez les informations demandées , ajouter bien votre bridge migration aux cluster network !
 
 <details>
   <summary> collez le lien (JSON Web Token) </summary>
@@ -114,7 +114,7 @@ Enfin allez dans Datacenter > Options > Migration Settings et entrez l'IP du bri
 
 
 </details>
-Note: Il est important que vos proxmox n'entrent pas en conflit pour pouvoir rejoindre le même datacenter (cluster). Par exemple si vos proxmox ont le même nom, pensez a changer le nom du proxmox voulant rejoindre le cluster en modifiant ces fichiers : 
+Note: Il est important que vos proxmox n'entrent pas en conflit pour pouvoir rejoindre le même datacenter (cluster). Par exemple si vos proxmox ont le même nom, pensez à changer le nom du proxmox voulant rejoindre le cluster en modifiant ces fichiers : 
 
 ` nano /etc/hostname ` et ` nano /etc/hosts `
 
@@ -126,7 +126,7 @@ Félicitation, votre cluster est maintenant composé de 2 nœuds pouvant communi
 Mais avant cela veuillez redémarrer vos proxmox et vérifier :
 
 <details>
-  <summary>Que vos cluster sont correctement mits à jour dans proxmox VE</summary>
+  <summary>Que vos cluster sont correctement mis à jour dans proxmox VE</summary>
 
 
   On voit bien nos 2 nœuds (ouf):

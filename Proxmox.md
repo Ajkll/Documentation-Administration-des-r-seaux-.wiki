@@ -9,7 +9,7 @@
 
 ## <a name="Proxmox_intro_test"> Virtual Environment (Proxmox VE)
 
-**Proxmox** est un outil open source qui fournit un environnement de virtualisation complet, appelé **Proxmox Virtual Environment**. Cet environnement permet de gérer facilement l'infrastructure virtuelle via une interface graphique . Il est particulièrement utile pour l'administration des réseaux en permettant de créer et de gérer des machines virtuelles et des conteneurs dans un environnement contrôlé par l'hyperviseur proxmox utilisant un kernel baser sur l'architechture debian 12 pour kvm et une architechture linux optimiser pour Lxc.
+**Proxmox** est un outil open source qui fournit un environnement de virtualisation complet, appelé **Proxmox Virtual Environment**. Cet environnement permet de gérer facilement l'infrastructure virtuelle via une interface graphique . Il est particulièrement utile pour l'administration des réseaux en permettant de créer et de gérer des machines virtuelles et des conteneurs dans un environnement contrôlé par l'hyperviseur proxmox utilisant un kernel baser sur l’architecture debian 12 pour kvm et une architecture linux optimiser pour Lxc.
 
 ---
 

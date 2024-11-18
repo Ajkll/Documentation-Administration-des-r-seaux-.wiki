@@ -8,16 +8,16 @@ Pour cette procédure il est nécessaire d'avoir mis en place votre cluster et i
 
 - [Procédure : Clustering et SAN](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Clustering-et-SAN-(TP2))
 
-- [installation Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Installation-proxmox)
+- [installation de Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Installation-proxmox)
 
 ---
 
 # Préparation
 
 
-Vous disposerez donc à ce stade d'un cluster comportant au moins vos deux hyperviseurs ainsi que d'un san accessible via ISCSI et se reposant sur la technologie LVM , vous devriez également disposer d'un disk ZFS qui nous avais jusqu’à lors servie comme moyen de stokage et de récupération sur notre cluster , détruisez donc cette espace de stockage , nous le remplacerons par un active directory (C'est un service de gestion centralisé qui organisera et contrôlera les ressources et les utilisateurs de notre réseau, nous reviendrons sur ces termes);
+Vous disposez donc à ce stade d'un cluster comportant au moins vos deux hyperviseurs ainsi que d'un SAN accessible via ISCSI et se reposant sur la technologie LVM, vous devriez également disposer d'un disque ZFS qui nous avais jusqu’à lors servi comme moyen de stokage et de récupération sur notre cluster. Détruisez donc cet espace de stockage, nous le remplacerons par un Active Directory (c'est un service de gestion centralisé qui organisera et contrôlera les ressources et les utilisateurs de notre réseau, nous reviendrons sur ces termes).
 
-C'est pour ce fair et à fin de répondre aux exigence de notre réseaux que nous vous conseillons de disposez de votre ZFS, cela libérera de la place de stockage et nous utiliserons l'Active Directory comme le cœur de la gestion de notre réseaux (Windows), plus besoin donc de disk ZFS.
+Afin de répondre aux exigences de notre réseaux que nous vous conseillons de disposez de votre ZFS, cela libérera de la place de stockage et nous utiliserons l'Active Directory comme le cœur de la gestion de notre réseaux (Windows), plus besoin donc de disque ZFS.
 
 <details>
   <summary> Suppresion du disk ZFS dans Proxmox > Datacenter > Storage </summary>

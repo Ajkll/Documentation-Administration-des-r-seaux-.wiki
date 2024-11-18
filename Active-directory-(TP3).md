@@ -149,9 +149,70 @@ note: Prenez cette operating système pour avoir l'interface graphique !
 
 ![image](https://github.com/user-attachments/assets/ab8d20df-def5-4ae3-949b-1bc4b0ba147d)
 
+![image](https://github.com/user-attachments/assets/4b3c8919-a677-4d3e-aea6-baf0e580234d)
 
 
 </details>
 
 ## Configuration de windows server
+
+Nous voila enfin sur l'interface graphique de notre contrôleur de domaine ;
+Afin qu'il remplisse sont rôle nous allons le configurer sur les point suivant:
+
+<details>
+  <summary>Ajouter lui un nom et une heurs puis redémarrer</summary>
+
+![image](https://github.com/user-attachments/assets/880d18eb-21d5-43d2-a2d8-ddfad8188cd7)
+
+![image](https://github.com/user-attachments/assets/ea3b8bed-2b58-4a1e-88bc-672139c62ab0)
+
+</details>
+
+A ce stade windows ne détectent pas internet , remédions a cela;
+
+<details>
+  <summary>installer les drivers virtio</summary>
+
+![image](https://github.com/user-attachments/assets/14445ee2-8782-43d7-bd2e-8e3b6f4af527)
+
+puis lancer l’exécutable approprier a votre système (virtio-win-gt-x64.exe dans notre cas): 
+
+![image](https://github.com/user-attachments/assets/4b2f0ee1-4bd7-4022-b00b-0740a92151c3)
+
+l’installeur devrait démarrer sinon revérifier les point précédent; 
+Accepter les conditions:
+
+![image](https://github.com/user-attachments/assets/695845d4-d344-44be-9976-09ca670d9562)
+
+Valider l'option "balloon" automatique par défaut :
+
+![image](https://github.com/user-attachments/assets/72d0c0be-3692-45d7-9812-51d01d5a97a0)
+
+
+confirmer et installer : 
+
+
+![image](https://github.com/user-attachments/assets/46b4355e-c342-4ec3-8a69-f7effa2e0ba6)
+
+
+</details>
+
+
+<details>
+  <summary>Valider un subnet de votre choix</summary>
+
+sur base de notre tableau d'addressage (groupe 22):
+
+![image](https://github.com/user-attachments/assets/ec58e11b-ea2c-4791-b5a0-bd00c8859e50)
+
+
+![image](https://github.com/user-attachments/assets/7d2f7e1f-bdb7-4978-bcf6-43a46037d2b9)
+
+vous devriez avoir internet a ce stade:
+
+![image](https://github.com/user-attachments/assets/cd26705c-be09-4c1b-984e-75506050fd36)
+
+</details>
+
+
 

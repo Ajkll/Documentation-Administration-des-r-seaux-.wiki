@@ -315,6 +315,19 @@ Ignorer le message d’alerte , cela est normale nous n'avons encore rien config
 
 ![image](https://github.com/user-attachments/assets/b647ce3d-e6ce-49fc-b79d-d38d038bdb43)
 
+Le nom  et les chemins suggérer peuvent être modifiez si vous le souhaitez , nous validerons ces suggestions automatiques:
+
+![image](https://github.com/user-attachments/assets/c5efcaed-ef66-4a9e-bad4-68ef1b222cf7)
+
+![image](https://github.com/user-attachments/assets/40735084-4590-4c04-ba03-613619bbaf50)
+
+Vérifier que les points de la review sont idoines:
+
+![image](https://github.com/user-attachments/assets/9891aa03-5bed-4da5-8d74-4a1a0ffc3d65)
+
+validés ensuite vôtres configuration et redémarrer votre os.
+
+![image](https://github.com/user-attachments/assets/cbdd427f-3653-473b-bd85-b8d6861a39e5)
 
 
 </details>

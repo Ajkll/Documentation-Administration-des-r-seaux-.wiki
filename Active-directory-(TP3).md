@@ -345,3 +345,7 @@ validés (installer si elle vous conviens) vôtres configuration et redémarrer 
 
 </details>
 
+# Gestion de l’Active directory avec la console Active Directory Users and Computers
+
+
+

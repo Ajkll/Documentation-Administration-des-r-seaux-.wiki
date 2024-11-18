@@ -80,4 +80,6 @@ Note: répéter l’opération pour tous les iso nécessaire.
 # création de vos VM Windows
 
 
-Nous allons simuler le réseaux d'une entreprise ; commençons donc par installez les vms clients , installer ensuite la vm windows server sur votre proxmox [Création de votre contrôleur de domaine et de ces client]()
+Nous allons simuler le réseaux d'une entreprise ; commençons donc par installez les vms clients , installer ensuite la vm windows server sur votre proxmox [Création de votre contrôleur de domaine et de ces client](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Installation-Virtuale-Machine-(WINDOWS));
+
+#

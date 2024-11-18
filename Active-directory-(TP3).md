@@ -251,5 +251,46 @@ Nous prendrons l'option la plus simple pour commencer:
 
 ![image](https://github.com/user-attachments/assets/71d69083-28af-4bd4-af0f-e0242c8e2686)
 
+valider ceci:
+
+- DNS Server
+- File and Storage Services
+- Active Directory Domain Services
+- DHCP Server
+
+se sont les service primordiale pour l'administration et la mise en place complete de notre petits réseau.
+
+![image](https://github.com/user-attachments/assets/2f239e39-4bee-4f4e-94ab-67c4eadeca92)
+
+note: il vous sera demandez de valider chaque features ajouter , confirmer selon vos besoins.
+
+![image](https://github.com/user-attachments/assets/f5242a54-a92f-4b2e-8481-fdf5a1c36e82)
+
+Ensuite confirmer les paramètres par défaut :
+
+![image](https://github.com/user-attachments/assets/bf2fb133-06b6-49f7-b8d8-ee06f61b95a3)
+
+---
+
+![image](https://github.com/user-attachments/assets/a897bb56-13f3-4c27-bd4f-cfa1c666d652)
+
+---
+
+![image](https://github.com/user-attachments/assets/9426b2f2-26d2-4658-b4e7-eabd97c2cc11)
+
+---
+
+![image](https://github.com/user-attachments/assets/d93c33db-e515-4b31-85c2-d7fe6abfc4ab)
+
+---
+
+Finalement confirmer l'installation:
+
+![image](https://github.com/user-attachments/assets/68004f4f-e727-415f-b98d-819b624c5072)
+
+Confirmez que celle-ci s'installe bien:
+
+![image](https://github.com/user-attachments/assets/e60876cf-b89b-49ae-a162-a069a3625bd1)
+
 
 </details>

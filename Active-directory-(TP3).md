@@ -303,6 +303,19 @@ Après installation, nous allons maintenant configurer ces services pour qu'ils 
 <details>
   <summary>Configuration des services</summary>
 
+commencer une nouvelle forest (si cette votre première configuration):
+
+![image](https://github.com/user-attachments/assets/fdea59a8-78ba-437b-bb82-28205ad46b8d)
+
+Prenez un DSRM que vous stockerez physiquement en cas de probléme:
+
+![image](https://github.com/user-attachments/assets/8403e9c6-623e-4611-950a-7c59262d9bdd)
+
+Ignorer le message d’alerte , cela est normale nous n'avons encore rien configurer de ce coter la , passer aux suivant: 
+
+![image](https://github.com/user-attachments/assets/b647ce3d-e6ce-49fc-b79d-d38d038bdb43)
+
+
 
 </details>
 

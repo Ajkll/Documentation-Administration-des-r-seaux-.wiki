@@ -46,20 +46,20 @@ note: Choisissez ext4 pour une fiabilité et une gestions rapide de grandes quan
 
 </details>
 
-Cela étant fait et afin que les nœuds de notres cluster puissen tout deux y accéder et stocker leurs images .iso ; il nous faudras également ajouter un directory dans Datacenter > Add > Directory 
+Cela étant fait et afin que les nœuds de notres cluster puissent tout deux y accéder et stocker leurs images .iso, il nous faudra également ajouter un directory dans Datacenter > Add > Directory 
 
 <details>
   <summary> Directory dans votre Datacenter </summary>
 
 ![image](https://github.com/user-attachments/assets/32b9e4ef-151b-43a5-afb3-5958c8b18515)
 
-note: assurez vous que les nodes en bénéficie en les sélectionnant tous.
+note: assurez-vous que les nodes en bénéficient en les sélectionnant tous.
 
 </details>
 
 # Téléchargement des iso
 
-Vous disposez donc d'un cluster et de environnement nécessaire pour le stockage d'image (.iso) , il vous faudra donc prendre en compte dés maintenant en compte les contraintes de votre infrastructure ; Nous allons en raison des notre installer en plus de l'image de de notre contrôleur de domaine (windows server), des driver virtio (ceux ci nous permettrons de d'avoir un câble ethernet reconnue par windows (le cable ethernet etant le lan propre a notre infrastructure);
+Vous disposez donc d'un cluster et de environnement nécessaire pour le stockage d'image (.iso), il vous faudra donc prendre en compte dés maintenant les contraintes de votre infrastructure. Nous allons pour cette raison installer en plus de l'image de notre contrôleur de domaine (windows Server) des drivers virtio (ceux ci nous permettrons d'avoir un câble ethernet reconnu par windows (le cable ethernet étant le LAN propre a notre infrastructure)).
 
 comment donc par la, installer l'image des driver virtio (tous comme sa nous aurons qu'a prendre un de ceux compatibles), ainsi que l'image du windows server :
 

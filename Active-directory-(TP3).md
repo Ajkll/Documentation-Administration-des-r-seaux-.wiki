@@ -26,7 +26,7 @@ Afin de répondre aux exigences de notre réseaux que nous vous conseillons de d
 
 
 </details>
-note: Faites de même dans vos stockages locaux dans la partie disks > ZFS de vos hyperviseurs.
+Note : Faites de même dans vos stockages locaux dans la partie disks > ZFS de vos hyperviseurs.
 
 ---
 
@@ -42,7 +42,7 @@ Créer un stockage de type Directory sur l'hyperviseur ou vous installerez la vm
  
 ![image](https://github.com/user-attachments/assets/7b6fb625-9711-4b3b-a169-05d208f934fa)
 
-note: Choisissez ext4 pour une fiabilité et une gestions rapide de grandes quantité de données.
+Note : Choisissez ext4 pour une fiabilité et une gestions rapide de grandes quantité de données.
 
 </details>
 
@@ -53,7 +53,7 @@ Cela étant fait et afin que les nœuds de notres cluster puissent tout deux y a
 
 ![image](https://github.com/user-attachments/assets/32b9e4ef-151b-43a5-afb3-5958c8b18515)
 
-note: assurez-vous que les nodes en bénéficient en les sélectionnant tous.
+Note : assurez-vous que les nodes en bénéficient en les sélectionnant tous.
 
 </details>
 
@@ -72,7 +72,7 @@ Commençons donc par là, installez l'image des drivers virtio (comme ça nous n
 
 ![image](https://github.com/user-attachments/assets/2dfc5330-88d5-4e98-aa17-66f145cca3d9)
 
-Note: répétez l’opération pour toutes les iso nécessaires.
+Note : répétez l’opération pour toutes les iso nécessaires.
 
 </details>
 
@@ -97,7 +97,7 @@ Nous allons donc dans un premier temps installer notre os Windows Server sur une
 ![image](https://github.com/user-attachments/assets/8782d99b-cd1a-4c53-826c-770b626206a3)
 
 
-note : si la VM refuse de boot correctement revérifiez le lien sur la configuration de votre VM ; si cela ne résout pas le problème appuyez sur F12 au démarrage et vérifiez bien que votre VM boot sur la bonne des deux images. 
+Note : si la VM refuse de boot correctement revérifiez le lien sur la configuration de votre VM ; si cela ne résout pas le problème appuyez sur F12 au démarrage et vérifiez bien que votre VM boot sur la bonne des deux images. 
 L'allumage peut prendre du temps.
 
 </details>
@@ -107,7 +107,7 @@ L'allumage peut prendre du temps.
 
 ![image](https://github.com/user-attachments/assets/fac0c8d2-2837-436a-8a65-6da7bbc6f841)
 
-note: Prenez ce système d'exploitation pour avoir l'interface graphique !
+Note : Prenez ce système d'exploitation pour avoir l'interface graphique !
 </details>
 
 
@@ -161,28 +161,28 @@ Afin qu'il remplisse sont rôle nous allons le configurer sur les point suivants
 
 </details>
 
-A ce stade windows ne détectent pas internet , remédions a cela;
+A ce stade Windows ne détecte pas le réseau, remédions à cela;
 
 <details>
-  <summary>installer les drivers virtio</summary>
+  <summary>Installez les drivers virtio</summary>
 
 ![image](https://github.com/user-attachments/assets/14445ee2-8782-43d7-bd2e-8e3b6f4af527)
 
-puis lancer l’exécutable approprier a votre système (virtio-win-gt-x64.exe dans notre cas): 
+puis lancez l’exécutable approprié à votre système (virtio-win-gt-x64.exe dans notre cas) : 
 
 ![image](https://github.com/user-attachments/assets/4b2f0ee1-4bd7-4022-b00b-0740a92151c3)
 
-l’installeur devrait démarrer sinon revérifier les point précédent; 
-Accepter les conditions:
+L’installeur devrait démarrer, sinon revérifiez les point précédent. 
+Acceptez les conditions :
 
 ![image](https://github.com/user-attachments/assets/695845d4-d344-44be-9976-09ca670d9562)
 
-Valider l'option "balloon" automatique par défaut :
+Validez l'option "balloon" automatique par défaut :
 
 ![image](https://github.com/user-attachments/assets/72d0c0be-3692-45d7-9812-51d01d5a97a0)
 
 
-confirmer et installer : 
+confirmez et installez : 
 
 
 ![image](https://github.com/user-attachments/assets/46b4355e-c342-4ec3-8a69-f7effa2e0ba6)
@@ -192,27 +192,27 @@ confirmer et installer :
 
 
 <details>
-  <summary>Valider un subnet de votre choix</summary>
+  <summary>Validez un subnet de votre choix</summary>
 
-sur base de notre tableau d'addressage (groupe 22):
+Sur base de notre tableau d’adressage (groupe 22) :
 
 ![image](https://github.com/user-attachments/assets/ec58e11b-ea2c-4791-b5a0-bd00c8859e50)
 
-Nous sélectionnons la carte Ethernet (reconnue par windows maintenant quelle a enfin ces drivers), windows offre la possibilité depuis panneaux de configuration > réseau et internet > connexion réseau > ethernet(ou autre) > propriété > Internet protocol version 4 (tcp/ipv4) d'associer une ipv4 a notre carte , ce sera donc l'ip fixe de notre serveur qui sera joignable via le bridge lan en ethernet:
+Nous sélectionnons la carte Ethernet (reconnue par Windows maintenant qu'elle a enfin ces drivers). Windows offre la possibilité depuis panneaux de configuration > réseau et internet > connexion réseau > ethernet (ou autre) > propriété > Internet protocol version 4 (tcp/ipv4) d'associer une ipv4 a notre carte, ce sera donc l'ip fixe de notre serveur qui sera joignable via le bridge LAN en ethernet :
 
 ![image](https://github.com/user-attachments/assets/7d2f7e1f-bdb7-4978-bcf6-43a46037d2b9)
 
-vous devriez avoir internet à ce stade:
+Vous devriez avoir une connexion internet à ce stade :
 
 ![image](https://github.com/user-attachments/assets/cd26705c-be09-4c1b-984e-75506050fd36)
 
 </details>
 
-Votre configuration de base est terminer , votre serveur est joignable mais n’exécute aucunement sa fonction de contrôleur de domaine , nous allons y remédier dans les point suivants.
+Votre configuration de base est terminée, votre serveur est joignable mais n’exécute aucunement sa fonction de contrôleur de domaine, nous allons y remédier dans les points suivants.
 
 
 <details>
-  <summary>Résultat attendue </summary>
+  <summary>Résultat attendu </summary>
 
 ![image](https://github.com/user-attachments/assets/bea2f416-bfb2-47ba-bf9c-67d7bc86a7ef)
 
@@ -222,44 +222,44 @@ Votre configuration de base est terminer , votre serveur est joignable mais n’
 </details>
 
 
-# Configuration fonctionnel du contrôleur de domaine
+# Configuration fonctionnelle du contrôleur de domaine
 
 
 <details>
-  <summary>Attribution du rôle de contrôleur de domain a notre windows server</summary>
+  <summary>Attribution du rôle de contrôleur de domaine à notre Windows Server</summary>
 
-Allez dans add roles and features:
+Allez dans add roles and features :
 
 ![image](https://github.com/user-attachments/assets/a5d44b77-d2ea-408b-bc21-1f1c40e07582)
 
-Suivez l'installation suivante: 
+Suivez l'installation suivante : 
 
 ![image](https://github.com/user-attachments/assets/0901de74-9624-43d3-997e-1188988ff42c)
 
 
-Nous prendrons l'option la plus simple pour commencer:
+Nous prendrons l'option la plus simple pour commencer :
 
 ![image](https://github.com/user-attachments/assets/c56b6efe-4fb4-4a04-8a5d-2fff33a9e3ee)
 
 
 ![image](https://github.com/user-attachments/assets/71d69083-28af-4bd4-af0f-e0242c8e2686)
 
-valider ceci:
+validez ceci :
 
 - DNS Server
 - File and Storage Services
 - Active Directory Domain Services
 - DHCP Server
 
-se sont les service primordiale pour l'administration et la mise en place complete de notre petits réseau.
+Ce sont des service primordiaux pour l'administration et la mise en place complète de notre petit réseau.
 
 ![image](https://github.com/user-attachments/assets/2f239e39-4bee-4f4e-94ab-67c4eadeca92)
 
-note: il vous sera demandez de valider chaque features ajouter , confirmer selon vos besoins.
+Note : il vous sera demandé de valider chaque feature ajoutée, confirmez selon vos besoins.
 
 ![image](https://github.com/user-attachments/assets/f5242a54-a92f-4b2e-8481-fdf5a1c36e82)
 
-Ensuite confirmer les paramètres par défaut :
+Ensuite, confirmez les paramètres par défaut :
 
 ![image](https://github.com/user-attachments/assets/bf2fb133-06b6-49f7-b8d8-ee06f61b95a3)
 
@@ -277,11 +277,11 @@ Ensuite confirmer les paramètres par défaut :
 
 ---
 
-Finalement confirmer l'installation:
+Finalement, confirmez l'installation :
 
 ![image](https://github.com/user-attachments/assets/68004f4f-e727-415f-b98d-819b624c5072)
 
-Confirmez que celle-ci s'installe bien:
+Confirmez que celle-ci s'installe bien :
 
 ![image](https://github.com/user-attachments/assets/e60876cf-b89b-49ae-a162-a069a3625bd1)
 
@@ -290,7 +290,7 @@ Confirmez que celle-ci s'installe bien:
 
 ## Configuration des services du domaine contrôleur 
 
-Après installation, nous allons maintenant configurer ces services pour qu'ils corresponde à notre infrastructure: 
+Après installation, nous allons maintenant configurer ces services pour qu'ils correspondent à notre infrastructure : 
 
 <details>
   <summary>Configuration des services</summary>
@@ -299,25 +299,25 @@ commencer une nouvelle forest (si cette votre première configuration):
 
 ![image](https://github.com/user-attachments/assets/fdea59a8-78ba-437b-bb82-28205ad46b8d)
 
-Prenez un DSRM que vous stockerez physiquement en cas de probléme:
+Prenez un DSRM que vous stockerez physiquement en cas de problème :
 
 ![image](https://github.com/user-attachments/assets/8403e9c6-623e-4611-950a-7c59262d9bdd)
 
-Ignorer le message d’alerte , cela est normale nous n'avons encore rien configurer de ce coter la , passer aux suivant: 
+Ignorez le message d’alerte, c'est normal car nous n'avons encore rien configuré de ce côté là, passez au suivant : 
 
 ![image](https://github.com/user-attachments/assets/b647ce3d-e6ce-49fc-b79d-d38d038bdb43)
 
-Le nom  et les chemins suggérer peuvent être modifiez si vous le souhaitez , nous validerons ces suggestions automatiques:
+Le nom  et les chemins suggérés peuvent être modifiez si vous le souhaitez, nous validerons ces suggestions automatiques :
 
 ![image](https://github.com/user-attachments/assets/c5efcaed-ef66-4a9e-bad4-68ef1b222cf7)
 
 ![image](https://github.com/user-attachments/assets/40735084-4590-4c04-ba03-613619bbaf50)
 
-Vérifier que les points de la review sont idoines:
+Vérifiez que les points de la review sont corrects:
 
 ![image](https://github.com/user-attachments/assets/9891aa03-5bed-4da5-8d74-4a1a0ffc3d65)
 
-validés (installer si elle vous conviens) vôtres configuration et redémarrer votre os.
+Validez (installez si elle vous convient) vôtre configuration et redémarrer votre os.
 
 ![image](https://github.com/user-attachments/assets/cbdd427f-3653-473b-bd85-b8d6861a39e5)
 
@@ -325,10 +325,10 @@ validés (installer si elle vous conviens) vôtres configuration et redémarrer 
 
 </details>
 
-### vérification du dns service
+### vérification du service DNS
 
 <details>
-  <summary>Résultat attendue </summary>
+  <summary>Résultat attendu </summary>
 
 ![image](https://github.com/user-attachments/assets/b3c6b720-9821-4fd5-a317-7ba689d2ea61)
 
@@ -337,12 +337,12 @@ validés (installer si elle vous conviens) vôtres configuration et redémarrer 
 
 </details>
 
-# Gestion de l’Active directory avec la console Active Directory Users and Computers
+# Gestion de l’Active Directory avec la console Active Directory Users and Computers
 
 <details>
   <summary>ADUC </summary>
 
-Nous lançons donc l'interface graphique lier a ...
+Nous lançons donc l'interface graphique liée à ...
  
 ![image](https://github.com/user-attachments/assets/1b95de69-4332-4ce8-9830-6c2df722139f)
 

@@ -20,29 +20,29 @@ Vous disposez donc à ce stade d'un cluster comportant au moins vos deux hypervi
 Afin de répondre aux exigences de notre réseaux que nous vous conseillons de disposez de votre ZFS, cela libérera de la place de stockage et nous utiliserons l'Active Directory comme le cœur de la gestion de notre réseaux (Windows), plus besoin donc de disque ZFS.
 
 <details>
-  <summary> Suppresion du disk ZFS dans Proxmox > Datacenter > Storage </summary>
+  <summary> Suppression du disque ZFS dans Proxmox > Datacenter > Storage </summary>
 
 ![image](https://github.com/user-attachments/assets/81bbc8b4-2256-4b48-877a-7e0279f8c2a9)
 
 
 </details>
-note: Faite de même dans vos stockage locale dans la partie disks > ZFS de vos hyperviseurs.
+note: Faites de même dans vos stockages locaux dans la partie disks > ZFS de vos hyperviseurs.
 
 ---
 
-# Création d'un stockage de type directory
+# Création d'un stockage de type Directory
 
-Nous pouvons maintenant commencer sur de bonne base ; 
-Créer un stockage de type director sur votre hyperviseur ou vous installerez la vm windows.
+Nous pouvons maintenant commencer sur de bonne base.
+Créer un stockage de type Directory sur l'hyperviseur ou vous installerez la vm windows.
 
  
 <details>
-  <summary>Création de notre stockage de type directory Proxmox > Hyperveur > Disk > Directory </summary>
+  <summary>Création de notre stockage de type Directory Proxmox > Hyperveur > Disk > Directory </summary>
 
  
 ![image](https://github.com/user-attachments/assets/7b6fb625-9711-4b3b-a169-05d208f934fa)
 
-note: Prenez ext4 pour une fiabilité et une gestions rapide de grandes quantité de données.
+note: Choisissez ext4 pour une fiabilité et une gestions rapide de grandes quantité de données.
 
 </details>
 

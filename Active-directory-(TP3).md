@@ -335,6 +335,13 @@ validés (installer si elle vous conviens) vôtres configuration et redémarrer 
 
 ### vérification du dns service
 
- 
+<details>
+  <summary>Résultat attendue </summary>
 
+![image](https://github.com/user-attachments/assets/b3c6b720-9821-4fd5-a317-7ba689d2ea61)
+
+![image](https://github.com/user-attachments/assets/08c73826-e052-4735-ae5f-0d32eb1d7cdf)
+
+
+</details>
 

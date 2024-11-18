@@ -347,5 +347,11 @@ validés (installer si elle vous conviens) vôtres configuration et redémarrer 
 
 # Gestion de l’Active directory avec la console Active Directory Users and Computers
 
+<details>
+  <summary>Résultat attendue </summary>
 
+
+![image](https://github.com/user-attachments/assets/cd6f1aaf-768d-4675-81a7-dff524e93541)
+
+</details>
 

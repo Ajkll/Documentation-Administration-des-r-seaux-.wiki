@@ -85,7 +85,9 @@ Nous allons simuler le réseaux d'une entreprise ; commençons donc par installe
 Une fois vos Vm créer , nous devons les démarrez, nous commencerons par, configurer notre contrôleur de domaine, nous parlerons des vm client ci-dessous dans ce documents!
 
 
-# Configuration du contrôleur de domaine
+# Installation et configuration du contrôleur de domaine
+
+## installation de windows server
 
 Nous allons donc dans premier temps installer notre os Windows server sur une des VMs configurer dans le point précédent;
 
@@ -101,9 +103,55 @@ L'allumage peut prendre du temps.
 </details>
 
 <details>
-  <summary>Démarrer la vm dans l'onglet console de proxmox ve </summary>
+  <summary>Sélectionner Windows server xxxx Standard Evaluation (desktop experience) </summary>
+
+![image](https://github.com/user-attachments/assets/fac0c8d2-2837-436a-8a65-6da7bbc6f841)
+
+note: Prenez cette operating système pour avoir l'interface graphique !
+</details>
+
+
+<details>
+  <summary>Accepter les termes d'utilisation </summary>
+
+![image](https://github.com/user-attachments/assets/98f9ef1d-309b-4359-9f7e-38da36e1ad73)
+
+
+</details>
+
+
+<details>
+  <summary>Accepter les termes d'utilisation </summary>
+
+![image](https://github.com/user-attachments/assets/98f9ef1d-309b-4359-9f7e-38da36e1ad73)
+
+
+</details>
+
+<details>
+  <summary>Scanner pour laisser windows trouver les drivers compatible ou sélectionner les à la mains(prenez nos drivers virtio sur la bonne architecture)</summary>
+
+![image](https://github.com/user-attachments/assets/7d11ccb3-3bdd-48ce-8096-eb8c3169f377)
+
+
+</details>
+
+<details>
+  <summary> Validé ou partitionner le disk </summary>
+
+
+![image](https://github.com/user-attachments/assets/527ca94f-002b-4558-aea3-17937b11e56a)
+
+
+</details>
+<details>
+  <summary>L'os devrais redémarrer, validé votre mots de passe </summary>
+
+![image](https://github.com/user-attachments/assets/ab8d20df-def5-4ae3-949b-1bc4b0ba147d)
 
 
 
 </details>
+
+## Configuration de windows server
 

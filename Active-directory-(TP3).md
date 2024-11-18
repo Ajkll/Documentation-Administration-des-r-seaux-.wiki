@@ -325,12 +325,16 @@ Vérifier que les points de la review sont idoines:
 
 ![image](https://github.com/user-attachments/assets/9891aa03-5bed-4da5-8d74-4a1a0ffc3d65)
 
-validés ensuite vôtres configuration et redémarrer votre os.
+validés (installer si elle vous conviens) vôtres configuration et redémarrer votre os.
 
 ![image](https://github.com/user-attachments/assets/cbdd427f-3653-473b-bd85-b8d6861a39e5)
 
+![image](https://github.com/user-attachments/assets/a520b63e-e985-40bd-a123-a4990fa8afdd)
 
 </details>
 
+### vérification du dns service
+
+ 
 
 

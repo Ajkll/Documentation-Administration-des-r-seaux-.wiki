@@ -6,7 +6,7 @@
 
 Pour cette procédure il est nécessaire d'avoir mis en place votre cluster et idéalement toutes la partie virtualisation viser par les procédures précédents ;
 
-- [Procédure : Clustering et SAN](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-%3A-Clustering-et-SAN-%28TP2%29/_edit)
+- [Procédure : Clustering et SAN](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Clustering-et-SAN-(TP2))
 
 - [installation Proxmox](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Installation-proxmox)
 

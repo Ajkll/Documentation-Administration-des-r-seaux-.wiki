@@ -147,7 +147,8 @@ note: Prenez cette operating système pour avoir l'interface graphique !
 <details>
   <summary>L'os devrais redémarrer, validé votre mots de passe </summary>
 
-![image](https://github.com/user-attachments/assets/ab8d20df-def5-4ae3-949b-1bc4b0ba147d)
+![image](https://github.com/user-attachments/assets/357303d8-4493-4ddd-ba32-caf05c6f2a3a)
+
 
 ![image](https://github.com/user-attachments/assets/4b3c8919-a677-4d3e-aea6-baf0e580234d)
 

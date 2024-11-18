@@ -294,3 +294,16 @@ Confirmez que celle-ci s'installe bien:
 
 
 </details>
+
+## Configuration des services du domaine contrôleur 
+
+Après installation, nous allons maintenant configurer ces services pour qu'ils corresponde à notre infrastructure: 
+
+<details>
+  <summary>Configuration des services</summary>
+
+
+</details>
+
+
+

@@ -85,7 +85,7 @@ Nous allons simuler le réseaux d'une entreprise ; commençons donc par installe
 Une fois vos Vm créer , nous devons les démarrez, nous commencerons par, configurer notre contrôleur de domaine, nous parlerons des vm client ci-dessous dans ce documents!
 
 
-# Installation et configuration du contrôleur de domaine
+# Installation et configuration de base du contrôleur de domaine
 
 ## installation de windows server
 
@@ -205,14 +205,19 @@ sur base de notre tableau d'addressage (groupe 22):
 
 ![image](https://github.com/user-attachments/assets/ec58e11b-ea2c-4791-b5a0-bd00c8859e50)
 
+Nous sélectionnons la carte Ethernet (reconnue par windows maintenant quelle a enfin ces drivers), windows offre la possibilité depuis panneaux de configuration > réseau et internet > connexion réseau > ethernet(ou autre) > propriété > Internet protocol version 4 (tcp/ipv4) d'associer une ipv4 a notre carte , ce sera donc l'ip fixe de notre serveur qui sera joignable via le bridge lan en ethernet:
 
 ![image](https://github.com/user-attachments/assets/7d2f7e1f-bdb7-4978-bcf6-43a46037d2b9)
 
-vous devriez avoir internet a ce stade:
+vous devriez avoir internet à ce stade:
 
 ![image](https://github.com/user-attachments/assets/cd26705c-be09-4c1b-984e-75506050fd36)
 
 </details>
 
+Votre configuration de base est terminer , votre serveur est joignable mais n’exécute aucunement sa fonction de contrôleur de domaine , nous allons y remédier dans les point suivants.
 
+![image](https://github.com/user-attachments/assets/bea2f416-bfb2-47ba-bf9c-67d7bc86a7ef)
+
+# 
 

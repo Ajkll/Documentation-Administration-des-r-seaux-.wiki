@@ -348,10 +348,16 @@ validés (installer si elle vous conviens) vôtres configuration et redémarrer 
 # Gestion de l’Active directory avec la console Active Directory Users and Computers
 
 <details>
-  <summary>Résultat attendue </summary>
+  <summary>ADUC </summary>
 
+Nous lançons donc l'interface graphique lier a ...
+ 
+![image](https://github.com/user-attachments/assets/1b95de69-4332-4ce8-9830-6c2df722139f)
 
-![image](https://github.com/user-attachments/assets/cd6f1aaf-768d-4675-81a7-dff524e93541)
+Puis nous ...
+
+![image](https://github.com/user-attachments/assets/2ac42a65-6359-4ba8-9d73-91760bea75fc)
+
 
 </details>
 

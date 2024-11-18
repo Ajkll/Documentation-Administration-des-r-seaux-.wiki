@@ -80,39 +80,39 @@ Note: répétez l’opération pour toutes les iso nécessaires.
 # Création de vos VM Windows
 
 
-Nous allons simuler le réseaux d'une entreprise ; commençons donc par installez les vms clients , installer ensuite la vm windows server sur votre proxmox [Création de votre contrôleur de domaine et de ces client](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Cr%C3%A9ation-Virtuale-Machine-(WINDOWS));
+Nous allons simuler le réseaux d'une entreprise. Commençons donc par installer les VMs client. Installez ensuite la VM Windows Server sur votre proxmox [Création de votre contrôleur de domaine et de ces clients](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Cr%C3%A9ation-Virtuale-Machine-(WINDOWS));
 
-Une fois vos Vm créer , nous devons les démarrez, nous commencerons par, configurer notre contrôleur de domaine, nous parlerons des vm client ci-dessous dans ce documents!
+Une fois vos VMs créées, nous devons les démarrer. Nous commencerons par configurer notre contrôleur de domaine, et nous parlerons des VMs client ci-dessous dans ce document.
 
 
 # Installation et configuration de base du contrôleur de domaine
 
-## installation de windows server
+## installation de Windows Server
 
-Nous allons donc dans premier temps installer notre os Windows server sur une des VMs configurer dans le point précédent;
+Nous allons donc dans un premier temps installer notre os Windows Server sur une des VMs configurée dans le point précédent.
 
 <details>
-  <summary>Démarrer la vm dans l'onglet console de proxmox ve </summary>
+  <summary>Démarrer la VM dans l'onglet console de proxmox ve </summary>
 
 ![image](https://github.com/user-attachments/assets/8782d99b-cd1a-4c53-826c-770b626206a3)
 
 
-note : si la vm refuse de boot correctement revérifier le lien sur la configuration de votre vm , si cela ne solutionne pas le probléme appuyer sur F12 au démarrage et vérifier bien que votre vm boot sur la bonne des deux images . 
+note : si la VM refuse de boot correctement revérifiez le lien sur la configuration de votre VM ; si cela ne résout pas le problème appuyez sur F12 au démarrage et vérifiez bien que votre VM boot sur la bonne des deux images. 
 L'allumage peut prendre du temps.
 
 </details>
 
 <details>
-  <summary>Sélectionner Windows server xxxx Standard Evaluation (desktop experience) </summary>
+  <summary>Sélectionnez Windows Server xxxx Standard Evaluation (desktop experience) </summary>
 
 ![image](https://github.com/user-attachments/assets/fac0c8d2-2837-436a-8a65-6da7bbc6f841)
 
-note: Prenez cette operating système pour avoir l'interface graphique !
+note: Prenez ce système d'exploitation pour avoir l'interface graphique !
 </details>
 
 
 <details>
-  <summary>Accepter les termes d'utilisation </summary>
+  <summary>Acceptez les termes d'utilisation </summary>
 
 ![image](https://github.com/user-attachments/assets/98f9ef1d-309b-4359-9f7e-38da36e1ad73)
 
@@ -121,15 +121,7 @@ note: Prenez cette operating système pour avoir l'interface graphique !
 
 
 <details>
-  <summary>Accepter les termes d'utilisation </summary>
-
-![image](https://github.com/user-attachments/assets/98f9ef1d-309b-4359-9f7e-38da36e1ad73)
-
-
-</details>
-
-<details>
-  <summary>Scanner pour laisser windows trouver les drivers compatible ou sélectionner les à la mains(prenez nos drivers virtio sur la bonne architecture)</summary>
+  <summary>Scannez pour laisser Wwindows trouver les drivers compatibles ou sélectionnez-les à la main (prenez nos drivers virtio sur la bonne architecture)</summary>
 
 ![image](https://github.com/user-attachments/assets/7d11ccb3-3bdd-48ce-8096-eb8c3169f377)
 
@@ -137,7 +129,7 @@ note: Prenez cette operating système pour avoir l'interface graphique !
 </details>
 
 <details>
-  <summary> Validé ou partitionner le disk </summary>
+  <summary>Valider ou partitionner le disk </summary>
 
 
 ![image](https://github.com/user-attachments/assets/527ca94f-002b-4558-aea3-17937b11e56a)
@@ -145,7 +137,7 @@ note: Prenez cette operating système pour avoir l'interface graphique !
 
 </details>
 <details>
-  <summary>L'os devrais redémarrer, validé votre mots de passe </summary>
+  <summary>L'OS devrait redémarrer, validez votre mot de passe </summary>
 
 ![image](https://github.com/user-attachments/assets/357303d8-4493-4ddd-ba32-caf05c6f2a3a)
 
@@ -155,13 +147,13 @@ note: Prenez cette operating système pour avoir l'interface graphique !
 
 </details>
 
-## Configuration de windows server
+## Configuration de Windows Server
 
-Nous voila enfin sur l'interface graphique de notre contrôleur de domaine ;
-Afin qu'il remplisse sont rôle nous allons le configurer sur les point suivant:
+Nous voilà enfin sur l'interface graphique de notre contrôleur de domaine.
+Afin qu'il remplisse sont rôle nous allons le configurer sur les point suivants :
 
 <details>
-  <summary>Ajouter lui un nom et une heurs puis redémarrer</summary>
+  <summary>Ajouter lui un nom et une heure puis redémarrez-le</summary>
 
 ![image](https://github.com/user-attachments/assets/880d18eb-21d5-43d2-a2d8-ddfad8188cd7)
 

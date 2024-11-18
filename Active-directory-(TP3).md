@@ -4,7 +4,7 @@
 
 # Prérequis 
 
-Pour cette procédure il est nécessaire d'avoir mis en place votre cluster et idéalement toutes la partie virtualisation viser par les procédures précédents ;
+Pour cette procédure il est nécessaire d'avoir mis en place votre cluster et idéalement toutes la parties virtualisation visées par les procédures précédentes ;
 
 - [Procédure : Clustering et SAN](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Clustering-et-SAN-(TP2))
 

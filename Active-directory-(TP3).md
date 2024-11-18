@@ -217,7 +217,39 @@ vous devriez avoir internet à ce stade:
 
 Votre configuration de base est terminer , votre serveur est joignable mais n’exécute aucunement sa fonction de contrôleur de domaine , nous allons y remédier dans les point suivants.
 
+
+<details>
+  <summary>Résultat attendue </summary>
+
 ![image](https://github.com/user-attachments/assets/bea2f416-bfb2-47ba-bf9c-67d7bc86a7ef)
 
-# 
+![image](https://github.com/user-attachments/assets/bf2c772f-619c-475c-81f5-587b4f85b8a2)
 
+
+</details>
+
+
+# Configuration fonctionnel du contrôleur de domaine
+
+
+<details>
+  <summary>Attribution du rôle de contrôleur de domain a notre windows server</summary>
+
+Allez dans add roles and features:
+
+![image](https://github.com/user-attachments/assets/a5d44b77-d2ea-408b-bc21-1f1c40e07582)
+
+Suivez l'installation suivante: 
+
+![image](https://github.com/user-attachments/assets/0901de74-9624-43d3-997e-1188988ff42c)
+
+
+Nous prendrons l'option la plus simple pour commencer:
+
+![image](https://github.com/user-attachments/assets/c56b6efe-4fb4-4a04-8a5d-2fff33a9e3ee)
+
+
+![image](https://github.com/user-attachments/assets/71d69083-28af-4bd4-af0f-e0242c8e2686)
+
+
+</details>

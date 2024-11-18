@@ -82,4 +82,28 @@ Note: répéter l’opération pour tous les iso nécessaire.
 
 Nous allons simuler le réseaux d'une entreprise ; commençons donc par installez les vms clients , installer ensuite la vm windows server sur votre proxmox [Création de votre contrôleur de domaine et de ces client](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Installation-Virtuale-Machine-(WINDOWS));
 
-#
+Une fois vos Vm créer , nous devons les démarrez, nous commencerons par, configurer notre contrôleur de domaine, nous parlerons des vm client ci-dessous dans ce documents!
+
+
+# Configuration du contrôleur de domaine
+
+Nous allons donc dans premier temps installer notre os Windows server sur une des VMs configurer dans le point précédent;
+
+<details>
+  <summary>Démarrer la vm dans l'onglet console de proxmox ve </summary>
+
+![image](https://github.com/user-attachments/assets/8782d99b-cd1a-4c53-826c-770b626206a3)
+
+
+note : si la vm refuse de boot correctement revérifier le lien sur la configuration de votre vm , si cela ne solutionne pas le probléme appuyer sur F12 au démarrage et vérifier bien que votre vm boot sur la bonne des deux images . 
+L'allumage peut prendre du temps.
+
+</details>
+
+<details>
+  <summary>Démarrer la vm dans l'onglet console de proxmox ve </summary>
+
+
+
+</details>
+

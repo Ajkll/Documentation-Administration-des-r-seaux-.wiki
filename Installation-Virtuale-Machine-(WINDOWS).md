@@ -1,5 +1,8 @@
 # Table des matières
 
+- [Prérequis](#prérequis)
+- [Création de vos Vm Windows](#création-de-vos-vm-windows)
+- [Validation](#validation)
 ---
 
 # Prérequis 

@@ -61,23 +61,23 @@ note: assurez-vous que les nodes en bénéficient en les sélectionnant tous.
 
 Vous disposez donc d'un cluster et de environnement nécessaire pour le stockage d'image (.iso), il vous faudra donc prendre en compte dés maintenant les contraintes de votre infrastructure. Nous allons pour cette raison installer en plus de l'image de notre contrôleur de domaine (windows Server) des drivers virtio (ceux ci nous permettrons d'avoir un câble ethernet reconnu par windows (le cable ethernet étant le LAN propre a notre infrastructure)).
 
-comment donc par la, installer l'image des driver virtio (tous comme sa nous aurons qu'a prendre un de ceux compatibles), ainsi que l'image du windows server :
+Commençons donc par là, installez l'image des drivers virtio (comme ça nous n'aurons qu'à prendre un de ceux compatibles), ainsi que l'image du Windows Server :
 
 - machine virtuelle Windows Server 2022 : https://go.microsoft.com/fwlink/p/?LinkID=2195280&clcid=0x409&culture=en-us&country=US
 
-- driver "virtio" (pour gérer le matérielle réseaux windows) : https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso 
+- driver "virtio" (pour gérer le matériel réseaux windows) : https://fedorapeople.org/groups/virt/virtio-win/direct-downloads/stable-virtio/virtio-win.iso 
 
 <details>
-  <summary>Télécharger les iso sur votre directory précédemment créer a cette effet Proxmox > Hyperveur > Directory(le nom que vous lui avez donner) > iso images > download from url </summary>
+  <summary>Téléchargez les iso sur votre Directory précédemment créé à cette effet Proxmox > Hyperveur > Directory (le nom que vous lui avez donné) > iso images > download from url </summary>
 
 ![image](https://github.com/user-attachments/assets/2dfc5330-88d5-4e98-aa17-66f145cca3d9)
 
-Note: répéter l’opération pour tous les iso nécessaire.
+Note: répétez l’opération pour toutes les iso nécessaires.
 
 </details>
 
 
-# création de vos VM Windows
+# Création de vos VM Windows
 
 
 Nous allons simuler le réseaux d'une entreprise ; commençons donc par installez les vms clients , installer ensuite la vm windows server sur votre proxmox [Création de votre contrôleur de domaine et de ces client](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Cr%C3%A9ation-Virtuale-Machine-(WINDOWS));

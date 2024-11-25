@@ -471,8 +471,34 @@ Nous lançons donc notre ADUC dans l'interface graphique :
 ![image](https://github.com/user-attachments/assets/37072bca-5101-4a5b-b691-2648012f21a1)
 
 
+![image](https://github.com/user-attachments/assets/eddd6897-8b19-48a7-b03f-219c5db42aa5)
+
+groupe
+![image](https://github.com/user-attachments/assets/1425dea2-798f-4997-9e17-1e4cf7f471a0)
+
+user
+
+![image](https://github.com/user-attachments/assets/4e487bae-7cf1-4de8-b203-6655975fd2da)
 
 
+![image](https://github.com/user-attachments/assets/54c52474-1e0f-46e7-9efb-36cc31b33b5d)
+
+![image](https://github.com/user-attachments/assets/673c721d-9abe-4751-bc2b-aba2aebf963c)
+
+![image](https://github.com/user-attachments/assets/4b4bf1e6-7f8e-4d74-9940-90cfd07b1d1a)
+
+![image](https://github.com/user-attachments/assets/a19a2495-f8ff-4222-ab83-6183c8d2252b)
+
+
+
+</details>
+
+configurons NTP pour synchroniser ...
+
+<details>
+  <summary>NTP</summary>
+
+![image](https://github.com/user-attachments/assets/263b788b-979f-4368-aef1-1f0d031c65c4)
 
 </details>
 

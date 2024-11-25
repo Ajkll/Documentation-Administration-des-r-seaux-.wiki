@@ -325,17 +325,86 @@ Validez (installez si elle vous convient) vôtre configuration et redémarrer vo
 
 </details>
 
-### vérification du service DNS
+Configurez maintenant votre service dhcp;
+
+<details>
+  <summary>Configuration du service dhcp de votre domaine contrôleur</summary>
+
+Sélectionner DHCP dans l'onglet tools : 
+
+![image](https://github.com/user-attachments/assets/0c6d30f0-504c-4a88-af25-57152eff2788)
+
+Dépliez l'onglet IPV4 et définisse une range dhcp relative a votre réseaux :
+
+ 
+![image](https://github.com/user-attachments/assets/6466ee63-a332-4a65-b85d-9297a9083872)
+
+Donnée un nom à votre pool dhcp : 
+
+![image](https://github.com/user-attachments/assets/042da358-ce77-4b1e-a7f4-396596309d49)
+
+Dans notre cas nous configurerons les range pour correspondre à notre vlan 1 définit pour le premier nœud de notre cluster proxmox:
+
+
+![image](https://github.com/user-attachments/assets/58634a27-0b81-468e-837c-e5aa8035db9f)
+
+
+Dans notre cas nous n'excluons pas d'ip de notre pool pour le moment: 
+
+![image](https://github.com/user-attachments/assets/dec3e4fd-94b0-4b24-b2c2-aa4c9c2f0bea)
+
+Les ip fournit pas ce service dhcp seront valide pour une durée de 16 heurs par exemple.
+
+![image](https://github.com/user-attachments/assets/3aacb1c2-629d-453b-94ce-cd1fca0cb099)
+
+Validées:
+
+![image](https://github.com/user-attachments/assets/41723148-80e2-419a-b340-513f2e7369e9)
+
+fournisse votre default gateway pour ce vlan : 
+
+![image](https://github.com/user-attachments/assets/0adf4dce-f7cc-4b8c-8350-0c94c0fada1d)
+
+validées le serveur dns que recevrons les hôtes : 
+
+![image](https://github.com/user-attachments/assets/ae7de9ba-b6b7-4ff1-b2ff-c2ede0e3c058)
+Note : si la vérification échoue revérifier l’étape précédente concernant la default gateway que vous venez de fournire.
+
+Validée votre scope:
+
+![image](https://github.com/user-attachments/assets/16f42354-5a57-4318-a201-ad9be1f6b87f)
+
+
+recommencer pour chaque vlan / réseau couvert par votre service dhcp.
+Note : fournisse les ip idoine c'est a dire le range dois correspondre a votre vlan , l'ip de la gatway dns doivent être cohérente également (Dans notre cas le service DNS est héberger sur notre domaine contrôleur !)  
+
+Nos Range (qui couvre les vlan respective de chaque nœud de notre cluster proxmox): 
+- Range VLAN 222 : Plage d’adresses de 10.11.1.30 à 10.11.1.120.
+- Range VLAN 223 : Plage d’adresses de 10.11.2.30 à 10.11.2.120.
+
+</details> 
+
+### vérification du service DNS et dhcp
 
 <details>
   <summary>Résultat attendu </summary>
+
+Pour votre DNS : 
 
 ![image](https://github.com/user-attachments/assets/b3c6b720-9821-4fd5-a317-7ba689d2ea61)
 
 ![image](https://github.com/user-attachments/assets/08c73826-e052-4735-ae5f-0d32eb1d7cdf)
 
+Pour votre dhcp :
+
+![image](https://github.com/user-attachments/assets/82563a7f-70bc-4d42-8d8f-62399b21aeec)
+ 
+
+--rajouter verification commande
+
 
 </details>
+
 
 # Gestion de l’Active Directory avec la console Active Directory Users and Computers
 

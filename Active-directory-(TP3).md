@@ -493,7 +493,7 @@ user
 
 </details>
 
-configurons NTP pour synchroniser ...
+configurons NTP pour synchroniser
 
 <details>
   <summary>NTP</summary>

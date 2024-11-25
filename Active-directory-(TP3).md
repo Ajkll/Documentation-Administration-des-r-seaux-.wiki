@@ -465,8 +465,13 @@ Nous lançons donc notre ADUC dans l'interface graphique :
 ![image](https://github.com/user-attachments/assets/1b95de69-4332-4ce8-9830-6c2df722139f)
 
 
+![image](https://github.com/user-attachments/assets/80909e9f-3194-48bd-89c9-fd7a171d111d)
 
-![image](https://github.com/user-attachments/assets/2ac42a65-6359-4ba8-9d73-91760bea75fc)
+
+![image](https://github.com/user-attachments/assets/37072bca-5101-4a5b-b691-2648012f21a1)
+
+
+
 
 
 </details>

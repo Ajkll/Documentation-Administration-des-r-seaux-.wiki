@@ -445,13 +445,11 @@ Pour votre DNS :
 
 ![image](https://github.com/user-attachments/assets/d5c26978-1120-42fc-b2e2-8a7312275f06)
 
+lancer `nslookup` dans l'invite de commande pour vérifier que votre service dns retourne bien les hôte spécifier (reverse DNS lookup) dans la zone de recherche inversée.
 
 Pour votre dhcp :
 
 ![image](https://github.com/user-attachments/assets/82563a7f-70bc-4d42-8d8f-62399b21aeec)
- 
-
---rajouter verification commande
 
 
 </details>
@@ -462,11 +460,11 @@ Pour votre dhcp :
 <details>
   <summary>ADUC </summary>
 
-Nous lançons donc l'interface graphique liée à ...
+Nous lançons donc notre ADUC dans l'interface graphique : 
  
 ![image](https://github.com/user-attachments/assets/1b95de69-4332-4ce8-9830-6c2df722139f)
 
-Puis nous ...
+
 
 ![image](https://github.com/user-attachments/assets/2ac42a65-6359-4ba8-9d73-91760bea75fc)
 

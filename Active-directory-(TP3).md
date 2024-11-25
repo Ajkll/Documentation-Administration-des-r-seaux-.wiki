@@ -382,6 +382,54 @@ Nos Range (qui couvre les vlan respective de chaque nœud de notre cluster proxm
 - Range VLAN 222 : Plage d’adresses de 10.11.1.30 à 10.11.1.120.
 - Range VLAN 223 : Plage d’adresses de 10.11.2.30 à 10.11.2.120.
 
+</details>
+
+configurons maintenant le service DNS ;
+
+<details>
+  <summary>Configuration du service DNS de notre domaine contrôleur</summary>
+
+Ajouter une nouvelle zone a votre Reverse look up zone : 
+
+![image](https://github.com/user-attachments/assets/9e0d4de8-45bb-47c5-a1a9-ad6515d746f7)
+
+Note: Ajouter une nouvelle zone de recherche inversée (Reverse Lookup Zone) dans un contrôleur de domaine permet de résoudre des adresses IP en noms de domaine. Cela facilite la gestion réseau, le diagnostic (troubleshooting) et la compatibilité avec certains services comme la gestion DNS ou Active Directory.
+
+Procéder à l'installation : 
+
+![image](https://github.com/user-attachments/assets/5fcb26ba-a45b-4980-b5e8-7a8b6519a9c3)
+
+![image](https://github.com/user-attachments/assets/bf0e9567-f751-4f09-bd6a-98c3d7960eec)
+
+répliquer la zone sur l'ensemble des serveurs DNS du domaine (que vous aviez créer) :
+ 
+![image](https://github.com/user-attachments/assets/0f2345c3-e605-4a3b-892d-6104e828e875)
+
+Prenez IPV4:
+
+![image](https://github.com/user-attachments/assets/5c9b3d4b-518e-4d68-8f8a-6e222fa9170f)
+
+
+l'ID réseau correspondant à votre VLAN et permettra de définir la plage d'adresses IP pour laquelle cette zone de recherche inversée sera utilisée. Cela permet au DNS de résoudre les adresses IP du VLAN en noms de domaine, dans ce sous-réseau.
+
+
+![image](https://github.com/user-attachments/assets/8a1aa8e0-9fad-4e3e-b355-10509e31eb9d)
+
+Laisser l'option proposer pour un active directory (ce que nous fessons justement) : 
+
+![image](https://github.com/user-attachments/assets/c7412fa2-1916-4c17-bdd4-aaf09485b9f5)
+
+Validé la création: 
+
+![image](https://github.com/user-attachments/assets/638d515c-b3de-4361-b392-333716082f20)
+
+Configurons maintenant notre zone en lui ajoutant un record PTR pour permettre la résolution inverse (reverse DNS lookup): 
+
+![image](https://github.com/user-attachments/assets/2d62e88b-4d11-40fd-a7c1-5e8addaf2875)
+
+![image](https://github.com/user-attachments/assets/6fe1ed73-05f4-4cae-9d21-bed0ab5b7afa)
+
+Recommencer pour chaque record PTR dont vous auriez besoin.
 </details> 
 
 ### vérification du service DNS et dhcp
@@ -394,6 +442,9 @@ Pour votre DNS :
 ![image](https://github.com/user-attachments/assets/b3c6b720-9821-4fd5-a317-7ba689d2ea61)
 
 ![image](https://github.com/user-attachments/assets/08c73826-e052-4735-ae5f-0d32eb1d7cdf)
+
+![image](https://github.com/user-attachments/assets/d5c26978-1120-42fc-b2e2-8a7312275f06)
+
 
 Pour votre dhcp :
 

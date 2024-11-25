@@ -498,7 +498,7 @@ configurons NTP pour synchroniser ...
 <details>
   <summary>NTP</summary>
 
-![image](https://github.com/user-attachments/assets/263b788b-979f-4368-aef1-1f0d031c65c4)
+
 
 </details>
 

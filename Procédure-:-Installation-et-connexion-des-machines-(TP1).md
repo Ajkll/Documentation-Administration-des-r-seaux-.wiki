@@ -1,3 +1,5 @@
+Rédiger par Jacobs Alexis et Louis Abraham
+---
 # Table des matières
 
 - [Page de documentation connexe](#page-de-documentation-connexe)

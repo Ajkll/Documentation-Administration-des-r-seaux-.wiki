@@ -1,4 +1,4 @@
-Rédiger par Jacobs Alexis et Louis Abraham
+Rédigé par Jacobs Alexis et Louis Abraham
 ---
 # Table des matières
 

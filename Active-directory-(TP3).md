@@ -496,10 +496,49 @@ Cette configuration permettra de structurer efficacement le domaine, de simplifi
 ![image](https://github.com/user-attachments/assets/a19a2495-f8ff-4222-ab83-6183c8d2252b)
 
 
-
 </details>
 
+<details>
+<summary>Configurer le service NTP</summary>
 
+### Installation de NTP
+```bash
+sudo apt update
+sudo apt install ntp -y
 
+Configuration de NTP
+
+    Modifier le fichier de configuration :
+
+sudo nano /etc/ntp.conf
+
+    Ajouter ou modifier les lignes pour utiliser des serveurs NTP :
+
+        server 0.europe.pool.ntp.org iburst
+        server 1.europe.pool.ntp.org iburst
+        server 2.europe.pool.ntp.org iburst
+        server 3.europe.pool.ntp.org iburst
+
+    Sauvegarder et fermer le fichier.
+
+Redémarrer le service
+
+sudo systemctl restart ntp
+sudo systemctl enable ntp
+
+Vérifier la synchronisation
+
+ntpq -p
+
+Tu devrais voir une liste de serveurs NTP et leur état de synchronisation.
+</details>
+
+Questions
+1. A quoi correspond l’acronyme “fsmo” dans le cadre de ce cours ? Expliquez
+brièvement le concept associé.
+2. Qu’est-ce qu’une GPO? A quoi ça sert?
+3. Dans les User Groups, quelle est la différence entre un Security Group et un
+Distribution Group? Quels sont les scopes possible d’un Security Group et à quoi
+correspond chaque scope?
 
 

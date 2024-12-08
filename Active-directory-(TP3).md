@@ -518,6 +518,7 @@ pour forcer la synchronisation :
 - `w32tm /resync`
 
 </details>
+
 ---
 
 # Questions du cour

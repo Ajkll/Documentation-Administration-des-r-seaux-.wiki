@@ -518,8 +518,9 @@ pour forcer la synchronisation :
 - `w32tm /resync`
 
 </details>
+---
 
-Questions
+# Questions du cour
 1. A quoi correspond l’acronyme “fsmo” dans le cadre de ce cours ? Expliquez
 brièvement le concept associé.
 2. Qu’est-ce qu’une GPO? A quoi ça sert?
@@ -527,4 +528,27 @@ brièvement le concept associé.
 Distribution Group? Quels sont les scopes possible d’un Security Group et à quoi
 correspond chaque scope?
 
+
+FSMO (Flexible Single Master Operations)
+Dans le cadre de ce cours, FSMO désigne des rôles spécifiques dans un Active Directory qui doivent être détenus par des contrôleurs de domaine pour assurer certaines fonctions critiques. Par exemple, il y a cinq rôles comme le PDC Emulator, qui gère les changements de mots de passe et la synchronisation temporelle.
+
+les 5 roles FSMO sont donc les suivants:
+
+- Schema Master : Gère les modifications au schéma Active Directory au niveau de la forêt.
+- Domain Naming Master : Contrôle l’ajout ou la suppression de domaines dans la forêt.
+- RID Master : Attribue des pools d’identificateurs uniques (RID) pour créer des objets dans un domaine.
+- PDC Emulator : Fournit la synchronisation horaire et émule un contrôleur principal pour la compatibilité.
+- Infrastructure Master : Maintient la mise à jour des références entre objets dans des domaines différents.
+
+GPO (Group Policy Object)
+Une GPO est une configuration qu’on applique sur des utilisateurs ou ordinateurs dans un domaine Active Directory. Ça sert à automatiser des règles ou paramètres, comme la restriction d’accès à certains logiciels ou le changement automatique du fond d’écran.
+
+Différence entre Security Group et Distribution Group
+Un Security Group est utilisé pour donner des permissions d’accès à des ressources, comme des fichiers ou des imprimantes, alors qu’un Distribution Group est uniquement utilisé pour des emails, par exemple avec Exchange.
+
+Les scopes possibles pour un Security Group sont :
+
+    Global : Accessible pour les utilisateurs du domaine où le groupe est défini.
+    Domain Local : Peut inclure des membres de plusieurs domaines, mais pour des ressources locales seulement.
+    Universal : Peut être utilisé dans tout le forest pour partager des ressources entre domaines.
 

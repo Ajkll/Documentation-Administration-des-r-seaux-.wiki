@@ -2,6 +2,23 @@ Rédigé par Jacobs Alexis et Louis Abraham
 ---
 # Table des matières
 
+- [Prérequis](#prérequis)
+- [Préparation](#préparation)
+- [Création d'un stockage de type Directory](#création-dun-stockage-de-type-directory)
+- [Téléchargement des ISO](#téléchargement-des-iso)
+- [Création de vos VM Windows](#création-de-vos-vm-windows)
+- [Installation et configuration de base du contrôleur de domaine](#installation-et-configuration-de-base-du-contrôleur-de-domaine)
+  - [Installation de Windows Server](#installation-de-windows-server)
+  - [Configuration de Windows Server](#configuration-de-windows-server)
+- [Configuration fonctionnelle du contrôleur de domaine](#configuration-fonctionnelle-du-contrôleur-de-domaine)
+  - [Attribution du rôle de contrôleur de domaine](#attribution-du-rôle-de-contrôleur-de-domaine)
+  - [Configuration des services du contrôleur de domaine](#configuration-des-services-du-contrôleur-de-domaine)
+    - [Configuration du service DHCP](#configuration-du-service-dhcp)
+    - [Configuration du service DNS](#configuration-du-service-dns)
+    - [Configuration NTP](#Configuration-NTP)
+- [Questions](#Questions-du-cour)
+- [Conclusion](#conclusion)
+- [lien utiles](#Liens-Utiles)
 ---
 
 # Prérequis 
@@ -495,13 +512,15 @@ Cette configuration permettra de structurer efficacement le domaine, de simplifi
 
 ![image](https://github.com/user-attachments/assets/a19a2495-f8ff-4222-ab83-6183c8d2252b)
 
-
 </details>
+
+## Configuration NTP
+
 <details>
 <summary><strong>Configurer NTP sur Windows Server</strong></summary>
 configurons maintenant ntp pour permettre de synchroniser les ordinateurs sur notre réseau; cela est essentielle pour les logs , la securiter (certificats dater donc ect), et les applications qui requirent une synchronisation temporelle.
 
-**Configurer les serveurs NTP** :
+**Configurer NTP en ligne de commandes** :
    Ouvrez une invite de commande en administrateur et exécutez :
 `w32tm /config /manualpeerlist:"0.europe.pool.ntp.org 1.europe.pool.ntp.org europe.pool.ntp.org 3.europe.pool.ntp.org" /syncfromflags:manual /reliable:YES /update`
 Vous pouvez redémarrer le service Windows Time  avec :
@@ -522,6 +541,7 @@ pour forcer la synchronisation :
 ---
 
 # Questions du cour
+
 1. A quoi correspond l’acronyme “fsmo” dans le cadre de ce cours ? Expliquez
 brièvement le concept associé.
 2. Qu’est-ce qu’une GPO? A quoi ça sert?
@@ -552,4 +572,14 @@ Les scopes possibles pour un Security Group sont :
 - Global : Accessible pour les utilisateurs du domaine où le groupe est défini.
 - Domain Local : Peut inclure des membres de plusieurs domaines, mais pour des ressources locales seulement.
 - Universal : Peut être utilisé dans tout le forest pour partager des ressources entre domaines.
+
+# conclusion
+
+## Liens Utiles
+
+- [Documentation officielle Proxmox](https://www.proxmox.com/en/downloads/proxmox-virtual-environment/documentation)
+
+- [Forum officiel Proxmox](https://forum.proxmox.com/)
+
+
 

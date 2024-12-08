@@ -497,40 +497,26 @@ Cette configuration permettra de structurer efficacement le domaine, de simplifi
 
 
 </details>
-
 <details>
-<summary>Configurer le service NTP</summary>
+<summary><strong>Configurer NTP sur Windows Server</strong></summary>
+configurons maintenant ntp pour permettre de synchroniser les ordinateurs sur notre réseau; cela est essentielle pour les logs , la securiter (certificats dater donc ect), et les applications qui requirent une synchronisation temporelle.
 
-### Installation de NTP
-```bash
-sudo apt update
-sudo apt install ntp -y
+**Configurer les serveurs NTP** :
+   Ouvrez une invite de commande en administrateur et exécutez :
+`w32tm /config /manualpeerlist:"0.europe.pool.ntp.org 1.europe.pool.ntp.org europe.pool.ntp.org 3.europe.pool.ntp.org" /syncfromflags:manual /reliable:YES /update`
+Vous pouvez redémarrer le service Windows Time  avec :
 
-Configuration de NTP
+`net stop w32time`
+puis redémarrez celui-ci: 
+`net start w32time`
 
-    Modifier le fichier de configuration :
+Vous pouvez également changer la fréquence de synchronisation : Pour modifier l’intervalle (en secondes) :
 
-sudo nano /etc/ntp.conf
+`reg add HKLM\SYSTEM\CurrentControlSet\Services\W32Time\TimeProviders\NtpClient /v SpecialPollInterval /t REG_DWORD /d 3600 /f`
 
-    Ajouter ou modifier les lignes pour utiliser des serveurs NTP :
+pour forcer la synchronisation :
+- `w32tm /resync`
 
-        server 0.europe.pool.ntp.org iburst
-        server 1.europe.pool.ntp.org iburst
-        server 2.europe.pool.ntp.org iburst
-        server 3.europe.pool.ntp.org iburst
-
-    Sauvegarder et fermer le fichier.
-
-Redémarrer le service
-
-sudo systemctl restart ntp
-sudo systemctl enable ntp
-
-Vérifier la synchronisation
-
-ntpq -p
-
-Tu devrais voir une liste de serveurs NTP et leur état de synchronisation.
 </details>
 
 Questions

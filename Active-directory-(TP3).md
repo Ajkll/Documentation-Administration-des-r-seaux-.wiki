@@ -463,6 +463,11 @@ Pour votre dhcp :
   <summary>ADUC </summary>
 
 Nous lançons donc notre ADUC dans l'interface graphique : 
+
+Dans cette section, nous allons procéder à la configuration de base de l'Active Directory, en organisant les objets du domaine à l'aide d'Organizational Units (OU), de groupes et d'utilisateurs.
+
+Objectif :
+Cette configuration permettra de structurer efficacement le domaine, de simplifier la gestion des permissions et des ressources, et d'assurer une administration centralisée des utilisateurs, groupes et ordinateurs dans notre environnement Windows Server.
  
 ![image](https://github.com/user-attachments/assets/1b95de69-4332-4ce8-9830-6c2df722139f)
 
@@ -495,14 +500,7 @@ user
 
 </details>
 
-configurons NTP pour synchroniser
 
-<details>
-  <summary>NTP</summary>
-
-
-
-</details>
 
 
 

@@ -549,7 +549,7 @@ Un Security Group est utilisé pour donner des permissions d’accès à des res
 
 Les scopes possibles pour un Security Group sont :
 
-    Global : Accessible pour les utilisateurs du domaine où le groupe est défini.
-    Domain Local : Peut inclure des membres de plusieurs domaines, mais pour des ressources locales seulement.
-    Universal : Peut être utilisé dans tout le forest pour partager des ressources entre domaines.
+- Global : Accessible pour les utilisateurs du domaine où le groupe est défini.
+- Domain Local : Peut inclure des membres de plusieurs domaines, mais pour des ressources locales seulement.
+- Universal : Peut être utilisé dans tout le forest pour partager des ressources entre domaines.
 

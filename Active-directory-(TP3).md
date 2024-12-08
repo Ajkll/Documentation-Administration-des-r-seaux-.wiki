@@ -480,10 +480,9 @@ Cette configuration permettra de structurer efficacement le domaine, de simplifi
 
 ![image](https://github.com/user-attachments/assets/eddd6897-8b19-48a7-b03f-219c5db42aa5)
 
-groupe
+
 ![image](https://github.com/user-attachments/assets/1425dea2-798f-4997-9e17-1e4cf7f471a0)
 
-user
 
 ![image](https://github.com/user-attachments/assets/4e487bae-7cf1-4de8-b203-6655975fd2da)
 

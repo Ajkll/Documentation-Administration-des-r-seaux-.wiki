@@ -17,6 +17,7 @@ Rédigé par Jacobs Alexis et Louis Abraham
     - [Configuration du service DNS](#configuration-du-service-dns)
     - [Configuration NTP](#Configuration-NTP)
 - [Questions](#Questions-du-cour)
+- [connectivité](#connectivité)
 - [Conclusion](#conclusion)
 - [lien utiles](#Liens-Utiles)
 ---
@@ -573,13 +574,25 @@ Les scopes possibles pour un Security Group sont :
 - Domain Local : Peut inclure des membres de plusieurs domaines, mais pour des ressources locales seulement.
 - Universal : Peut être utilisé dans tout le forest pour partager des ressources entre domaines.
 
+## connectivité
+
 # conclusion
+## Conclusion
+
+Nous avons vue les bases pour mettre en place un controleur de domaine, sur Windows Server; en passant par la configuration des services ; comprenant le service DNS , c'est à dire la configuration serveur DNS pour qu’il gère bien les noms de domaines. Pareil pour le DHCP, pour que chaque machines de notre réseau puisse récupère dynamiquement une ip ainsi que les information dhcp adéquate(dns server ip , domain-name,ect).
+
+Nous avons ensuite mis en place les base de la gestion des client de notre active directory de manière unifier , avec des GPO , les paramètre NTP et une politique de mots de passe basique. 
+
+Notre Windows server étant donc maintenant le serveur centrale du bon fonctionnement de notre réseau nous pouvons nous concentrer sur la configuration et la gestion de celui ci principalement , cela simplifie la gestion de notre réseau.
+
+
 
 ## Liens Utiles
 
-- [Documentation officielle Proxmox](https://www.proxmox.com/en/downloads/proxmox-virtual-environment/documentation)
+- [Configurer un serveur DHCP sur Windows Server](https://www.it-connect.fr/)
 
-- [Forum officiel Proxmox](https://forum.proxmox.com/)
+- [Guide complet sur la configuration d'un contrôleur de domaine sous Windows Server](https://www.infomaestro.net/)
+
 
 
 

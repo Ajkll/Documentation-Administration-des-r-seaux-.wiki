@@ -218,6 +218,8 @@ Sur base de notre tableau d’adressage (groupe 22) :
 
 ![image](https://github.com/user-attachments/assets/ec58e11b-ea2c-4791-b5a0-bd00c8859e50)
 
+et après avoir suivit les points détaillez ici : [connectivité](#connectivité).
+
 Nous sélectionnons la carte Ethernet (reconnue par Windows maintenant qu'elle a enfin ces drivers). Windows offre la possibilité depuis panneaux de configuration > réseau et internet > connexion réseau > ethernet (ou autre) > propriété > Internet protocol version 4 (tcp/ipv4) d'associer une ipv4 a notre carte, ce sera donc l'ip fixe de notre serveur qui sera joignable via le bridge LAN en ethernet :
 
 ![image](https://github.com/user-attachments/assets/7d2f7e1f-bdb7-4978-bcf6-43a46037d2b9)

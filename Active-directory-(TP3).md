@@ -575,7 +575,8 @@ Les scopes possibles pour un Security Group sont :
 - Universal : Peut être utilisé dans tout le forest pour partager des ressources entre domaines.
 
 ## connectivité
-
+<details>
+  <summary>connectivité configurations </summary>
 Nous avions 2 possibilité lors de Travaux pratique , nous pouvions utiliser simplement la machine détaillé dans le [tp 1](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Installation-et-connexion-des-machines-(TP1)) dont la connectivité a internet et le routage pour les hôte est explicités dans le documents cité , et ensuite assurer la nat et donc la connectivité de ces hôte avec les étapes détaille ici [Connectez vos Machines Virtuelles à Internet](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Connectez-vos-Machines-Virtuelles-%C3%A0-Internet);
 
 Ou alors nous pouvions configurer notre vm a notre machine pfsens mises en place par notre professeur sur l'hyperviseur de notre professeur dont celui-ci nous a également fournit le schémas suivant : 
@@ -605,6 +606,8 @@ interface graphique : firewal > rules > interface > add
 activer l'option 14 si vous voulez vous connecter en ssh a l'interface graphique de pfsens!
 
 ![image](https://github.com/user-attachments/assets/4aab7cef-f316-4830-b1e3-cfda498b32a9)
+
+</details>
 
 # conclusion
 

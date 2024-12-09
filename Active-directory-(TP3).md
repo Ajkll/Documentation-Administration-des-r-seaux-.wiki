@@ -576,8 +576,37 @@ Les scopes possibles pour un Security Group sont :
 
 ## connectivité
 
+Nous avions 2 possibilité lors de Travaux pratique , nous pouvions utiliser simplement la machine détaillé dans le [tp 1](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Installation-et-connexion-des-machines-(TP1)) dont la connectivité a internet et le routage pour les hôte est explicités dans le documents cité , et ensuite assurer la nat et donc la connectivité de ces hôte avec les étapes détaille ici [Connectez vos Machines Virtuelles à Internet](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Connectez-vos-Machines-Virtuelles-%C3%A0-Internet);
+
+Ou alors nous pouvions configurer notre vm a notre machine pfsens mises en place par notre professeur sur l'hyperviseur de notre professeur dont celui-ci nous a également fournit le schémas suivant : 
+(lien vers l'hyp professorale : https://hyp-01.lssystem.be/#v1:0:=qemu%2F4223:4:::::8::)
+ 
+![diagram-l2_l3-full](https://github.com/user-attachments/assets/4d1b7533-1dcf-4036-aa48-98fcd6af0eb2)
+
+
+ainsi l'option numéros 1 étant déjà a votre portés grâce a nos procédure cité plus haut, nous vous partageons ici l'option numéros 2 avec pfsens :
+
+configurer l’installation de pfsens comme cela:
+
+note: penser a valider cette option pour acceder a l'interface graphique de pfsens depuis votre le réseau de votre hyperviseur en utilisant l'address suivant dans votre navigateur https://172.16.0.122 : 
+
+![image](https://github.com/user-attachments/assets/b0b7f6d9-872e-4f89-85e6-fa69ef868e58)
+
+
+
+laisser passer dans les rules de votre firewall les élément suivants : 
+cmd pour laisser les rules firewall: `easy rule pass ...` 
+interface graphique : firewal > rules > interface > add
+
+![image](https://github.com/user-attachments/assets/7a42c464-74df-4bc5-b6c7-4adaf6565baf)
+
+![image](https://github.com/user-attachments/assets/34254b61-30a6-43db-94ea-23ba857a171a)
+
+activer l'option 14 si vous voulez vous connecter en ssh a l'interface graphique de pfsens!
+
+![image](https://github.com/user-attachments/assets/4aab7cef-f316-4830-b1e3-cfda498b32a9)
+
 # conclusion
-## Conclusion
 
 Nous avons vue les bases pour mettre en place un controleur de domaine, sur Windows Server; en passant par la configuration des services ; comprenant le service DNS , c'est à dire la configuration serveur DNS pour qu’il gère bien les noms de domaines. Pareil pour le DHCP, pour que chaque machines de notre réseau puisse récupère dynamiquement une ip ainsi que les information dhcp adéquate(dns server ip , domain-name,ect).
 

@@ -9,8 +9,6 @@ Ce laboratoire explore les rôles FSMO (Flexible Single Master Operations) dans 
 
 Ce module vise à renforcer vos compétences en gestion d'Active Directory et résolution de problèmes FSMO, tout en explorant des stratégies pour réduire les impacts organisationnels d'une perte de rôle.
 
-Bonne exploration et apprentissage !
-
 ---
 
 ## 1. Rôles FSMO : Concepts clés

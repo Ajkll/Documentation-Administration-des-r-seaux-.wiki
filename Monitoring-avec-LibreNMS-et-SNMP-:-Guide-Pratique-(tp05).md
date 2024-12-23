@@ -53,13 +53,13 @@ Ce guide propose une méthode détaillée pour installer LibreNMS sur une machin
 
 #### Mise à jour du système
 
-```
+```bash
 sudo apt update && sudo apt upgrade -y
 ```
 
 #### Installation des outils requis
 
-```
+```bash
 sudo apt install -y curl wget bash-completion gnupg apt-transport-https software-properties-common unzip lsb-release ca-certificates
 ```
 
@@ -73,7 +73,7 @@ sudo apt install -y curl wget bash-completion gnupg apt-transport-https software
 
 Ajoutez un utilisateur dédié pour LibreNMS :
 
-```
+```bash
 sudo useradd librenms -d /opt/librenms -M -r -s "$(which bash)"
 ```
 
@@ -87,7 +87,7 @@ sudo useradd librenms -d /opt/librenms -M -r -s "$(which bash)"
 
 Clonez le dépôt officiel dans le répertoire `/opt` :
 
-```
+```bash
 cd /opt
 sudo git clone https://github.com/librenms/librenms.git
 ```
@@ -102,7 +102,7 @@ sudo git clone https://github.com/librenms/librenms.git
 
 Configurez les permissions pour les fichiers et répertoires de LibreNMS :
 
-```
+```bash
 sudo chown -R librenms:librenms /opt/librenms
 sudo chmod 771 /opt/librenms
 sudo setfacl -d -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/bootstrap/cache/ /opt/librenms/storage/
@@ -119,7 +119,7 @@ sudo setfacl -R -m g::rwx /opt/librenms/rrd /opt/librenms/logs /opt/librenms/boo
 
 Passez à l'utilisateur `librenms` et installez les dépendances :
 
-```
+```bash
 su - librenms
 ./scripts/composer_wrapper.php install --no-dev
 exit
@@ -127,7 +127,7 @@ exit
 
 Si une erreur proxy se produit, procédez manuellement :
 
-```
+```bash
 wget https://getcomposer.org/composer-stable.phar
 sudo mv composer-stable.phar /usr/bin/composer
 sudo chmod +x /usr/bin/composer
@@ -145,23 +145,20 @@ sudo chmod +x /usr/bin/composer
 
 Modifiez les fichiers pour définir le fuseau horaire :
 
-```
+```bash
 sudo vi /etc/php/8.2/fpm/php.ini
 sudo vi /etc/php/8.2/cli/php.ini
 ```
 
-![Sans titre](https://github.com/user-attachments/assets/962da4ff-744a-4863-bfdb-345e7ce95c2e)
-
-
 Ajoutez :
 
-```
+```ini
 date.timezone = "Etc/UTC"
 ```
 
 #### Réglage du fuseau horaire système
 
-```
+```bash
 sudo timedatectl set-timezone Etc/UTC
 ```
 
@@ -177,27 +174,27 @@ sudo timedatectl set-timezone Etc/UTC
 
 Modifiez le fichier :
 
-```
+```bash
 sudo vi /etc/mysql/mariadb.conf.d/50-server.cnf
 ```
 
 Ajoutez les lignes suivantes :
 
-```
+```ini
 innodb_file_per_table=1
 lower_case_table_names=0
 ```
 
 Redémarrez MariaDB :
 
-```
+```bash
 sudo systemctl enable mariadb
 sudo systemctl restart mariadb
 ```
 
 #### Création de la base de données
 
-```
+```bash
 mysql -u root
 CREATE DATABASE librenms CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 CREATE USER 'librenms'@'localhost' IDENTIFIED BY 'password';
@@ -217,13 +214,13 @@ EXIT;
 
 Copiez le fichier de pool :
 
-```
+```bash
 sudo cp /etc/php/8.2/fpm/pool.d/www.conf /etc/php/8.2/fpm/pool.d/librenms.conf
 ```
 
 Éditez et remplacez :
 
-```
+```ini
 [librenms]
 user = librenms
 group = librenms
@@ -232,7 +229,7 @@ listen = /run/php-fpm-librenms.sock
 
 Redémarrez PHP-FPM :
 
-```
+```bash
 sudo systemctl restart php8.2-fpm
 ```
 
@@ -248,13 +245,13 @@ sudo systemctl restart php8.2-fpm
 
 Ajoutez un fichier de configuration :
 
-```
+```bash
 sudo vi /etc/nginx/sites-enabled/librenms.vhost
 ```
 
 Insérez :
 
-```
+```nginx
 server {
     listen      80;
     server_name librenms.example.com;
@@ -283,13 +280,13 @@ server {
 
 #### Supprimer la configuration par défaut
 
-```
+```bash
 sudo rm /etc/nginx/sites-enabled/default
 ```
 
 #### Redémarrez Nginx
 
-```
+```bash
 sudo systemctl reload nginx
 sudo systemctl restart php8.2-fpm
 ```
@@ -311,7 +308,7 @@ sudo systemctl restart php8.2-fpm
 2. Suivez l'assistant de configuration.
 3. Configurez le cron job :
 
-```
+```bash
 sudo cp /opt/librenms/librenms.nonroot.cron /etc/cron.d/librenms
 ```
 

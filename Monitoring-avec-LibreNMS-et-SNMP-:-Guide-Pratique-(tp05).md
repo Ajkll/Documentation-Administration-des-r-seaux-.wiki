@@ -7,10 +7,7 @@ Ce guide explique comment installer LibreNMS sur une machine virtuelle Debian h�
 
 ## 2. Prérequis
 
-- **Machine virtuelle Debian** : Debian 11 ou version ultérieure avec un utilisateur disposant des droits sudo.
-- **Configuration minimale recommandée** : 2 cœurs CPU, 2 Go de RAM, et 20 Go d'espace disque.
-- **Accès réseau** : La VM doit pouvoir communiquer avec les serveurs SNMP à surveiller.
-
+- avoir réaliser le tp 2 et 3 des procédure précédente [Procédure : Clustering et SAN (TP2)](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Clustering-et-SAN-(TP2)) et [Active directory (TP3)](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Active-directory-(TP3)) 
 ---
 
 ## 3. Étapes d'installation

@@ -95,6 +95,7 @@ Assurez-vous de définir le bon fuseau horaire dans les fichiers de configuratio
 sudo vi /etc/php/8.2/fpm/php.ini
 sudo vi /etc/php/8.2/cli/php.ini
 ```
+![Sans titre](https://github.com/user-attachments/assets/86e69f27-80f9-4aa8-ad1e-d4be07a7c7bf)
 
 2. Ajustez la ligne `date.timezone` pour refléter votre fuseau horaire, par exemple :
 
@@ -171,7 +172,6 @@ sudo cp /etc/php/8.2/fpm/pool.d/www.conf /etc/php/8.2/fpm/pool.d/librenms.conf
 ```
 sudo vi /etc/php/8.2/fpm/pool.d/librenms.conf
 ```
-![Sans titre](https://github.com/user-attachments/assets/86e69f27-80f9-4aa8-ad1e-d4be07a7c7bf)
 
 1. Remplacez `[www]` par `[librenms]` :
 

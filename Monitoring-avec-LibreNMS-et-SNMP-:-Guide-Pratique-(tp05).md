@@ -173,6 +173,9 @@ sudo cp /etc/php/8.2/fpm/pool.d/www.conf /etc/php/8.2/fpm/pool.d/librenms.conf
 sudo vi /etc/php/8.2/fpm/pool.d/librenms.conf
 ```
 
+![image](https://github.com/user-attachments/assets/56d54437-93fc-4ca4-8351-0943a5fce73c)
+
+
 1. Remplacez `[www]` par `[librenms]` :
 
 ```

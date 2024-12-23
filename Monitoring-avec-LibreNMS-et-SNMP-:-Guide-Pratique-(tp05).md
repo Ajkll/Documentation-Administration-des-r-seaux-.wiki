@@ -39,6 +39,8 @@ Ce guide détaille les étapes nécessaires pour installer LibreNMS sur une mach
 
 ## 3. Processus d'installation
 
+Ce qui suit est une reformulation/tirer directement de https://docs.librenms.org/Installation/Install-LibreNMS/#prepare-linux-server qui est la documentation officiel des étapes pour installer libre NMS.
+
 ### 3.1. Préparation du système
 
 <details>

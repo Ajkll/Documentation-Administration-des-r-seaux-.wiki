@@ -1,5 +1,7 @@
 # Installation de LibreNMS sur une VM Debian hébergée sur Proxmox
 
+Réaliser par Jacobs Alexis et Louis Abraham
+
 ## 1. Introduction
 Ce guide explique comment installer LibreNMS sur une machine virtuelle Debian hébergée dans Proxmox. Nous allons détailler les étapes nécessaires pour mettre en place LibreNMS sans utiliser Docker, en s'appuyant sur Nginx, PHP et MariaDB.
 

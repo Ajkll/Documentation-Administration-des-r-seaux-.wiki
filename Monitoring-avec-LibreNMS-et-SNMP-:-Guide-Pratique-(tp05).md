@@ -17,9 +17,10 @@
    - [Paramétrage de PHP-FPM](#38-paramétrage-de-php-fpm)
    - [Mise en place de Nginx](#39-mise-en-place-de-nginx)
    - [Finalisation de l'installation](#310-finalisation-de-linstallation)
-   - [Synthèse sur les Concepts Clés de SNMP](Synthèse-sur-les-Concepts-Clés-de-SNMP)
-4. [Conclusion](#4-conclusion)
-5. [Liens utiles](#5-liens-utiles)
+   - [Synthèse sur les Concepts Clés de SNMP](#Synthèse-sur-les-Concepts-Clés-de-SNMP)
+4. [SNMTP sur proxmox](#SNMTP-sur-proxmox)
+5. [Conclusion](#4-conclusion)
+6. [Liens utiles](#5-liens-utiles)
 
 ---
 
@@ -390,12 +391,70 @@ Fonctionnement des Traps
 
 Contrairement aux requêtes classiques (get, set), le Trap est "push". Cela signifie que tu n'as pas besoin d'interroger le dispositif pour recevoir l'information. C’est particulièrement utile pour une réaction rapide.
 
-## 4. Conclusion
 
-Ce guide vous a expliqué comment installer et configurer LibreNMS sur une VM Debian. Ce système vous permettra de superviser vos équipements SNMP efficacement.
+## 4. Installation SNMTP sur proxmox
+
+Proceder ainsie; render vous sur une machine dans le meme subnet que la ou vous avez mis votre vm ubuntu qui heberge libre NMS , vous devrer vous connecter depuis votre navigateur preférer à l'ip de votre machine libre NMS (ifconfig/ ip a pour obtenire l'ip):
+
+Et procéder a l'installation en veillant a entrez des information adapter a votre objectifs : 
+
+![image](https://github.com/user-attachments/assets/aa253690-be02-4901-84ed-99753c03aafd)
+
+laisser l'user librenms si vous le souhaiter , ou changer le pour la securiter !
+
+![image](https://github.com/user-attachments/assets/759033f6-9571-42b6-a2de-55415fbac4b1)
+
+proceder a la creation des tables : 
+
+![image](https://github.com/user-attachments/assets/5dcb677d-62ff-4bcb-9217-4c824f11e616)
+
+et de la db !
+
+![image](https://github.com/user-attachments/assets/989c96f4-9246-4679-8164-56ea90eb3bbc)
+
+
+Creer ensuite un user admin !
+
+![image](https://github.com/user-attachments/assets/0156ad09-4e8d-4837-96d7-a68c254923ec)
+
+Finaliser l'installation !
+
+![image](https://github.com/user-attachments/assets/605f1c0b-2843-46b9-95a8-991b82859334)
+
+
+Pour configurer SNMP sur l’hyperviseur, nous commençons par nous connecter à celui-ci afin d’installer les composants nécessaires. Une simple commande permet d’installer le service SNMP :
+
+```
+apt install snmpd
+```
+
+Une fois l'installation réalisée, nous passons à la configuration du fichier principal de SNMP, situé à l’emplacement « /etc/snmp/snmpd.conf ». Cette étape est cruciale car elle permet de définir les paramètres requis pour que le service puisse communiquer correctement avec la machine de supervision.
+
+Dans ce fichier, certaines lignes doivent être modifiées. En particulier, nous édition les sections concernant les propriétés "agentAddress" et "rocommunity". Les paramètres sont mis à jour comme suit :
+
+```
+agentAddress udp:161
+rocommunity public default -V systemonly
+```
+
+Ensuite, nous nous assurons que les modifications soient prises en compte. Pour cela, le service SNMPD doit être redémarré. Nous utilisons la commande suivante :
+
+```
+systemctl restart snmpd
+```
+
+Une fois le service configuré et redémarré, nous retournons sur l’interface de monitoring pour procéder à l’ajout de l’hyperviseur. Les informations nécessaires sont saisies dans les champs appropriés, puis nous validons l'ajout en cliquant sur le bouton « Add device ».
+
+Cette même procédure est répétée pour un second hyperviseur, identifié comme "hyp-stu-213", afin de garantir que tous les nœuds prévus soient supervisés efficacement.
+
+
+
+## 5. Conclusion
+
+Ce guide vous a expliqué comment installer et configurer LibreNMS sur une VM Debian. Ce système vous permettra de superviser vos équipements SNMP efficacement et d'incorporer cela sur votre hyperviseur proxmox pour avoir des log efficaasement gerer
 
 ---
 
-## 5. Liens utiles
+## 6. Liens utiles
 
 - [Documentation officielle de LibreNMS](https://docs.librenms.org/)

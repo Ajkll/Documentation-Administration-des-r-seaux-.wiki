@@ -355,29 +355,29 @@ sudo cp /opt/librenms/librenms.nonroot.cron /etc/cron.d/librenms
 
 SNMP, ou Simple Network Management Protocol, est un protocole essentiel pour superviser et gérer les dispositifs réseaux. Dans cette synthèse, nous vous  proposons une explication des concepts fondamentaux liés à SNMP.
 
-OID et MIB
+1. OID et MIB
 
 - Un Object Identifier (OID) est une suite numérique hiérarchique qui identifie de manière unique une information spécifique sur un dispositif réseau. En résumer, chaque OID correspond à une donnée précise, comme l'utilisation CPU ou l'état d'un port.
 
 - Les Management Information Bases (MIB) sont comme des "dictionnaires" qui associent les OID à des descriptions humaines. Elles structurent les OID en une arborescence et permettent de comprendre quelle donnée est associée à chaque OID. Avec les MIB, tu peux interpréter correctement les données collectées.
 
-Authentification et Community
+2. Authentification et Community
 
-La notion de Community
+La notion de Community : 
 
-Dans SNMPv1 et SNMPv2c, l'accès aux informations des dispositifs se fait via une "community string". C'est une sorte de mot de passe utilisé pour contrôler l'accès. Typiquement, tu trouveras deux types de community :
+Dans SNMPv1 et SNMPv2c, l'accès aux informations des dispositifs se fait via une "community string". C'est une sorte de mot de passe utilisé pour contrôler l'accès. Typiquement, ont trouve deux types de community :
 
-Read-only (RO) : pour consulter les informations sans les modifier.
+- Read-only (RO) : pour consulter les informations sans les modifier.
 
-Read-write (RW) : pour consulter et modifier les informations.
+- Read-write (RW) : pour consulter et modifier les informations.
 
-Les limites de l'authentification de base
+Les limites de l'authentification de base : 
 
-Les versions précédentes de SNMP (v1 et v2c) utilisent des communities transmises en clair sur le réseau, ce qui les rend vulnérables aux attaques.
+- Les versions précédentes de SNMP (v1 et v2c) utilisent des communities transmises en clair sur le réseau, ce qui les rend vulnérables aux attaques.
 
-Les Apports de SNMPv3
+3. Les Apports de SNMPv3
 
-SNMPv3 introduit des améliorations significatives, notamment en matière de sécurité. Voici ce que cette version t’apporte :
+SNMPv3 introduit des améliorations significatives, notamment en matière de sécurité. Voici ce que cette version apporte :
 
 Authentification : Tu peux vérifier que les messages proviennent d’une source fiable.
 
@@ -385,17 +385,15 @@ Confidentialité : Les données sont chiffrées pour éviter qu'elles soient int
 
 Contrôle d'accès : Des niveaux de privilèges peuvent être définis pour chaque utilisateur.
 
-Avec SNMPv3, tu bénéficies d'une solution beaucoup plus robuste pour la supervision de tes réseaux.
+Avec SNMPv3, c'est une solution beaucoup plus pertinente pour la supervision de nos réseaux.
 
-SNMP Traps
-
-Qu'est-ce qu'un Trap ?
+4. SNMP Traps
 
 Un SNMP Trap est un message non sollicité envoyé par un dispositif à une station de supervision pour signaler un événement important, comme une panne ou une alerte de seuil.
 
-Fonctionnement des Traps
+Fonctionnement des Traps : 
 
-Contrairement aux requêtes classiques (get, set), le Trap est "push". Cela signifie que tu n'as pas besoin d'interroger le dispositif pour recevoir l'information. C’est particulièrement utile pour une réaction rapide.
+Contrairement aux requêtes classiques (get, set), le Trap est "push". Cela signifie que nous n'avons pas besoin d'interroger le dispositif pour recevoir l'information. Grace a cela nous pourrions hypothétiquement réagir plus vite si nos alert sont bien définit .
 
 
 ## 4. Installation SNMTP sur proxmox

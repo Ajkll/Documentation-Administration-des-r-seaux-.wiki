@@ -30,9 +30,9 @@ Ce guide détaille les étapes nécessaires pour installer LibreNMS sur une mach
 ---
 
 ## 2. Conditions préalables
-- Savoir ce connecter à sont hyperviseur ! pour rappel vous trouverez de plus ample information sur cela ici:
 
-[Proxmox : Accès au superviseur ](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox-:-Acc%C3%A8s-au-superviseur)
+- Savoir ce connecter à sont hyperviseur ! pour rappel vous trouverez de plus ample information sur cela ici:
+  - [Proxmox : Accès au superviseur ](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox-:-Acc%C3%A8s-au-superviseur)
 
 - Avoir complété le TP 2 et le TP 3 des procédures précédentes :
   - [Procédure : Clustering et SAN (TP2)](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Clustering-et-SAN-(TP2))

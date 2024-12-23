@@ -1,6 +1,6 @@
 # Installation de LibreNMS sur une VM Debian hébergée sur Proxmox
 
-## Réalisé par Jacobs Alexis et Louis Abraham
+## Réalisé par Jacobs Alexis et Louis Abraham - groupe 22
 
 ## Table des matières
 

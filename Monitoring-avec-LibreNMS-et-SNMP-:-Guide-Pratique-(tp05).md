@@ -443,7 +443,7 @@ Une fois l'installation réalisée, nous passons à la configuration du fichier 
 Dans ce fichier, certaines lignes doivent être modifiées. En particulier, nous édition les sections concernant les propriétés "agentAddress" et "rocommunity". Les paramètres sont mis à jour comme suit :
 
 ```
-agentAddress udp:161
+agentAddress udp:122
 rocommunity public default -V systemonly
 ```
 

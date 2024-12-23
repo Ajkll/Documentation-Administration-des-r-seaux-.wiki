@@ -35,7 +35,9 @@ Ce guide détaille les étapes nécessaires pour installer LibreNMS sur une mach
   - [Procédure : Clustering et SAN (TP2)](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Clustering-et-SAN-(TP2))
   - [Active directory (TP3)](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Active-directory-(TP3))
 
-ce qui impliques dit autrement que vous devez disposer d'un cluster proxmox (en soit pas forcément selon ce que vous voulez surveiller avec libre nms) et vous devez aussi posséder une vm ubuntu avec un accés a internet .
+Note: ce qui impliques dit autrement que vous devez disposer d'un cluster proxmox (en soit pas forcément selon ce que vous voulez surveiller avec libre nms) et vous devez aussi posséder une vm ubuntu avec un accés a internet .
+
+```
 
 voila ou vous pouvez trouver un fichier .iso débiant fonctionnel : 
 
@@ -43,10 +45,12 @@ voila ou vous pouvez trouver un fichier .iso débiant fonctionnel :
 
 procéder ensuite a la procédure du tp 01 mentionner plus haut si vous ne disposez pas de vm sur votre cluster proxmox .
 
-Savoir ce connecter à sont hyperviseur ! pour rappel vous trouverez de plus ample information sur cela ici:
- 
-[Proxmox : Accès au superviseur ](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox-:-Acc%C3%A8s-au-superviseur)
+```
 
+- Savoir ce connecter à sont hyperviseur ! pour rappel vous trouverez de plus ample information sur cela ici:
+``` 
+[Proxmox : Accès au superviseur ](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox-:-Acc%C3%A8s-au-superviseur)
+```
 ---
 
 ## 3. Processus d'installation

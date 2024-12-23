@@ -463,7 +463,7 @@ Cette même procédure est répétée pour un second hyperviseur, identifié com
 
 ## 5. Conclusion
 
-Ce guide vous a expliqué comment installer et configurer LibreNMS sur une VM Debian. Ce système vous permettra de superviser vos équipements SNMP efficacement et d'incorporer cela sur votre hyperviseur proxmox pour avoir des log efficacement gérer
+Ce guide vous a expliqué comment installer et configurer LibreNMS sur une VM Debian. Ce système vous permettra de superviser vos équipements SNMP efficacement et d'incorporer cela sur votre hyperviseur proxmox pour avoir des log gérer efficacement le tout avec libre NMS.
 
 ---
 

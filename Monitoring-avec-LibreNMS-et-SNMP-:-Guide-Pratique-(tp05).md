@@ -458,7 +458,7 @@ Une fois le service configuré et redémarré, nous retournons sur l’interface
 ![image](https://github.com/user-attachments/assets/17569e19-9590-4470-9cf4-13f7aaa3137d)
 
 
-Cette même procédure est répétée pour un second hyperviseur, identifié comme "hyp-stu-213", afin de garantir que tous les nœuds prévus soient supervisés efficacement.
+Cette même procédure est répétée pour un second hyperviseur, identifié comme "hyp-stu-222", afin de garantir que tous les nœuds prévus soient supervisés efficacement.
 
 
 ## 5. Conclusion

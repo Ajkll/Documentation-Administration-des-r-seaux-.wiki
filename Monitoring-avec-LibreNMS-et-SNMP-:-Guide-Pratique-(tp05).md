@@ -361,13 +361,13 @@ sudo cp /opt/librenms/librenms.nonroot.cron /etc/cron.d/librenms
 
 SNMP, ou Simple Network Management Protocol, est un protocole essentiel pour superviser et gérer les dispositifs réseaux. Dans cette synthèse, nous vous  proposons une explication des concepts fondamentaux liés à SNMP.
 
-1. OID et MIB
+#### 1. OID et MIB
 
 - Un Object Identifier (OID) est une suite numérique hiérarchique qui identifie de manière unique une information spécifique sur un dispositif réseau. En résumer, chaque OID correspond à une donnée précise, comme l'utilisation CPU ou l'état d'un port.
 
 - Les Management Information Bases (MIB) sont comme des "dictionnaires" qui associent les OID à des descriptions humaines. Elles structurent les OID en une arborescence et permettent de comprendre quelle donnée est associée à chaque OID. Avec les MIB, tu peux interpréter correctement les données collectées.
 
-2. Authentification et Community
+#### 2. Authentification et Community
 
 La notion de Community : 
 
@@ -381,7 +381,7 @@ Les limites de l'authentification de base :
 
 - Les versions précédentes de SNMP (v1 et v2c) utilisent des communities transmises en clair sur le réseau, ce qui les rend vulnérables aux attaques.
 
-3. Les Apports de SNMPv3
+#### 3. Les Apports de SNMPv3
 
 SNMPv3 introduit des améliorations significatives, notamment en matière de sécurité. Voici ce que cette version apporte :
 
@@ -393,7 +393,7 @@ Contrôle d'accès : Des niveaux de privilèges peuvent être définis pour chaq
 
 Avec SNMPv3, c'est une solution beaucoup plus pertinente pour la supervision de nos réseaux.
 
-4. SNMP Traps
+#### 4. SNMP Traps
 
 Un SNMP Trap est un message non sollicité envoyé par un dispositif à une station de supervision pour signaler un événement important, comme une panne ou une alerte de seuil.
 

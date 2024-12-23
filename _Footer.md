@@ -15,7 +15,11 @@ Notre projet vise à mettre en pratique les concepts et compétences acquises au
 ### Procédures :
 
 - [Installation et connexion des machines - TP01](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Installation-et-connexion-des-machines-(TP1))
+
 - [Clustering et SAN - TP02](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Clustering-et-SAN-(TP2))
+
 - [active directory - TP03](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Active-directory-(TP3))
--[FSMO -TP04](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/FSMO-%E2%80%90-(tp04))
--[Monitoring - Libre NMS et SNMP -TP05](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Monitoring-avec-LibreNMS-et-SNMP-:-Guide-Pratique-(tp05))
+
+- [FSMO -TP04](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/FSMO-%E2%80%90-(tp04))
+
+- [Monitoring - Libre NMS et SNMP -TP05](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Monitoring-avec-LibreNMS-et-SNMP-:-Guide-Pratique-(tp05))

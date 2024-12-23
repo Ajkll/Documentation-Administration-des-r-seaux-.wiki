@@ -35,6 +35,12 @@ Ce guide détaille les étapes nécessaires pour installer LibreNMS sur une mach
   - [Procédure : Clustering et SAN (TP2)](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Clustering-et-SAN-(TP2))
   - [Active directory (TP3)](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Active-directory-(TP3))
 
+ce qui impliques dit autrement que vous devez disposer d'un cluster proxmox (en soit pas forcément selon ce que vous voulez surveiller avec libre nms) et vous devez aussi posséder une vm ubuntu avec un accés a internet .
+
+voila ou vous pouvez trouver une vm débiant fonctionnel : 
+
+`https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-12.8.0-amd64-netinst.iso`
+
 ---
 
 ## 3. Processus d'installation

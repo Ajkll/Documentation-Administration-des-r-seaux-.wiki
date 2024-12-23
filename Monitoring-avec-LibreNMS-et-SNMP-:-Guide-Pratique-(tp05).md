@@ -398,17 +398,17 @@ Contrairement aux requêtes classiques (get, set), le Trap est "push". Cela sign
 
 ## 4. Installation SNMTP sur proxmox
 
-Proceder ainsie; render vous sur une machine dans le meme subnet que la ou vous avez mis votre vm ubuntu qui heberge libre NMS , vous devrer vous connecter depuis votre navigateur preférer à l'ip de votre machine libre NMS (ifconfig/ ip a pour obtenire l'ip):
+Procéder ainsi; rendez vous sur une machine dans le même subnet que la ou vous avez mis votre vm ubuntu qui héberge libre NMS , vous devrez vous connecter depuis votre navigateur préférer à l'ip de votre machine libre NMS (ifconfig/ ip a pour obtenire l'ip):
 
 Et procéder a l'installation en veillant a entrez des information adapter a votre objectifs : 
 
 ![image](https://github.com/user-attachments/assets/aa253690-be02-4901-84ed-99753c03aafd)
 
-laisser l'user librenms si vous le souhaiter , ou changer le pour la securiter !
+laisser l'user libre nms si vous le souhaiter , ou changer le pour la sécuriter !
 
 ![image](https://github.com/user-attachments/assets/759033f6-9571-42b6-a2de-55415fbac4b1)
 
-proceder a la creation des tables : 
+procéder à la création des tables : 
 
 ![image](https://github.com/user-attachments/assets/5dcb677d-62ff-4bcb-9217-4c824f11e616)
 
@@ -417,7 +417,7 @@ et de la db !
 ![image](https://github.com/user-attachments/assets/989c96f4-9246-4679-8164-56ea90eb3bbc)
 
 
-Creer ensuite un user admin !
+Créer ensuite un user admin !
 
 ![image](https://github.com/user-attachments/assets/0156ad09-4e8d-4837-96d7-a68c254923ec)
 
@@ -457,7 +457,7 @@ Cette même procédure est répétée pour un second hyperviseur, identifié com
 
 ## 5. Conclusion
 
-Ce guide vous a expliqué comment installer et configurer LibreNMS sur une VM Debian. Ce système vous permettra de superviser vos équipements SNMP efficacement et d'incorporer cela sur votre hyperviseur proxmox pour avoir des log efficaasement gerer
+Ce guide vous a expliqué comment installer et configurer LibreNMS sur une VM Debian. Ce système vous permettra de superviser vos équipements SNMP efficacement et d'incorporer cela sur votre hyperviseur proxmox pour avoir des log efficacement gérer
 
 ---
 

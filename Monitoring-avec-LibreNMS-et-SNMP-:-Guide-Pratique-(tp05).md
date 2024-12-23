@@ -353,17 +353,13 @@ sudo cp /opt/librenms/librenms.nonroot.cron /etc/cron.d/librenms
 
 ### Synthèse sur les Concepts Clés de SNMP
 
-SNMP, ou Simple Network Management Protocol, est un protocole essentiel pour superviser et gérer les dispositifs réseaux. Dans cette synthèse, je te propose une explication des concepts fondamentaux liés à SNMP pour t'aider à mieux comprendre son fonctionnement.
+SNMP, ou Simple Network Management Protocol, est un protocole essentiel pour superviser et gérer les dispositifs réseaux. Dans cette synthèse, nous vous  proposons une explication des concepts fondamentaux liés à SNMP.
 
 OID et MIB
 
-Qu'est-ce qu'un OID ?
+- Un Object Identifier (OID) est une suite numérique hiérarchique qui identifie de manière unique une information spécifique sur un dispositif réseau. En résumer, chaque OID correspond à une donnée précise, comme l'utilisation CPU ou l'état d'un port.
 
-Un Object Identifier (OID) est une suite numérique hiérarchique qui identifie de manière unique une information spécifique sur un dispositif réseau. En gros, chaque OID correspond à une donnée précise, comme l'utilisation CPU ou l'état d'un port.
-
-Qu'est-ce qu'une MIB ?
-
-Les Management Information Bases (MIB) sont comme des "dictionnaires" qui associent les OID à des descriptions humaines. Elles structurent les OID en une arborescence et te permettent de comprendre quelle donnée est associée à chaque OID. Avec les MIB, tu peux interpréter correctement les données collectées.
+- Les Management Information Bases (MIB) sont comme des "dictionnaires" qui associent les OID à des descriptions humaines. Elles structurent les OID en une arborescence et permettent de comprendre quelle donnée est associée à chaque OID. Avec les MIB, tu peux interpréter correctement les données collectées.
 
 Authentification et Community
 

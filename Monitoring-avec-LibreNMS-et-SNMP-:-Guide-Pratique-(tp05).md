@@ -233,7 +233,7 @@ Modifiez le fichier `librenms.conf` :
 sudo vi /etc/php/8.2/fpm/pool.d/librenms.conf
 ```
 
-![image](https://github.com/user-attachments/assets/56d54437-93fc-4ca4-8351-0943a5fce73c)
+![image](https://github.com/user-attachments/assets/cb7fb8f1-22f8-41d1-8c87-9fbe39034cac)
 
 - Remplacez `[www]` par `[librenms]` :
 

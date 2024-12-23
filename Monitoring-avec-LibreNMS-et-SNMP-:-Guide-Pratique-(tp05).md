@@ -150,6 +150,9 @@ sudo vi /etc/php/8.2/fpm/php.ini
 sudo vi /etc/php/8.2/cli/php.ini
 ```
 
+![Sans titre](https://github.com/user-attachments/assets/962da4ff-744a-4863-bfdb-345e7ce95c2e)
+
+
 Ajoutez :
 
 ```

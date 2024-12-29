@@ -31,15 +31,15 @@ Ce guide détaille les étapes nécessaires pour installer LibreNMS sur une mach
 
 ## 2. Conditions préalables
 
-- Savoir ce connecter à sont hyperviseur ! pour rappel vous trouverez de plus ample information sur cela ici:
+- Savoir se connecter à sont hyperviseur ! pour rappel vous trouverez de plus amples informations sur cela ici:
   - [Proxmox : Accès au superviseur ](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proxmox-:-Acc%C3%A8s-au-superviseur)
 
 - Avoir complété le TP 2 et le TP 3 des procédures précédentes :
   - [Procédure : Clustering et SAN (TP2)](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Proc%C3%A9dure-:-Clustering-et-SAN-(TP2))
   - [Active directory (TP3)](https://github.com/Ajkll/Documentation-Administration-des-r-seaux-/wiki/Active-directory-(TP3))
 
-Note: ce qui impliques dit autrement que vous devez disposer d'un cluster proxmox (en soit pas forcément selon ce que vous voulez surveiller avec libre nms) et vous devez aussi posséder une vm ubuntu avec un accés a internet .
-voila ou vous pouvez trouver un fichier .iso débiant fonctionnel : 
+Note: ce qui implique que vous devez disposer d'un cluster proxmox (en soit pas forcément selon ce que vous voulez surveiller avec libre nms) et vous devez aussi posséder une VM ubuntu avec un accés a internet .
+voilà ou vous pouvez trouver un fichier .iso Debian fonctionnel : 
 
 ```
 
@@ -47,13 +47,13 @@ voila ou vous pouvez trouver un fichier .iso débiant fonctionnel :
 
 ```
 
-procéder ensuite a la procédure du tp 01 mentionner plus haut si vous ne disposez pas de vm sur votre cluster proxmox .
+procéder ensuite a la procédure du tp 01 mentionnée plus haut si vous ne disposez pas de vm sur votre cluster proxmox .
 
 ---
 
 ## 3. Processus d'installation
 
-Ce qui suit est une reformulation/tirer directement de https://docs.librenms.org/Installation/Install-LibreNMS/#prepare-linux-server qui est la documentation officiel des étapes pour installer libre NMS.
+Ce qui suit est une reformulation tirée directement de https://docs.librenms.org/Installation/Install-LibreNMS/#prepare-linux-server qui est la documentation officielle des étapes pour installer libre NMS.
 
 ### 3.1. Préparation du système
 
@@ -363,7 +363,7 @@ SNMP, ou Simple Network Management Protocol, est un protocole essentiel pour sup
 
 #### 1. OID et MIB
 
-- Un Object Identifier (OID) est une suite numérique hiérarchique qui identifie de manière unique une information spécifique sur un dispositif réseau. En résumer, chaque OID correspond à une donnée précise, comme l'utilisation CPU ou l'état d'un port.
+- Un Object Identifier (OID) est une suite numérique hiérarchique qui identifie de manière unique une information spécifique sur un dispositif réseau. En résumé, chaque OID correspond à une donnée précise, comme l'utilisation CPU ou l'état d'un port.
 
 - Les Management Information Bases (MIB) sont comme des "dictionnaires" qui associent les OID à des descriptions humaines. Elles structurent les OID en une arborescence et permettent de comprendre quelle donnée est associée à chaque OID. Avec les MIB, tu peux interpréter correctement les données collectées.
 
@@ -399,14 +399,14 @@ Un SNMP Trap est un message non sollicité envoyé par un dispositif à une stat
 
 Fonctionnement des Traps : 
 
-Contrairement aux requêtes classiques (get, set), le Trap est "push". Cela signifie que nous n'avons pas besoin d'interroger le dispositif pour recevoir l'information. Grace a cela nous pourrions hypothétiquement réagir plus vite si nos alert sont bien définit .
+Contrairement aux requêtes classiques (get, set), le Trap est "push". Cela signifie que nous n'avons pas besoin d'interroger le dispositif pour recevoir l'information. Grâce à cela nous pourrions hypothétiquement réagir plus vite si nos alert sont bien définit .
 
 
 ## 4. Installation SNMTP sur proxmox
 
-Procéder ainsi; rendez vous sur une machine dans le même subnet que la ou vous avez mis votre vm ubuntu qui héberge libre NMS , vous devrez vous connecter depuis votre navigateur préférer à l'ip de votre machine libre NMS (ifconfig/ ip a pour obtenire l'ip):
+Procédez ainsi : rendez vous sur une machine dans le même subnet que là ou vous avez mis votre vm ubuntu qui héberge libre NMS, vous devrez vous connecter depuis votre navigateur préféré à l'ip de votre machine libre NMS (ifconfig/ ip a pour obtenire l'ip):
 
-Et procéder a l'installation en veillant a entrez des information adapter a votre objectifs : 
+Et procéder a l'installation en veillant a entrez des information adaptées a votre objectif : 
 
 ![image](https://github.com/user-attachments/assets/aa253690-be02-4901-84ed-99753c03aafd)
 
@@ -414,7 +414,7 @@ laisser l'user libre nms si vous le souhaiter , ou changer le pour la sécuriter
 
 ![image](https://github.com/user-attachments/assets/759033f6-9571-42b6-a2de-55415fbac4b1)
 
-procéder à la création des tables : 
+procédez à la création des tables : 
 
 ![image](https://github.com/user-attachments/assets/5dcb677d-62ff-4bcb-9217-4c824f11e616)
 
@@ -427,7 +427,7 @@ Créer ensuite un user admin !
 
 ![image](https://github.com/user-attachments/assets/0156ad09-4e8d-4837-96d7-a68c254923ec)
 
-Finaliser l'installation !
+Finalisez l'installation !
 
 ![image](https://github.com/user-attachments/assets/605f1c0b-2843-46b9-95a8-991b82859334)
 
@@ -440,7 +440,7 @@ apt install snmpd
 
 Une fois l'installation réalisée, nous passons à la configuration du fichier principal de SNMP, situé à l’emplacement « /etc/snmp/snmpd.conf ». Cette étape est cruciale car elle permet de définir les paramètres requis pour que le service puisse communiquer correctement avec la machine de supervision.
 
-Dans ce fichier, certaines lignes doivent être modifiées. En particulier, nous édition les sections concernant les propriétés "agentAddress" et "rocommunity". Les paramètres sont mis à jour comme suit :
+Dans ce fichier, certaines lignes doivent être modifiées. En particulier, nous éditon les sections concernant les propriétés "agentAddress" et "rocommunity". Les paramètres sont mis à jour comme suit :
 
 ```
 agentAddress udp:122

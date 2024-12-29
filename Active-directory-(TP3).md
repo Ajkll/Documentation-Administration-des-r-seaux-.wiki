@@ -16,7 +16,7 @@ Rédigé par Jacobs Alexis et Louis Abraham
     - [Configuration du service DHCP](#configuration-du-service-dhcp)
     - [Configuration du service DNS](#configuration-du-service-dns)
     - [Configuration NTP](#Configuration-NTP)
-- [Questions](#Questions-du-cour)
+- [Questions](#Questions-du-cours)
 - [connectivité](#connectivité)
 - [Conclusion](#conclusion)
 - [lien utiles](#Liens-Utiles)
@@ -543,7 +543,7 @@ pour forcer la synchronisation :
 
 ---
 
-# Questions du cour
+# Questions du cours
 
 1. A quoi correspond l’acronyme “fsmo” dans le cadre de ce cours ? Expliquez
 brièvement le concept associé.
